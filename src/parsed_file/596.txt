@@ -1,0 +1,40 @@
+128 Exercises
+575
+R1212 If the outermost while loop of our implementation of inplace quick sort
+line 7 of Code Fragment 126 were changed to use condition left  right
+rather than left  right there would be a aw Explain the aw and
+give a specic input sequence on which such an implementation fails
+R1213 If the conditional at line 14 of our inplace quick sort implementation of
+Code Fragment 126 were changed to use condition left  right rather
+than left  right there would be a aw Explain the aw and give a
+specic input sequence on which such an implementation fails
+R1214 Following our analysis of randomized quicksort in Section 1231 show
+that the probability that a given input element x belongs to more than
+2logn subproblems in size group i is at most 1n2
+R1215 Of the n possible inputs to a given comparisonbased sorting algorithm
+what is the absolute maximum number of inputs that could be correctly
+sorted with just n comparisons
+R1216 Jonathan has a comparisonbased sorting algorithm that sorts the rst k
+elements of a sequence of size n in On time Give a bigOh characteri
+zation of the biggest that k can be
+R1217 Is the bucketsort algorithm inplace Why or why not
+R1218 Describe a radixsort method for lexicographically sorting a sequence S of
+triplets klm where k l and m are integers in the range 0N 1 for
+some N 2 How could this scheme be extended to sequences of dtuples
+k1k2kd where each ki is an integer in the range 0N 1
+R1219 Suppose S is a sequence of n values each equal to 0 or 1 How long will
+it take to sort S with the mergesort algorithm What about quicksort
+R1220 Suppose S is a sequence of n values each equal to 0 or 1 How long will
+it take to sort S stably with the bucketsort algorithm
+R1221 Given a sequence S of n values each equal to 0 or 1 describe an inplace
+method for sorting S
+R1222 Give an example input list that requires mergesort and heapsort to take
+Onlogn time to sort but insertionsort runs in On time What if you
+reverse this list
+R1223 What is the best algorithm for sorting each of the following general com
+parable objects long character strings 32bit integers doubleprecision
+oatingpoint numbers and bytes Justify your answer
+R1224 Show that the worstcase running time of quickselect on an nelement
+sequence is n2
+wwwitebooksinfo
+

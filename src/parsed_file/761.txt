@@ -1,0 +1,96 @@
+740
+Index
+Cormen Thomas 535 696
+Counter class 450
+CPU 111
+CRC cards 63
+CreditCard class 63 6973 73 8386
+Crochemore Maxime 618
+cryptography 216218
+ctypes module 191 195
+cubic function 119
+cyberdollar 197199 497500 682
+cycle 623
+directed 623
+cyclicshift hash code 413414
+DAG see directed acyclic graph
+data packets 227
+data structure 110
+Dawson Michael 55
+debugging 62
+decision tree 311 463 562
+decoratesortundecorate design pattern
+570
+decreaseandconquer 571
+decryption 216
+deep copy 102 188
+deepcopy function 102 188
+def keyword 23
+degree of a vertex 621
+del operator 15 75
+DeMorgans Law 137
+Demurjian Steven 108 254
+depth of a tree 308310
+depthrst search DFS 639647
+deque 247249
+abstract data type 247248
+linkedlist implementation 249 275
+deque class 249 251
+descendant 302
+design patterns v 61
+adapter 231
+amortization 197200
+brute force 584
+composition 287 365 407
+divideandconquer 538542 550
+551
+dynamic programming 594600
+factory method 479
+greedy method 603
+position 279281
+pruneandsearch 571573
+template method 93 342 406 448
+478
+DFS see depthrst search
+Di Battista Giuseppe 361 696
+diameter 358
+dict class 7 11 402
+dictionary 11 16 402408 see also map
+dictionary comprehension 43
+Dijkstras algorithm 661669
+Dijkstra Edsger 182 696
+dir function 46
+directed acyclic graph 655657
+disk usage 157160 163164 340
+divideandconquer 538542 550551
+division method for hash codes 416
+documentation 66
+double hashing 419
+doubleended queue see deque
+doubly linked list 260 270276
+DoublyLinkedBase class 273275 278
+downheap bubbling 374
+duck typing 60 306
+dynamic array 192201 246
+shrinking 200 246
+DynamicArray class 195196 204 206
+224 225 245
+dynamic binding 100
+dynamic dispatch 100
+dynamic programming 594600
+dynamically typed 5
+Eades Peter 361 696
+edge 302 620
+destination 621
+endpoint 621
+incident 621
+multiple 622
+origin 621
+outgoing 621
+parallel 622
+selfloop 622
+edge list 627629
+edge relaxation 661
+edit distance 616
+wwwitebooksinfo
+

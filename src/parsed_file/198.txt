@@ -1,0 +1,43 @@
+45 Designing Recursive Algorithms
+177
+45
+Designing Recursive Algorithms
+In general an algorithm that uses recursion typically has the following form
+ Test for base cases We begin by testing for a set of base cases there should
+be at least one These base cases should be dened so that every possible
+chain of recursive calls will eventually reach a base case and the handling of
+each base case should not use recursion
+ Recur If not a base case we perform one or more recursive calls This recur
+sive step may involve a test that decides which of several possible recursive
+calls to make We should dene each possible recursive call so that it makes
+progress towards a base case
+Parameterizing a Recursion
+To design a recursive algorithm for a given problem it is useful to think of the
+different ways we might dene subproblems that have the same general structure
+as the original problem If one has difculty nding the repetitive structure needed
+to design a recursive algorithm it is sometimes useful to work out the problem on
+a few concrete examples to see how the subproblems should be dened
+A successful recursive design sometimes requires that we redene the original
+problem to facilitate similarlooking subproblems Often this involved reparam
+eterizing the signature of the function For example when performing a binary
+search in a sequence a natural function signature for a caller would appear as
+binary searchdata target However in Section 413 we dened our function
+with calling signature binary searchdata target low high using the additional
+parameters to demarcate sublists as the recursion proceeds This change in param
+eterization is critical for binary search If we had insisted on the cleaner signature
+binary searchdata target the only way to invoke a search on half the list would
+have been to make a new list instance with only those elements to send as the rst
+parameter However making a copy of half the list would already take On time
+negating the whole benet of the binary search algorithm
+If we wished to provide a cleaner public interface to an algorithm like bi
+nary search without bothering a user with the extra parameters a standard tech
+nique is to make one function for public use with the cleaner interface such as
+binary searchdata target and then having its body invoke a nonpublic utility
+function having the desired recursive parameters
+You will see that we similarly reparameterized the recursion in several other ex
+amples of this chapter eg reverse linear sum binary sum We saw a different
+approach to redening a recursion in our good bonacci implementation by in
+tentionally strengthening the expectation of what is returned in that case returning
+a pair of numbers rather than a single number
+wwwitebooksinfo
+

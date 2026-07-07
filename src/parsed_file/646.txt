@@ -1,0 +1,40 @@
+141 Graphs
+625
+In the propositions that follow we explore a few important properties of graphs
+Proposition 148 If G is a graph with m edges and vertex set V then
+
+v in V
+degv  2m
+Justication
+An edge uv is counted twice in the summation above once by
+its endpoint u and once by its endpoint v Thus the total contribution of the edges
+to the degrees of the vertices is twice the number of edges
+Proposition 149 If G is a directed graph with m edges and vertex set V then
+
+v in V
+indegv 
+
+v in V
+outdegv  m
+Justication
+In a directed graph an edge uv contributes one unit to the
+outdegree of its origin u and one unit to the indegree of its destination v Thus
+the total contribution of the edges to the outdegrees of the vertices is equal to the
+number of edges and similarly for the indegrees
+We next show that a simple graph with n vertices has On2 edges
+Proposition 1410 Let G be a simple graph with n vertices and m edges If G is
+undirected then m nn12 and if G is directed then m nn1
+Justication
+Suppose that G is undirected Since no two edges can have the
+same endpoints and there are no selfloops the maximum degree of a vertex in G
+is n1 in this case Thus by Proposition 148 2m nn1 Now suppose that
+G is directed Since no two edges can have the same origin and destination and
+there are no selfloops the maximum indegree of a vertex in G is n1 in this case
+Thus by Proposition 149 m nn1
+There are a number of simple properties of trees forests and connected graphs
+Proposition 1411 Let G be an undirected graph with n vertices and m edges
+ If G is connected then m n1
+ If G is a tree then m  n1
+ If G is a forest then m n1
+wwwitebooksinfo
+

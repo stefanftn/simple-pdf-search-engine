@@ -1,0 +1,40 @@
+686
+Chapter 14 Graph Algorithms
+148
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R141 Draw a simple undirected graph G that has 12 vertices 18 edges and 3
+connected components
+R142 If G is a simple undirected graph with 12 vertices and 3 connected com
+ponents what is the largest number of edges it might have
+R143 Draw an adjacency matrix representation of the undirected graph shown
+in Figure 141
+R144 Draw an adjacency list representation of the undirected graph shown in
+Figure 141
+R145 Draw a simple connected directed graph with 8 vertices and 16 edges
+such that the indegree and outdegree of each vertex is 2 Show that there
+is a single nonsimple cycle that includes all the edges of your graph that
+is you can trace all the edges in their respective directions without ever
+lifting your pencil Such a cycle is called an Euler tour
+R146 Suppose we represent a graph G having n vertices and m edges with the
+edge list structure Why in this case does the insert vertex method run
+in O1 time while the remove vertex method runs in Om time
+R147 Give pseudocode for performing the operation insert edgeuvx in O1
+time using the adjacency matrix representation
+R148 Repeat Exercise R147 for the adjacency list representation as described
+in the chapter
+R149 Can edge list E be omitted from the adjacency matrix representation while
+still achieving the time bounds given in Table 141 Why or why not
+R1410 Can edge list E be omitted from the adjacency list representation while
+still achieving the time bounds given in Table 143 Why or why not
+R1411 Would you use the adjacency matrix structure or the adjacency list struc
+ture in each of the following cases Justify your choice
+a The graph has 10000 vertices and 20000 edges and it is important
+to use as little space as possible
+b The graph has 10000 vertices and 20000000 edges and it is im
+portant to use as little space as possible
+c You need to answer the query get edgeuv as fast as possible no
+matter how much space you use
+wwwitebooksinfo
+

@@ -1,0 +1,46 @@
+672
+Chapter 14 Graph Algorithms
+1471
+PrimJarn
+k Algorithm
+In the PrimJarn
+k algorithm we grow a minimum spanning tree from a single
+cluster starting from some root vertex s The main idea is similar to that of
+Dijkstras algorithm We begin with some vertex s dening the initial cloud of
+vertices C Then in each iteration we choose a minimumweight edge e  uv
+connecting a vertex u in the cloud C to a vertex v outside of C The vertex v is
+then brought into the cloud C and the process is repeated until a spanning tree is
+formed Again the crucial fact about minimum spanning trees comes into play
+for by always choosing the smallestweight edge joining a vertex inside C to one
+outside C we are assured of always adding a valid edge to the MST
+To efciently implement this approach we can take another cue from Dijkstras
+algorithm We maintain a label Dv for each vertex v outside the cloud C so that
+Dv stores the weight of the minimum observed edge for joining v to the cloud
+C In Dijkstras algorithm this label measured the full path length from starting
+vertex s to v including an edge uv These labels serve as keys in a priority
+queue used to decide which vertex is next in line to join the cloud We give the
+pseudocode in Code Fragment 1415
+Algorithm PrimJarnikG
+Input An undirected weighted connected graph G with n vertices and m edges
+Output A minimum spanning tree T for G
+Pick any vertex s of G
+Ds  0
+for each vertex v  s do
+Dv  
+Initialize T  
+Initialize a priority queue Q with an entry DvvNone for each vertex v
+where Dv is the key in the priority queue and vNone is the associated value
+while Q is not empty do
+ue  value returned by Qremove min
+Connect vertex u to T using edge e
+for each edge e  uv such that v is in Q do
+check if edge uv better connects v to T
+if wuv  Dv then
+Dv  wuv
+Change the key of vertex v in Q to Dv
+Change the value of vertex v in Q to ve
+return the tree T
+Code Fragment 1415 The PrimJarn
+k algorithm for the MST problem
+wwwitebooksinfo
+

@@ -1,0 +1,38 @@
+580
+Chapter 12 Sorting and Selection
+Projects
+P1256 Implement a nonrecursive inplace version of the quicksort algorithm as
+described at the end of Section 1232
+P1257 Experimentally compare the performance of inplace quicksort and a ver
+sion of quicksort that is not inplace
+P1258 Perform a series of benchmarking tests on a version of mergesort and
+quicksort to determine which one is faster Your tests should include
+sequences that are random as well as almost sorted
+P1259 Implement deterministic and randomized versions of the quicksort al
+gorithm and perform a series of benchmarking tests to see which one is
+faster Your tests should include sequences that are very random looking
+as well as ones that are almost sorted
+P1260 Implement an inplace version of insertionsort and an inplace version of
+quicksort Perform benchmarking tests to determine the range of values
+of n where quicksort is on average better than insertionsort
+P1261 Design and implement a version of the bucketsort algorithm for sorting
+a list of n entries with integer keys taken from the range 0N 1 for
+N 2 The algorithm should run in OnN time
+P1262 Design and implement an animation for one of the sorting algorithms de
+scribed in this chapter Your animation should illustrate the key properties
+of this algorithm in an intuitive manner
+Chapter Notes
+Knuths classic text on Sorting and Searching 65 contains an extensive history of the
+sorting problem and algorithms for solving it Huang and Langston 53 show how to
+merge two sorted lists inplace in linear time The standard quicksort algorithm is due
+to Hoare 51 Several optimizations for quicksort are described by Bentley and McIl
+roy 16 More information about randomization including Chernoff bounds can be found
+in the appendix and the book by Motwani and Raghavan 80 The quicksort analysis
+given in this chapter is a combination of the analysis given in an earlier Java edition of this
+book and the analysis of Kleinberg and Tardos 60 Exercise C1232 is due to Littman
+Gonnet and BaezaYates 44 analyze and compare experimentally several sorting algo
+rithms The term pruneandsearch comes originally from the computational geometry
+literature such as in the work of Clarkson 26 and Megiddo 75 The term decrease
+andconquer is from Levitin 70
+wwwitebooksinfo
+

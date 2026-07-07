@@ -1,0 +1,42 @@
+78 Exercises
+297
+C738 There is a simple but inefcient algorithm called bubblesort for sorting
+a list L of n comparable elements This algorithm scans the list n1 times
+where in each scan the algorithm compares the current element with the
+next one and swaps them if they are out of order Implement a bubble sort
+function that takes a positional list L as a parameter What is the running
+time of this algorithm assuming the positional list is implemented with a
+doubly linked list
+C739 To better model a FIFO queue in which entries may be deleted before
+reaching the front design a PositionalQueue class that supports the com
+plete queue ADT yet with enqueue returning a position instance and sup
+port for a new method deletep that removes the element associated
+with position p from the queue You may use the adapter design pattern
+Section 612 using a PositionalList as your storage
+C740 Describe an efcient method for maintaining a favorites list L with move
+tofront heuristic such that elements that have not been accessed in the
+most recent n accesses are automatically purged from the list
+C741 Exercise C529 introduces the notion of a natural join of two databases
+Describe and analyze an efcient algorithm for computing the natural join
+of a linked list A of n pairs and a linked list B of m pairs
+C742 Write a Scoreboard class that maintains the top 10 scores for a game ap
+plication using a singly linked list rather than the array that was used in
+Section 551
+C743 Describe a method for performing a card shufe of a list of 2n elements
+by converting it into two lists A card shufe is a permutation where a list
+L is cut into two lists L1 and L2 where L1 is the rst half of L and L2 is the
+second half of L and then these two lists are merged into one by taking
+the rst element in L1 then the rst element in L2 followed by the second
+element in L1 the second element in L2 and so on
+Projects
+P744 Write a simple text editor that stores and displays a string of characters
+using the positional list ADT together with a cursor object that highlights
+a position in this string A simple interface is to print the string and then
+to use a second line of output to underline the position of the cursor Your
+editor should support the following operations
+ left Move cursor left one character do nothing if at beginning
+ right Move cursor right one character do nothing if at end
+ insert c Insert the character c just after the cursor
+ delete Delete the character just after the cursor do nothing at end
+wwwitebooksinfo
+

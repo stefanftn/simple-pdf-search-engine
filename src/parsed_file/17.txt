@@ -1,0 +1,53 @@
+xvi
+Contents
+1022 CollisionHandling Schemes                 417
+1023 Load Factors Rehashing and Eciency          420
+1024 Python Hash Table Implementation
+           422
+103 Sorted Maps                            427
+1031 Sorted Search Tables
+                   428
+1032 Two Applications of Sorted Maps
+            434
+104 Skip Lists                              437
+1041 Search and Update Operations in a Skip List
+      439
+1042 Probabilistic Analysis of Skip Lists            443
+105 Sets Multisets and Multimaps                 446
+1051 The Set ADT                        446
+1052 Pythons MutableSet Abstract Base Class         448
+1053 Implementing Sets Multisets and Multimaps       450
+106 Exercises
+                             452
+11 Search Trees
+459
+111 Binary Search Trees                        460
+1111 Navigating a Binary Search Tree              461
+1112 Searches                           463
+1113 Insertions and Deletions                   465
+1114 Python Implementation                   468
+1115 Performance of a Binary Search Tree            473
+112 Balanced Search Trees
+                     475
+1121 Python Framework for Balancing Search Trees       478
+113 AVL Trees                              481
+1131 Update Operations
+                    483
+1132 Python Implementation                   488
+114 Splay Trees                             490
+1141 Splaying                           490
+1142 When to Splay                        494
+1143 Python Implementation                   496
+1144 Amortized Analysis of Splaying 
+            497
+115 24 Trees                             502
+1151 Multiway Search Trees
+                  502
+1152 24Tree Operations                    505
+116 RedBlack Trees                          512
+1161 RedBlack Tree Operations                 514
+1162 Python Implementation                   525
+117 Exercises
+                             528
+wwwitebooksinfo
+

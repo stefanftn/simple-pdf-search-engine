@@ -1,0 +1,48 @@
+474
+Chapter 11 Search Trees
+Operation
+Running Time
+k in T
+Oh
+Tk Tk  v
+Oh
+Tdeletep del Tk
+Oh
+Tnd positionk
+Oh
+Trst Tlast Tnd min Tnd max
+Oh
+Tbeforep Tafterp
+Oh
+Tnd ltk Tnd lek Tnd gtk Tnd gek
+Oh
+Tnd rangestart stop
+Osh
+iterT reversedT
+On
+Table 111 Worstcase running times of the operations for a TreeMap T We denote
+the current height of the tree with h and the number of items reported by nd range
+as s The space usage is On where n is the number of items stored in the map
+A binary search tree T is therefore an efcient implementation of a map with n
+entries only if its height is small In the best case T has height h  logn11
+which yields logarithmictime performance for all the map operations In the worst
+case however T has height n in which case it would look and feel like an ordered
+list implementation of a map Such a worstcase conguration arises for example
+if we insert items with keys in increasing or decreasing order See Figure 117
+30
+40
+10
+20
+Figure 117 Example of a binary search tree with linear height obtained by insert
+ing entries with keys in increasing order
+We can nevertheless take comfort that on average a binary search tree with
+n keys generated from a random series of insertions and removals of keys has ex
+pected height Ologn the justication of this statement is beyond the scope of the
+book requiring careful mathematical language to precisely dene what we mean
+by a random series of insertions and removals and sophisticated probability theory
+In applications where one cannot guarantee the random nature of updates it
+is better to rely on variations of search trees presented in the remainder of this
+chapter that guarantee a worstcase height of Ologn and thus Ologn worst
+case time for searches insertions and deletions
+wwwitebooksinfo
+

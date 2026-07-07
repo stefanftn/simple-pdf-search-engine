@@ -1,0 +1,45 @@
+142
+Chapter 3 Algorithm Analysis
+R315 Show that fn is Ogn if and only if gn is  fn
+R316 Show that if pn is a polynomial in n then log pn is Ologn
+R317 Show that n15 is On5
+R318 Show that 2n1 is O2n
+R319 Show that n is Onlogn
+R320 Show that n2 is nlogn
+R321 Show that nlogn is n
+R322 Show that fnis O fn if fn is a positive nondecreasing function
+that is always greater than 1
+R323 Give a bigOh characterization in terms of n of the running time of the
+example1 function shown in Code Fragment 310
+R324 Give a bigOh characterization in terms of n of the running time of the
+example2 function shown in Code Fragment 310
+R325 Give a bigOh characterization in terms of n of the running time of the
+example3 function shown in Code Fragment 310
+R326 Give a bigOh characterization in terms of n of the running time of the
+example4 function shown in Code Fragment 310
+R327 Give a bigOh characterization in terms of n of the running time of the
+example5 function shown in Code Fragment 310
+R328 For each function fn and time t in the following table determine the
+largest size n of a problem P that can be solved in time t if the algorithm
+for solving P takes fn microseconds one entry is already completed
+1 Second
+1 Hour
+1 Month
+1 Century
+logn
+10300000
+n
+nlogn
+n2
+2n
+R329 Algorithm A executes an Ologntime computation for each entry of an
+nelement sequence What is its worstcase running time
+R330 Given an nelement sequence S Algorithm B chooses logn elements in
+S at random and executes an Ontime calculation for each What is the
+worstcase running time of Algorithm B
+R331 Given an nelement sequence S of integers Algorithm C executes an
+Ontime computation for each even number in S and an Ologntime
+computation for each odd number in S What are the bestcase and worst
+case running times of Algorithm C
+wwwitebooksinfo
+

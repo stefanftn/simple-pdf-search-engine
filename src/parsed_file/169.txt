@@ -1,0 +1,52 @@
+Chapter
+4
+Recursion
+Contents
+41
+Illustrative Examples                      
+150
+411
+The Factorial Function
+                   150
+412
+Drawing an English Ruler                   152
+413
+Binary Search                         155
+414
+File Systems                          157
+42
+Analyzing Recursive Algorithms
+              
+161
+43
+Recursion Run Amok
+                    
+165
+431
+Maximum Recursive Depth in Python
+           168
+44
+Further Examples of Recursion                
+169
+441
+Linear Recursion                        169
+442
+Binary Recursion
+                      174
+443
+Multiple Recursion
+                     175
+45
+Designing Recursive Algorithms
+              
+177
+46
+Eliminating Tail Recursion
+                 
+178
+47
+Exercises
+                           
+180
+wwwitebooksinfo
+

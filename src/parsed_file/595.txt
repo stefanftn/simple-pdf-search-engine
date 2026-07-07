@@ -1,0 +1,41 @@
+574
+Chapter 12 Sorting and Selection
+128
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R121 Give a complete justication of Proposition 121
+R122 In the mergesort tree shown in Figures 122 through 124 some edges are
+drawn as arrows What is the meaning of a downward arrow How about
+an upward arrow
+R123 Show that the running time of the mergesort algorithm on an nelement
+sequence is Onlogn even when n is not a power of 2
+R124 Is our arraybased implementation of mergesort given in Section 1222
+stable Explain why or why not
+R125 Is our linkedlistbased implementation of mergesort given in Code Frag
+ment 123 stable Explain why or why not
+R126 An algorithm that sorts keyvalue entries by key is said to be straggling
+if any time two entries ei and ej have equal keys but ei appears before ej
+in the input then the algorithm places ei after ej in the output Describe a
+change to the mergesort algorithm in Section 122 to make it straggling
+R127 Suppose we are given two nelement sorted sequences A and B each with
+distinct elements but potentially some elements that are in both sequences
+Describe an Ontime method for computing a sequence representing the
+union AB with no duplicates as a sorted sequence
+R128 Suppose we modify the deterministic version of the quicksort algorithm
+so that instead of selecting the last element in an nelement sequence as
+the pivot we choose the element at index n2 What is the running time
+of this version of quicksort on a sequence that is already sorted
+R129 Consider a modication of the deterministic version of the quicksort al
+gorithm where we choose the element at index n2as our pivot De
+scribe the kind of sequence that would cause this version of quicksort to
+run in n2 time
+R1210 Show that the bestcase running time of quicksort on a sequence of size
+n with distinct elements is nlogn
+R1211 Suppose function inplace quick sort is executed on a sequence with du
+plicate elements Prove that the algorithm still correctly sorts the input
+sequence What happens in the partition step when there are elements
+equal to the pivot What is the running time of the algorithm if all the
+input elements are equal
+wwwitebooksinfo
+

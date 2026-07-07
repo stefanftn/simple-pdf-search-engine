@@ -1,0 +1,75 @@
+104 Skip Lists
+439
+1041
+Search and Update Operations in a Skip List
+The skiplist structure affords simple map search and update algorithms In fact
+all of the skiplist search and update algorithms are based on an elegant SkipSearch
+method that takes a key k and nds the position p of the item in list S0 that has the
+largest key less than or equal to k which is possibly 
+Searching in a Skip List
+Suppose we are given a search key k We begin the SkipSearch method by setting
+a position variable p to the topmost left position in the skip list S called the start
+position of S That is the start position is the position of Sh storing the special
+entry with key  We then perform the following steps see Figure 1011 where
+keyp denotes the key of the item at position p
+1 If Sbelowp is None then the search terminateswe are at the bottom and
+have located the item in S with the largest key less than or equal to the search
+key k Otherwise we drop down to the next lower level in the present tower
+by setting p  Sbelowp
+2 Starting at position p we move p forward until it is at the rightmost position
+on the present level such that keyp k We call this the scan forward step
+Note that such a position always exists since each level contains the keys
+and  It may be that p remains where it started after we perform
+such a forward scan for this level
+3 Return to step 1
+55
+S1
+S2
+S3
+S4
+S5
+
+
+
+
+
+
+
+
+
+12
+12
+
+17
+17
+25
+25
+20
+17
+31
+38
+39
+
+
+17
+17
+25
+25
+31
+31
+38
+44
+44
+50
+55
+55
+55
+S0
+Figure 1011 Example of a search in a skip list The positions examined when
+searching for key 50 are highlighted
+We give a pseudocode description of the skiplist search algorithm SkipSearch
+in Code Fragment 1012 Given this method the map operation Mk is performed
+by computing p  SkipSearchk and testing whether or not keyp  k If these
+two keys are equal we return the associated value otherwise we raise a KeyError
+wwwitebooksinfo
+

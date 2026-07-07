@@ -1,0 +1,43 @@
+462
+Chapter 11 Search Trees
+The rst position of a binary search tree can be located by starting a walk at
+the root and continuing to the left child as long as a left child exists By symmetry
+the last position is reached by repeated steps rightward starting at the root
+The successor of a position afterp is determined by the following algorithm
+Algorithm afterp
+if rightp is not None then successor is leftmost position in ps right subtree
+walk  rightp
+while leftwalk is not None do
+walk  leftwalk
+return walk
+else successor is nearest ancestor having p in its left subtree
+walk  p
+ancestor  parentwalk
+while ancestor is not None and walk  rightancestor do
+walk  ancestor
+ancestor  parentwalk
+return ancestor
+Code Fragment 111 Computing the successor of a position in a binary search tree
+The rationale for this process is based purely on the workings of an inorder
+traversal given the correspondence of Proposition 111 If p has a right subtree
+that right subtree is recursively traversed immediately after p is visited and so the
+rst position to be visited after p is the leftmost position within the right subtree
+If p does not have a right subtree then the ow of control of an inorder traversal
+returns to ps parent If p were in the right subtree of that parent then the parents
+subtree traversal is complete and the ow of control progresses to its parent and
+so on Once an ancestor is reached in which the recursion is returning from its
+left subtree then that ancestor becomes the next position visited by the inorder
+traversal and thus is the successor of p Notice that the only case in which no such
+ancestor is found is when p was the rightmost last position of the full tree in
+which case there is no successor
+A symmetric algorithm can be dened to determine the predecessor of a po
+sition beforep At this point we note that the running time of single call to
+afterp or beforep is bounded by the height h of the full tree because it is found
+after either a single downward walk or a single upward walk While the worstcase
+running time is Oh we note that either of these methods run in O1 amortized
+time in that series of n calls to afterp starting at the rst position will execute in a
+total of On time We leave a formal justication of this fact to Exercise C1134
+but intuitively the upward and downward paths mimic steps of the inorder traversal
+a related argument was made in the justication of Proposition 93
+wwwitebooksinfo
+

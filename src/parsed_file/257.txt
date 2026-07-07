@@ -1,0 +1,62 @@
+236
+Chapter 6 Stacks Queues and Deques
+614
+Matching Parentheses and HTML Tags
+In this subsection we explore two related applications of stacks both of which
+involve testing for pairs of matching delimiters In our rst application we consider
+arithmetic expressions that may contain various pairs of grouping symbols such as
+ Parentheses  and 
+ Braces  and 
+ Brackets  and 
+Each opening symbol must match its corresponding closing symbol For example a
+left bracket  must match a corresponding right bracket  as in the expression
+5xyz The following examples further illustrate this concept
+ Correct 
+ Correct 
+ Incorrect 
+ Incorrect 
+ Incorrect 
+We leave the precise denition of a matching group of symbols to Exercise R66
+An Algorithm for Matching Delimiters
+An important task when processing arithmetic expressions is to make sure their
+delimiting symbols match up correctly Code Fragment 64 presents a Python im
+plementation of such an algorithm A discussion of the code follows
+1
+def is matchedexpr
+2
+Return True if all delimiters are properly match False otherwise
+3
+lefty 
+
+ opening delimiters
+4
+righty 
+
+ respective closing delims
+5
+S  ArrayStack
+6
+for c in expr
+7
+if c in lefty
+8
+Spushc
+ push left delimiter on stack
+9
+elif c in righty
+10
+if Sis empty
+11
+return False
+ nothing to match with
+12
+if rightyindexc  leftyindexSpop
+13
+return False
+ mismatched
+14
+return Sis empty 
+ were all symbols matched
+Code Fragment 64 Function for matching delimiters in an arithmetic expression
+wwwitebooksinfo
+

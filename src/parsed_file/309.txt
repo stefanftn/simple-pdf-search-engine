@@ -1,0 +1,85 @@
+288
+Chapter 7 Linked Lists
+29
+ public methods 
+30
+def
+init
+self
+31
+Create an empty list of favorites
+32
+self data  PositionalList 
+ will be list of Item instances
+33
+34
+def
+len
+self
+35
+Return number of entries on favorites list
+36
+return lenself data
+37
+38
+def is emptyself
+39
+Return True if list is empty
+40
+return lenself data  0
+41
+42
+def accessself e
+43
+Access element e thereby increasing its access count
+44
+p  self nd positione
+ try to locate existing element
+45
+if p is None
+46
+p  self dataadd lastself Iteme
+ if new place at end
+47
+pelement count  1
+ always increment count
+48
+self move upp
+ consider moving forward
+49
+50
+def removeself e
+51
+Remove element e from the list of favorites
+52
+p  self nd positione
+ try to locate existing element
+53
+if p is not None
+54
+self datadeletep
+ delete if found
+55
+56
+def topself k
+57
+Generate sequence of top k elements in terms of access count
+58
+if not 1  k  lenself
+59
+raise ValueError Illegal value for k 
+60
+walk  self datarst
+61
+for j in rangek
+62
+item  walkelement 
+ element of list is Item
+63
+yield item value
+ report users element
+64
+walk  self dataafterwalk
+Code Fragment 719 Class FavoritesList Continued from Code Fragment 718
+wwwitebooksinfo
+

@@ -1,0 +1,42 @@
+152 Memory Hierarchies and Caching
+709
+Page Replacement Algorithms
+Some of the betterknown page replacement policies include the following see
+Figure 153
+ Firstin rstout FIFO Evict the page that has been in the cache the
+longest that is the page that was transferred to the cache furthest in the past
+ Least recently used LRU Evict the page whose last request occurred fur
+thest in the past
+In addition we can consider a simple and purely random strategy
+ Random Choose a page at random to evict from the cache
+New block
+Old block chosen at random
+Random policy
+New block
+Old block present longest
+FIFO policy
+New block
+Old block least recently used
+LRU policy
+insert time 800am
+905am
+710am
+730am 1010am
+845am
+748am
+last used
+725am
+922am
+650am
+820am 1002am
+950am
+812am
+Figure 153 The random FIFO and LRU page replacement policies
+The random strategy is one of the easiest policies to implement for it only re
+quires a random or pseudorandom number generator The overhead involved in
+implementing this policy is an O1 additional amount of work per page replace
+ment Moreover there is no additional overhead for each page request other than to
+determine whether a page request is in the cache or not Still this policy makes no
+attempt to take advantage of any temporal locality exhibited by a users browsing
+wwwitebooksinfo
+

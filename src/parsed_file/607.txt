@@ -1,0 +1,75 @@
+586
+Chapter 13 Text Processing
+1322
+The BoyerMoore Algorithm
+At rst it might seem that it is always necessary to examine every character in T in
+order to locate a pattern P as a substring or to rule out its existence But this is not
+always the case The BoyerMoore patternmatching algorithm which we study in
+this section can sometimes avoid comparisons between P and a sizable fraction of
+the characters in T In this section we describe a simplied version of the original
+algorithm by Boyer and Moore
+The main idea of the BoyerMoore algorithm is to improve the running time of
+the bruteforce algorithm by adding two potentially timesaving heuristics Roughly
+stated these heuristics are as follows
+LookingGlass Heuristic When testing a possible placement of P against T be
+gin the comparisons from the end of P and move backward to the front of P
+CharacterJump Heuristic During the testing of a possible placement of P within
+T a mismatch of text character Tic with the corresponding pattern char
+acter Pk is handled as follows If c is not contained anywhere in P then
+shift P completely past Ti for it cannot match any character in P Other
+wise shift P until an occurrence of character c in P gets aligned with Ti
+We will formalize these heuristics shortly but at an intuitive level they work as an
+integrated team The lookingglass heuristic sets up the other heuristic to allow us
+to avoid comparisons between P and whole groups of characters in T In this case at
+least we can get to the destination faster by going backwards for if we encounter a
+mismatch during the consideration of P at a certain location in T then we are likely
+to avoid lots of needless comparisons by signicantly shifting P relative to T using
+the characterjump heuristic The characterjump heuristic pays off big if it can be
+applied early in the testing of a potential placement of P against T Figure 132
+demonstrates a few simple applications of these heuristics
+s
+i
+
+Pattern
+
+
+
+
+
+s
+
+
+
+e
+
+
+
+
+
+
+Text
+
+
+
+h
+u
+s
+s
+i
+h
+u
+s
+s
+i
+h
+u
+s
+Figure 132 A simple example demonstrating the intuition of the BoyerMoore
+patternmatching algorithm The original comparison results in a mismatch with
+character e of the text Because that character is nowhere in the pattern the entire
+pattern is shifted beyond its location The second comparison is also a mismatch
+but the mismatched character s occurs elsewhere in the pattern The pattern is next
+shifted so that its last occurrence of s is aligned with the corresponding s in the
+text The remainder of the process is not illustrated in this gure
+wwwitebooksinfo
+

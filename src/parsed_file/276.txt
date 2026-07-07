@@ -1,0 +1,55 @@
+Chapter
+7
+Linked Lists
+Contents
+71
+Singly Linked Lists                       
+256
+711
+Implementing a Stack with a Singly Linked List       261
+712
+Implementing a Queue with a Singly Linked List       264
+72
+Circularly Linked Lists                     
+266
+721
+RoundRobin Schedulers
+                  267
+722
+Implementing a Queue with a Circularly Linked List     268
+73
+Doubly Linked Lists                      
+270
+731
+Basic Implementation of a Doubly Linked List        273
+732
+Implementing a Deque with a Doubly Linked List      275
+74
+The Positional List ADT
+                  
+277
+741
+The Positional List Abstract Data Type
+          279
+742
+Doubly Linked List Implementation              281
+75
+Sorting a Positional List                    
+285
+76
+Case Study Maintaining Access Frequencies        
+286
+761
+Using a Sorted List                      286
+762
+Using a List with the MovetoFront Heuristic        289
+77
+LinkBased vs ArrayBased Sequences
+          
+292
+78
+Exercises
+                           
+294
+wwwitebooksinfo
+

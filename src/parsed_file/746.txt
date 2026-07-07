@@ -1,0 +1,45 @@
+Appendix
+B
+Useful Mathematical Facts
+In this appendix we give several useful mathematical facts We begin with some
+combinatorial denitions and facts
+Logarithms and Exponents
+The logarithm function is dened as
+logb a  c
+if
+a  bc
+The following identities hold for logarithms and exponents
+1 logb ac  logb alogb c
+2 logb ac  logb alogb c
+3 logb ac  clogb a
+4 logb a  logc alogc b
+5 blogc a  alogc b
+6 bac  bac
+7 babc  bac
+8 babc  bac
+In addition we have the following
+Proposition B1 If a  0 b  0 and c  ab then
+logalogb  2logc2
+Justication
+It is enough to show that ab  c24 We can write
+ab
+
+a2 2abb2 a2 2abb2
+4
+
+ab2 ab2
+4
+
+ab2
+4
+
+c2
+4 
+The natural logarithm function lnx  loge x where e  271828 is the value
+of the following progression
+e  1 1
+1  1
+2  1
+3  
+wwwitebooksinfo
+

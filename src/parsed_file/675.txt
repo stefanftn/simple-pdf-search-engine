@@ -1,0 +1,63 @@
+654
+Chapter 14 Graph Algorithms
+The importance of the FloydWarshall algorithm is that it is much easier to
+implement than DFS and much faster in practice because there are relatively few
+lowlevel operations hidden within the asymptotic notation The algorithm is par
+ticularly well suited for the use of an adjacency matrix as a single bit can be used
+to designate the reachability modeled as an edge uv in the transitive closure
+However note that repeated calls to DFS results in better asymptotic perfor
+mance when the graph is sparse and represented using an adjacency list or adja
+cency map In that case a single DFS runs in Onm time and so the transitive
+closure can be computed in On2 nm time which is preferable to On3
+Python Implementation
+We conclude with a Python implementation of the FloydWarshall algorithm as
+presented in Code Fragment 1410 Although the original algorithm is described
+using a series of directed graphs 
+G0
+G1 
+Gn we create a single copy of the
+original graph using the deepcopy method of Pythons copy module and then re
+peatedly add new edges to the closure as we progress through rounds of the Floyd
+Warshall algorithm
+The algorithm requires a canonical numbering of the graphs vertices therefore
+we create a list of the vertices in the closure graph and subsequently index that list
+for our order Within the outermost loop we must consider all pairs i and j Finally
+we optimize by only iterating through all values of j after we have veried that i
+has been chosen such that vivk exists in the current version of our closure
+1
+def oyd warshallg
+2
+Return a new graph that is the transitive closure of g
+3
+closure  deepcopyg
+ imported from copy module
+4
+verts  listclosurevertices
+ make indexable list
+5
+n  lenverts
+6
+for k in rangen
+7
+for i in rangen
+8
+ verify that edge ik exists in the partial closure
+9
+if i  k and closureget edgevertsivertsk is not None
+10
+for j in rangen
+11
+ verify that edge kj exists in the partial closure
+12
+if i  j  k and closureget edgevertskvertsj is not None
+13
+ if ij not yet included add it to the closure
+14
+if closureget edgevertsivertsj is None
+15
+closureinsert edgevertsivertsj
+16
+return closure
+Code Fragment 1410 Python implementation of the FloydWarshall algorithm
+wwwitebooksinfo
+

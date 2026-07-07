@@ -1,0 +1,49 @@
+202
+Chapter 5 ArrayBased Sequences
+54
+Eciency of Pythons Sequence Types
+In the previous section we began to explore the underpinnings of Pythons list
+class in terms of implementation strategies and efciency We continue in this
+section by examining the performance of all of Pythons sequence types
+541
+Pythons List and Tuple Classes
+The nonmutating behaviors of the list class are precisely those that are supported
+by the tuple class We note that tuples are typically more memory efcient than
+lists because they are immutable therefore there is no need for an underlying
+dynamic array with surplus capacity We summarize the asymptotic efciency of
+the nonmutating behaviors of the list and tuple classes in Table 53 An explanation
+of this analysis follows
+Operation
+Running Time
+lendata
+O1
+dataj
+O1
+datacountvalue
+On
+dataindexvalue
+Ok 1
+value in data
+Ok 1
+data1  data2
+Ok 1
+similarly     
+datajk
+Ok j 1
+data1  data2
+On1 n2
+c
+data
+Ocn
+Table 53 Asymptotic performance of the nonmutating behaviors of the list and
+tuple classes Identiers data data1 and data2 designate instances of the list or
+tuple class and n n1 and n2 their respective lengths For the containment check
+and index method k represents the index of the leftmost occurrence with k  n if
+there is no occurrence For comparisons between two sequences we let k denote
+the leftmost index at which they disagree or else k  minn1n2
+ConstantTime Operations
+The length of an instance is returned in constant time because an instance explicitly
+maintains such state information The constanttime efciency of syntax dataj is
+assured by the underlying access into an array
+wwwitebooksinfo
+

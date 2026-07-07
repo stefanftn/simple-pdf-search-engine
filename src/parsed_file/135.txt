@@ -1,0 +1,45 @@
+114
+Chapter 3 Algorithm Analysis
+Focusing on the WorstCase Input
+An algorithm may run faster on some inputs than it does on others of the same size
+Thus we may wish to express the running time of an algorithm as the function of
+the input size obtained by taking the average over all possible inputs of the same
+size Unfortunately such an averagecase analysis is typically quite challenging
+It requires us to dene a probability distribution on the set of inputs which is often
+a difcult task Figure 32 schematically shows how depending on the input distri
+bution the running time of an algorithm can be anywhere between the worstcase
+time and the bestcase time For example what if inputs are really only of types
+A or D
+An averagecase analysis usually requires that we calculate expected running
+times based on a given input distribution which usually involves sophisticated
+probability theory Therefore for the remainder of this book unless we specify
+otherwise we will characterize running times in terms of the worst case as a func
+tion of the input size n of the algorithm
+Worstcase analysis is much easier than averagecase analysis as it requires
+only the ability to identify the worstcase input which is often simple Also this
+approach typically leads to better algorithms Making the standard of success for an
+algorithm to perform well in the worst case necessarily requires that it will do well
+on every input That is designing for the worst case leads to stronger algorithmic
+muscles much like a track star who always practices by running up an incline
+bestcase time
+B
+C
+D
+E
+F
+G
+averagecase time
+A
+
+Input Instance
+1 ms
+2 ms
+3 ms
+4 ms
+5 ms
+Running Time ms
+worstcase time
+Figure 32 The difference between bestcase and worstcase time Each bar repre
+sents the running time of some algorithm on a different possible input
+wwwitebooksinfo
+

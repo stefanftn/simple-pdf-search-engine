@@ -1,0 +1,41 @@
+400
+Chapter 9 Priority Queues
+P955 Write a program that can process a sequence of stock buy and sell orders
+as described in Exercise C950
+P956 Let S be a set of n points in the plane with distinct integer x and y
+coordinates Let T be a complete binary tree storing the points from S
+at its external nodes such that the points are ordered left to right by in
+creasing xcoordinates For each node v in T let Sv denote the subset of
+S consisting of points stored in the subtree rooted at v For the root r of
+T dene topr to be the point in S  Sr with maximum ycoordinate
+For every other node v dene topr to be the point in S with highest y
+coordinate in Sv that is not also the highest ycoordinate in Su where
+u is the parent of v in T if such a point exists Such labeling turns T into
+a priority search tree Describe a lineartime algorithm for turning T into
+a priority search tree Implement this approach
+P957 One of the main applications of priority queues is in operating systems
+for scheduling jobs on a CPU In this project you are to build a program
+that schedules simulated CPU jobs Your program should run in a loop
+each iteration of which corresponds to a time slice for the CPU Each job
+is assigned a priority which is an integer between 20 highest priority
+and 19 lowest priority inclusive From among all jobs waiting to be pro
+cessed in a time slice the CPU must work on a job with highest priority
+In this simulation each job will also come with a length value which is an
+integer between 1 and 100 inclusive indicating the number of time slices
+that are needed to process this job For simplicity you may assume jobs
+cannot be interruptedonce it is scheduled on the CPU a job runs for a
+number of time slices equal to its length Your simulator must output the
+name of the job running on the CPU in each time slice and must process
+a sequence of commands one per time slice each of which is of the form
+add job name with length n and priority p or no new job this slice
+P958 Develop a Python implementation of an adaptable priority queue that is
+based on an unsorted list and supports locationaware entries
+Chapter Notes
+Knuths book on sorting and searching 65 describes the motivation and history for the
+selectionsort insertionsort and heapsort algorithms The heapsort algorithm is due
+to Williams 103 and the lineartime heap construction algorithm is due to Floyd 39
+Additional algorithms and analyses for heaps and heapsort variations can be found in
+papers by Bentley 15 Carlsson 24 Gonnet and Munro 45 McDiarmid and Reed 74
+and Schaffer and Sedgewick 88
+wwwitebooksinfo
+

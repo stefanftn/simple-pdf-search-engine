@@ -1,0 +1,42 @@
+Chapter
+12
+Sorting and Selection
+Contents
+121 Why Study Sorting Algorithms
+              
+537
+122 MergeSort                           
+538
+1221 DivideandConquer                      538
+1222 ArrayBased Implementation of MergeSort
+        543
+1223 The Running Time of MergeSort
+             544
+1224 MergeSort and Recurrence Equations           546
+1225 Alternative Implementations of MergeSort
+        547
+123 QuickSort
+                          
+550
+1231 Randomized QuickSort                    557
+1232 Additional Optimizations for QuickSort           559
+124 Studying Sorting through an Algorithmic Lens       
+562
+1241 Lower Bound for Sorting
+                  562
+1242 LinearTime Sorting BucketSort and RadixSort      564
+125 Comparing Sorting Algorithms                
+567
+126 Pythons BuiltIn Sorting Functions             
+569
+1261 Sorting According to a Key Function             569
+127 Selection                            
+571
+1271 PruneandSearch                       571
+1272 Randomized QuickSelect                   572
+1273 Analyzing Randomized QuickSelect             573
+128 Exercises
+                           
+574
+wwwitebooksinfo
+

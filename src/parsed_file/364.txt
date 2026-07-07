@@ -1,0 +1,93 @@
+84 Tree Traversal Algorithms
+343
+1
+class EulerTour
+2
+Abstract base class for performing Euler tour of a tree
+3
+4
+hook previsit and hook postvisit may be overridden by subclasses
+5
+
+6
+def
+init
+self tree
+7
+Prepare an Euler tour template for given tree
+8
+self tree  tree
+9
+10
+def treeself
+11
+Return reference to the tree being traversed
+12
+return self tree
+13
+14
+def executeself
+15
+Perform the tour and return any result from post visit of root
+16
+if lenself tree  0
+17
+return self tourself treeroot 0  
+ start the recursion
+18
+19
+def tourself p d path
+20
+Perform tour of subtree rooted at Position p
+21
+22
+p
+Position of current node being visited
+23
+d
+depth of p in the tree
+24
+path
+list of indices of children on path from root to p
+25
+
+26
+self hook previsitp d path
+ pre visit p
+27
+results   
+28
+pathappend0
+ add new index to end of path before recursion
+29
+for c in self treechildrenp
+30
+resultsappendself tourc d1 path
+ recur on child s subtree
+31
+path1  1
+ increment index
+32
+pathpop 
+ remove extraneous index from end of path
+33
+answer  self hook postvisitp d path results
+ post visit p
+34
+return answer
+35
+36
+def hook previsitself p d path
+ can be overridden
+37
+pass
+38
+39
+def hook postvisitself p d path results
+ can be overridden
+40
+pass
+Code Fragment 828 An EulerTour base class providing a framework for perform
+ing Euler tour traversals of a tree
+wwwitebooksinfo
+

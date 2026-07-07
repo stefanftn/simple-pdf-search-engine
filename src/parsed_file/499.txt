@@ -1,0 +1,50 @@
+478
+Chapter 11 Search Trees
+1121
+Python Framework for Balancing Search Trees
+Our TreeMap class introduced in Section 1114 is a concrete map implementation
+that does not perform any explicit balancing operations However we designed
+that class to also serve as a base class for other subclasses that implement more
+advanced treebalancing algorithms A summary of our inheritance hierarchy is
+shown in Figure 1110
+Section 1132
+MapBase
+Section 831
+Section 1143
+TreeMap
+SplayTreeMap
+Section 1114
+Section 1162
+RedBlackTreeMap
+Section 1014
+LinkedBinaryTree
+AVLTreeMap
+Figure 1110 Our hierarchy of balanced search trees with references to where they
+are dened Recall that TreeMap inherits multiply from LinkedBinaryTree and
+MapBase
+Hooks for Rebalancing Operations
+Our implementation of the basic map operations in Section 1114 includes strategic
+calls to three nonpublic methods that serve as hooks for rebalancing algorithms
+ A call to rebalance insertp is made from within the
+setitem
+method
+immediately after a new node is added to the tree at position p
+ A call to rebalance deletep is made each time a node has been deleted
+from the tree with position p identifying the parent of the node that has just
+been removed Formally this hook is called from within the public deletep
+method which is indirectly invoked by the public
+delitem
+k behavior
+ We also provide a hook rebalance accessp that is called when an item at
+position p of a tree is accessed through a public method such as
+getitem
+
+This hook is used by the splay tree structure see Section 114 to restructure
+a tree so that more frequently accessed items are brought closer to the root
+We provide trivial declarations of these three methods in Code Fragment 1110
+having bodies that do nothing using the pass statement A subclass of TreeMap
+may override any of these methods to implement a nontrivial action to rebalance
+a tree This is another example of the template method design pattern as seen in
+Section 846
+wwwitebooksinfo
+

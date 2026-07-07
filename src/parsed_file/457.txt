@@ -1,0 +1,71 @@
+436
+Chapter 10 Maps Hash Tables and Skip Lists
+Maintaining a Maxima Set with a Sorted Map
+We can store the set of maxima pairs in a sorted map M so that the cost is the
+key eld and performance speed is the value eld We can then implement opera
+tions addc p which adds a new costperformance pair c p and bestc which
+returns the best pair with cost at most c as shown in Code Fragment 1011
+1
+class CostPerformanceDatabase
+2
+Maintain a database of maximal costperformance pairs
+3
+4
+def
+init
+self
+5
+Create an empty database
+6
+self M  SortedTableMap 
+ or a more ecient sorted map
+7
+8
+def bestself c
+9
+Return costperformance pair with largest cost not exceeding c
+10
+11
+Return None if there is no such pair
+12
+
+13
+return self Mnd lec
+14
+15
+def addself c p
+16
+Add new entry with cost c and performance p
+17
+ determine if cp is dominated by an existing pair
+18
+other  self Mnd lec
+ other is at least as cheap as c
+19
+if other is not None and other1  p  if its performance is as good
+20
+return
+ cp is dominated so ignore
+21
+self Mc  p
+ else add cp to database
+22
+ and now remove any pairs that are dominated by cp
+23
+other  self Mnd gtc
+ other more expensive than c
+24
+while other is not None and other1  p
+25
+del self Mother0
+26
+other  self Mnd gtc
+Code Fragment 1011 An implementation of a class maintaining a set of maxima
+costperformance pairs using a sorted map
+Unfortunately if we implement M using the SortedTableMap the add behavior
+has On worstcase running time If on the other hand we implement M using
+a skip list which we next describe we can perform bestc queries in Ologn
+expected time and addc p updates in O1 rlogn expected time where r is
+the number of points removed
+wwwitebooksinfo
+

@@ -1,0 +1,53 @@
+546
+Chapter 12 Sorting and Selection
+1224
+MergeSort and Recurrence Equations 
+There is another way to justify that the running time of the mergesort algorithm is
+Onlogn Proposition 122 Namely we can deal more directly with the recursive
+nature of the mergesort algorithm In this section we present such an analysis of
+the running time of mergesort and in so doing introduce the mathematical concept
+of a recurrence equation also known as recurrence relation
+Let the function tn denote the worstcase running time of mergesort on an
+input sequence of size n Since mergesort is recursive we can characterize func
+tion tn by means of an equation where the function tn is recursively expressed
+in terms of itself In order to simplify our characterization of tn let us restrict
+our attention to the case when n is a power of 2 We leave the problem of showing
+that our asymptotic characterization still holds in the general case as an exercise
+In this case we can specify the denition of tn as
+tn 
+ b
+if n 1
+2tn2cn
+otherwise
+An expression such as the one above is called a recurrence equation since the
+function appears on both the left and righthand sides of the equal sign Although
+such a characterization is correct and accurate what we really desire is a bigOh
+type of characterization of tn that does not involve the function tn itself That
+is we want a closedform characterization of tn
+We can obtain a closedform solution by applying the denition of a recurrence
+equation assuming n is relatively large For example after one more application
+of the equation above we can write a new recurrence for tn as
+tn
+
+22tn22cn2cn
+
+22tn222cn2cn  22tn222cn
+If we apply the equation again we get tn  23tn23  3cn At this point we
+should see a pattern emerging so that after applying this equation i times we get
+tn
+
+2itn2iicn
+The issue that remains then is to determine when to stop this process To see when
+to stop recall that we switch to the closed form tn  b when n 1 which will
+occur when 2i  n In other words this will occur when i  logn Making this
+substitution then yields
+tn
+
+2logntn2lognlogncn
+
+nt1cnlogn
+
+nbcnlogn
+That is we get an alternative justication of the fact that tn is Onlogn
+wwwitebooksinfo
+

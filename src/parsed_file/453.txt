@@ -1,0 +1,85 @@
+432
+Chapter 10 Maps Hash Tables and Skip Lists
+78
+def nd geself k
+79
+Return keyvalue pair with least key greater than or equal to k
+80
+j  self nd indexk 0 lenself table 1
+ j s key  k
+81
+if j  lenself table
+82
+return self tablej key self tablej value
+83
+else
+84
+return None
+85
+86
+def nd ltself k
+87
+Return keyvalue pair with greatest key strictly less than k
+88
+j  self nd indexk 0 lenself table 1
+ j s key  k
+89
+if j  0
+90
+return self tablej1 key self tablej1 value  Note use of j1
+91
+else
+92
+return None
+93
+94
+def nd gtself k
+95
+Return keyvalue pair with least key strictly greater than k
+96
+j  self nd indexk 0 lenself table 1
+ j s key  k
+97
+if j  lenself table and self tablej key  k
+98
+j  1
+ advanced past match
+99
+if j  lenself table
+100
+return self tablej key self tablej value
+101
+else
+102
+return None
+103
+104
+def nd rangeself start stop
+105
+Iterate all keyvalue pairs such that start  key  stop
+106
+107
+If start is None iteration begins with minimum key of map
+108
+If stop is None iteration continues through the maximum key of map
+109
+
+110
+if start is None
+111
+j  0
+112
+else
+113
+j  self nd indexstart 0 lenself table1
+ nd rst result
+114
+while j  lenself table and stop is None or self tablej key  stop
+115
+yield self tablej key self tablej value
+116
+j  1
+Code Fragment 1010 An implementation of a SortedTableMap class continued
+from Code Fragments 109 and 1010 We omit the nd le method due to space
+wwwitebooksinfo
+

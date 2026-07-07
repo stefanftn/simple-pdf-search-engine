@@ -1,0 +1,74 @@
+240
+Chapter 6 Stacks Queues and Deques
+621
+The Queue Abstract Data Type
+Formally the queue abstract data type denes a collection that keeps objects in a
+sequence where element access and deletion are restricted to the rst element in
+the queue and element insertion is restricted to the back of the sequence This
+restriction enforces the rule that items are inserted and deleted in a queue accord
+ing to the rstin rstout FIFO principle The queue abstract data type ADT
+supports the following two fundamental methods for a queue Q
+Qenqueuee Add element e to the back of queue Q
+Qdequeue Remove and return the rst element from queue Q
+an error occurs if the queue is empty
+The queue ADT also includes the following supporting methods with rst being
+analogous to the stacks top method
+Qrst Return a reference to the element at the front of queue Q
+without removing it an error occurs if the queue is empty
+Qis empty Return True if queue Q does not contain any elements
+lenQ Return the number of elements in queue Q in Python
+we implement this with the special method
+len
+
+By convention we assume that a newly created queue is empty and that there
+is no a priori bound on the capacity of the queue Elements added to the queue can
+have arbitrary type
+Example 64 The following table shows a series of queue operations and their
+effects on an initially empty queue Q of integers
+Operation
+Return Value
+rst Q last
+Qenqueue5
+
+5
+Qenqueue3
+
+5 3
+lenQ
+2
+5 3
+Qdequeue
+5
+3
+Qis empty
+False
+3
+Qdequeue
+3
+ 
+Qis empty
+True
+ 
+Qdequeue
+error
+ 
+Qenqueue7
+
+7
+Qenqueue9
+
+7 9
+Qrst
+7
+7 9
+Qenqueue4
+
+7 9 4
+lenQ
+3
+7 9 4
+Qdequeue
+7
+9 4
+wwwitebooksinfo
+

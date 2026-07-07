@@ -1,0 +1,71 @@
+76 Case Study Maintaining Access Frequencies
+291
+1
+class FavoritesListMTFFavoritesList
+2
+List of elements ordered with movetofront heuristic
+3
+4
+ we override move up to provide movetofront semantics
+5
+def move upself p
+6
+Move accessed item at Position p to front of list
+7
+if p  self datarst
+8
+self dataadd rstself datadeletep
+ deletereinsert
+9
+10
+ we override top because list is no longer sorted
+11
+def topself k
+12
+Generate sequence of top k elements in terms of access count
+13
+if not 1  k  lenself
+14
+raise ValueError Illegal value for k 
+15
+16
+ we begin by making a copy of the original list
+17
+temp  PositionalList
+18
+for item in self data
+ positional lists support iteration
+19
+tempadd lastitem
+20
+21
+ we repeatedly nd report and remove element with largest count
+22
+for j in rangek
+23
+ nd and report next highest from temp
+24
+highPos  temprst
+25
+walk  tempafterhighPos
+26
+while walk is not None
+27
+if walkelement count  highPoselement count
+28
+highPos  walk
+29
+walk  tempafterwalk
+30
+ we have found the element with highest count
+31
+yield highPoselement value
+ report element to user
+32
+tempdeletehighPos
+ remove from temp list
+Code Fragment 720 Class FavoritesListMTF implementing the movetofront
+heuristic This class extends FavoritesList Code Fragments 718 and 719 and
+overrides methods move up and top
+wwwitebooksinfo
+

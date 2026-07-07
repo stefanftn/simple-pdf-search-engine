@@ -1,0 +1,73 @@
+680
+Chapter 14 Graph Algorithms
+Python Implementation
+Code Fragment 1418 presents a Python implementation of Kruskals algorithm As
+with our implementation of the PrimJarn
+k algorithm the minimum spanning tree
+is returned in the form of a list of edges As a consequence of Kruskals algorithm
+those edges will be reported in nondecreasing order of their weights
+Our implementation assumes use of a Partition class for managing the cluster
+partition An implementation of the Partition class is presented in Section 1473
+1
+def MST Kruskalg
+2
+Compute a minimum spanning tree of a graph using Kruskal s algorithm
+3
+4
+Return a list of edges that comprise the MST
+5
+6
+The elements of the graph s edges are assumed to be weights
+7
+
+8
+tree   
+ list of edges in spanning tree
+9
+pq  HeapPriorityQueue 
+ entries are edges in G with weights as key
+10
+forest  Partition 
+ keeps track of forest clusters
+11
+position   
+ map each node to its Partition entry
+12
+13
+for v in gvertices
+14
+positionv  forestmake groupv
+15
+16
+for e in gedges
+17
+pqaddeelement e
+ edges element is assumed to be its weight
+18
+19
+size  gvertex count
+20
+while lentree  size 1 and not pqis empty
+21
+ tree not spanning and unprocessed edges remain
+22
+weightedge  pqremove min
+23
+uv  edgeendpoints
+24
+a  forestndpositionu
+25
+b  forestndpositionv
+26
+if a  b
+27
+treeappendedge
+28
+forestunionab
+29
+30
+return tree
+Code Fragment 1418 Python implementation of Kruskals algorithm for the mini
+mum spanning tree problem
+wwwitebooksinfo
+

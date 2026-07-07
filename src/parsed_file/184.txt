@@ -1,0 +1,52 @@
+42 Analyzing Recursive Algorithms
+163
+Justication
+To prove this claim a crucial fact is that with each recursive call
+the number of candidate entries still to be searched is given by the value
+highlow 1
+Moreover the number of remaining candidates is reduced by at least one half with
+each recursive call Specically from the denition of mid the number of remain
+ing candidates is either
+mid1low 1 
+low high
+2
+
+low highlow 1
+2
+or
+highmid11  high
+low high
+2
+
+highlow 1
+2
+
+Initially the number of candidates is n after the rst call in a binary search it is at
+most n2 after the second call it is at most n4 and so on In general after the jth
+call in a binary search the number of candidate entries remaining is at most n2j
+In the worst case an unsuccessful search the recursive calls stop when there are no
+more candidate entries Hence the maximum number of recursive calls performed
+is the smallest integer r such that
+n
+2r  1
+In other words recalling that we omit a logarithms base when it is 2 r  logn
+Thus we have
+r  logn1
+which implies that binary search runs in Ologn time
+Computing Disk Space Usage
+Our nal recursive algorithm from Section 41 was that for computing the overall
+disk space usage in a specied portion of a le system To characterize the prob
+lem size for our analysis we let n denote the number of lesystem entries in the
+portion of the le system that is considered For example the le system portrayed
+in Figure 46 has n  19 entries
+To characterize the cumulative time spent for an initial call to the disk usage
+function we must analyze the total number of recursive invocations that are made
+as well as the number of operations that are executed within those invocations
+We begin by showing that there are precisely n recursive invocations of the
+function in particular one for each entry in the relevant portion of the le system
+Intuitively this is because a call to disk usage for a particular entry e of the le
+system is only made from within the for loop of Code Fragment 45 when process
+ing the entry for the unique directory that contains e and that entry will only be
+explored once
+wwwitebooksinfo
+

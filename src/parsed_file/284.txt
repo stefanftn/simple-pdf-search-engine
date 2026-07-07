@@ -1,0 +1,54 @@
+71 Singly Linked Lists
+263
+40
+def popself
+41
+Remove and return the element from the top of the stack ie LIFO
+42
+43
+Raise Empty exception if the stack is empty
+44
+
+45
+if selfis empty
+46
+raise Empty Stack is empty 
+47
+answer  self head element
+48
+self head  self head next
+ bypass the former top node
+49
+self size  1
+50
+return answer
+Code Fragment 76 Implementation of a stack ADT using a singly linked list con
+tinued from Code Fragment 75
+When implementing the top method the goal is to return the element that is
+at the top of the stack When the stack is empty we raise an Empty exception as
+originally dened in Code Fragment 61 of Chapter 6 When the stack is nonempty
+self head is a reference to the rst node of the linked list The top element can be
+identied as self head element
+Our implementation of pop essentially mirrors the pseudocode given in Code
+Fragment 73 except that we maintain a local reference to the element that is stored
+at the node that is being removed and we return that element to the caller of pop
+The analysis of our LinkedStack operations is given in Table 71 We see that
+all of the methods complete in worstcase constant time This is in contrast to the
+amortized bounds for the ArrayStack that were given in Table 62
+Operation
+Running Time
+Spushe
+O1
+Spop
+O1
+Stop
+O1
+lenS
+O1
+Sis empty
+O1
+Table 71 Performance of our LinkedStack implementation All bounds are worst
+case and our space usage is On where n is the current number of elements in the
+stack
+wwwitebooksinfo
+

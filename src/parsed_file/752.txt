@@ -1,0 +1,49 @@
+Appendix B Useful Mathematical Facts
+731
+Useful Mathematical Techniques
+To compare the growth rates of different functions it is sometimes helpful to apply
+the following rule
+Proposition B24 LH
+opitals Rule If we have limnfn  and we
+have limngn   then limnfngn  limnf ngn where
+f n and gn respectively denote the derivatives of fn and gn
+In deriving an upper or lower bound for a summation it is often useful to split
+a summation as follows
+n
+
+i1
+fi 
+j
+
+i1
+fi 
+n
+
+i j1
+fi
+Another useful technique is to bound a sum by an integral If f is a nonde
+creasing function then assuming the following terms are dened
+Z b
+a1
+fxdx 
+b
+
+ia
+fi 
+Z b1
+a
+fxdx
+There is a general form of recurrence relation that arises in the analysis of
+divideandconquer algorithms
+Tn  aTnb fn
+for constants a 1 and b  1
+Proposition B25 Let Tn be dened as above Then
+1 If fn is Onlogb a for some constant   0 then Tn is nlogb a
+2 If fn is nlogb a logk n for a xed nonnegative integer k 0 then Tn is
+nlogb a logk1 n
+3 If fn is nlogb a for some constant   0 and if afnb c fn then
+Tn is  fn
+This proposition is known as the master method for characterizing divideand
+conquer recurrence relations asymptotically
+wwwitebooksinfo
+

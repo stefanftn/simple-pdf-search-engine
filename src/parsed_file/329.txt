@@ -1,0 +1,58 @@
+308
+Chapter 8 Trees
+40
+  concrete methods implemented in this class 
+41
+def is rootself p
+42
+Return True if Position p represents the root of the tree
+43
+return selfroot   p
+44
+45
+def is leafself p
+46
+Return True if Position p does not have any children
+47
+return selfnum childrenp  0
+48
+49
+def is emptyself
+50
+Return True if the tree is empty
+51
+return lenself  0
+Code Fragment 82 Some concrete methods of our Tree abstract base class
+813
+Computing Depth and Height
+Let p be the position of a node of a tree T The depth of p is the number of
+ancestors of p excluding p itself For example in the tree of Figure 82 the node
+storing International has depth 2 Note that this denition implies that the depth of
+the root of T is 0 The depth of p can also be recursively dened as follows
+ If p is the root then the depth of p is 0
+ Otherwise the depth of p is one plus the depth of the parent of p
+Based on this denition we present a simple recursive algorithm depth in Code
+Fragment 83 for computing the depth of a position p in Tree T This method calls
+itself recursively on the parent of p and adds 1 to the value returned
+52
+def depthself p
+53
+Return the number of levels separating Position p from the root
+54
+if selfis rootp
+55
+return 0
+56
+else
+57
+return 1  selfdepthselfparentp
+Code Fragment 83 Method depth of the Tree class
+The running time of Tdepthp for position p is Odp 1 where dp denotes
+the depth of p in the tree T because the algorithm performs a constanttime recur
+sive step for each ancestor of p Thus algorithm Tdepthp runs in On worst
+case time where n is the total number of positions of T because a position of T
+may have depth n1 if all nodes form a single branch Although such a running
+time is a function of the input size it is more informative to characterize the running
+time in terms of the parameter dp as this parameter may be much smaller than n
+wwwitebooksinfo
+

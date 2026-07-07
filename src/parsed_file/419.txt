@@ -1,0 +1,48 @@
+398
+Chapter 9 Priority Queues
+C934 We can represent a path from the root to a given node of a binary tree
+by means of a binary string where 0 means go to the left child and 1
+means go to the right child For example the path from the root to the
+node storing 8W in the heap of Figure 912a is represented by 101
+Design an Ologntime algorithm for nding the last node of a complete
+binary tree with n nodes based on the above representation Show how
+this algorithm can be used in the implementation of a complete binary tree
+by means of a linked structure that does not keep a reference to the last
+node
+C935 Given a heap T and a key k give an algorithm to compute all the entries
+in T having a key less than or equal to k For example given the heap of
+Figure 912a and query k  7 the algorithm should report the entries with
+keys 2 4 5 6 and 7 but not necessarily in this order Your algorithm
+should run in time proportional to the number of entries returned and
+should not modify the heap
+C936 Provide a justication of the time bounds in Table 94
+C937 Give an alternative analysis of bottomup heap construction by showing
+the following summation is O1 for any positive integer h
+h
+
+i1
+	
+i2i
+
+C938 Suppose two binary trees T1 and T2 hold entries satisfying the heaporder
+property but not necessarily the complete binary tree property Describe
+a method for combining T1 and T2 into a binary tree T whose nodes hold
+the union of the entries in T1 and T2 and also satisfy the heaporder prop
+erty Your algorithm should run in time Oh1  h2 where h1 and h2 are
+the respective heights of T1 and T2
+C939 Implement a heappushpop method for the HeapPriorityQueue class with
+semantics akin to that described for the heapq module in Section 937
+C940 Implement a heapreplace method for the HeapPriorityQueue class with
+semantics akin to that described for the heapq module in Section 937
+C941 Tamarindo Airlines wants to give a rstclass upgrade coupon to their top
+logn frequent yers based on the number of miles accumulated where
+n is the total number of the airlines frequent yers The algorithm they
+currently use which runs in Onlogn time sorts the yers by the number
+of miles own and then scans the sorted list to pick the top logn yers
+Describe an algorithm that identies the top logn yers in On time
+C942 Explain how the k largest elements from an unordered collection of size n
+can be found in time Onklogn using a maximumoriented heap
+C943 Explain how the k largest elements from an unordered collection of size n
+can be found in time Onlogk using Ok auxiliary space
+wwwitebooksinfo
+

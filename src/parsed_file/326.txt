@@ -1,0 +1,36 @@
+81 General Trees
+305
+812
+The Tree Abstract Data Type
+As we did with positional lists in Section 74 we dene a tree ADT using the
+concept of a position as an abstraction for a node of a tree An element is stored
+at each position and positions satisfy parentchild relationships that dene the tree
+structure A position object for a tree supports the method
+pelement Return the element stored at position p
+The tree ADT then supports the following accessor methods allowing a user to
+navigate the various positions of a tree
+Troot Return the position of the root of tree T
+or None if T is empty
+Tis rootp Return True if position p is the root of Tree T
+Tparentp Return the position of the parent of position p
+or None if p is the root of T
+Tnum childrenp Return the number of children of position p
+Tchildrenp Generate an iteration of the children of position p
+Tis leafp Return True if position p does not have any children
+lenT Return the number of positions and hence elements that
+are contained in tree T
+Tis empty Return True if tree T does not contain any positions
+Tpositions Generate an iteration of all positions of tree T
+iterT Generate an iteration of all elements stored within tree T
+Any of the above methods that accepts a position as an argument should generate a
+ValueError if that position is invalid for T
+If a tree T is ordered then Tchildrenp reports the children of p in the natural
+order If p is a leaf then Tchildrenp generates an empty iteration In similar
+regard if tree T is empty then both Tpositions and iterT generate empty iter
+ations We will discuss general means for iterating through all positions of a tree in
+Sections 84
+We do not dene any methods for creating or modifying trees at this point
+We prefer to describe different tree update methods in conjunction with specic
+implementations of the tree interface and specic applications of trees
+wwwitebooksinfo
+

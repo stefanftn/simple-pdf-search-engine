@@ -1,0 +1,44 @@
+694
+Chapter 14 Graph Algorithms
+C1471 Suppose you are given a timetable which consists of
+ A set A of n airports and for each airport a in A a minimum con
+necting time ca
+ A set F of m ights and the following for each ight f in F
+Origin airport a1 f in A
+Destination airport a2 f in A
+Departure time t1 f
+Arrival time t2 f
+Describe an efcient algorithm for the ight scheduling problem In this
+problem we are given airports a and b and a time t and we wish to com
+pute a sequence of ights that allows one to arrive at the earliest possible
+time in b when departing from a at or after time t Minimum connecting
+times at intermediate airports must be observed What is the running time
+of your algorithm as a function of n and m
+C1472 Suppose we are given a directed graph 
+G with n vertices and let M be the
+nn adjacency matrix corresponding to 
+G
+a Let the product of M with itself M2 be dened for 1 i j n as
+follows
+M2i j  Mi1M1 jMinMn j
+where  is the Boolean or operator and  is Boolean and
+Given this denition what does M2i j  1 imply about the ver
+tices i and j What if M2i j  0
+b Suppose M4 is the product of M2 with itself What do the entries of
+M4 signify How about the entries of M5  M4M In general
+what information is contained in the matrix Mp
+c Now suppose that 
+G is weighted and assume the following
+1 for 1 i n Mii  0
+2 for 1 i j n Mi j  weighti j if i j is in E
+3 for 1 i j n Mi j  if i j is not in E
+Also let M2 be dened for 1 i j n as follows
+M2i j  minMi1M1 jMinMn j
+If M2i j  k what may we conclude about the relationship be
+tween vertices i and j
+C1473 Karen has a new way to do path compression in a treebased unionnd
+partition data structure starting at a position p She puts all the positions
+that are on the path from p to the root in a set S Then she scans through
+S and sets the parent pointer of each position in S to its parents parent
+wwwitebooksinfo
+

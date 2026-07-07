@@ -1,0 +1,64 @@
+304
+Chapter 8 Trees
+Ordered Trees
+A tree is ordered if there is a meaningful linear order among the children of each
+node that is we purposefully identify the children of a node as being the rst
+second third and so on Such an order is usually visualized by arranging siblings
+left to right according to their order
+Example 83 The components of a structured document such as a book are hier
+archically organized as a tree whose internal nodes are parts chapters and sections
+and whose leaves are paragraphs tables gures and so on See Figure 86 The
+root of the tree corresponds to the book itself We could in fact consider expanding
+the tree further to show paragraphs consisting of sentences sentences consisting of
+words and words consisting of characters Such a tree is an example of an ordered
+tree because there is a welldened order among the children of each node
+
+
+
+
+
+
+
+Book
+Part A
+Part B
+References
+Preface
+
+
+
+
+Ch 1
+Ch 5
+Ch 6
+Ch 9
+
+
+
+
+
+
+
+
+ 14
+ 11
+ 57
+ 51
+ 96
+ 91
+ 65
+ 61
+Figure 86 An ordered tree associated with a book
+Lets look back at the other examples of trees that we have described thus far
+and consider whether the order of children is signicant A family tree that de
+scribes generational relationships as in Figure 81 is often modeled as an ordered
+tree with siblings ordered according to their birth
+In contrast an organizational chart for a company as in Figure 82 is typically
+considered an unordered tree Likewise when using a tree to describe an inher
+itance hierarchy as in Figure 84 there is no particular signicance to the order
+among the subclasses of a parent class Finally we consider the use of a tree in
+modeling a computers le system as in Figure 83 Although an operating system
+often displays entries of a directory in a particular order eg alphabetical chrono
+logical such an order is not typically inherent to the le systems representation
+wwwitebooksinfo
+

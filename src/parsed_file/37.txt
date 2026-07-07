@@ -1,0 +1,50 @@
+16
+Chapter 1 Python Primer
+a partial order but not a total order as disjoint sets are neither less than equal
+to or greater than each other Sets also support many fundamental behaviors
+through named methods eg add remove we will explore their functionality
+more fully in Chapter 10
+Dictionaries like sets do not maintain a welldened order on their elements
+Furthermore the concept of a subset is not typically meaningful for dictionaries so
+the dict class does not support operators such as  Dictionaries support the notion
+of equivalence with d1  d2 if the two dictionaries contain the same set of key
+value pairs The most widely used behavior of dictionaries is accessing a value
+associated with a particular key k with the indexing syntax dk The supported
+operators are as follows
+dkey
+value associated with given key
+dkey  value
+set or reset the value associated with given key
+del dkey
+remove key and its associated value from dictionary
+key in d
+containment check
+key not in d
+noncontainment check
+d1  d2
+d1 is equivalent to d2
+d1  d2
+d1 is not equivalent to d2
+Dictionaries also support many useful behaviors through named methods which
+we explore more fully in Chapter 10
+Extended Assignment Operators
+Python supports an extended assignment operator for most binary operators for
+example allowing a syntax such as count  5 By default this is a shorthand for
+the more verbose count  count  5 For an immutable type such as a number or
+a string one should not presume that this syntax changes the value of the existing
+object but instead that it will reassign the identier to a newly constructed value
+See discussion of Figure 13 However it is possible for a type to redene such
+semantics to mutate the object as the list class does for the  operator
+alpha  1 2 3
+beta  alpha
+ an alias for alpha
+beta  4 5
+ extends the original list with two more elements
+beta  beta  6 7
+ reassigns beta to a new list 1 2 3 4 5 6 7
+printalpha
+ will be 1 2 3 4 5
+This example demonstrates the subtle difference between the list semantics for the
+syntax beta  foo versus beta  beta  foo
+wwwitebooksinfo
+

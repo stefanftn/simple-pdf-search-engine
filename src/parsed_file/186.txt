@@ -1,0 +1,50 @@
+43 Recursion Run Amok
+165
+43
+Recursion Run Amok
+Although recursion is a very powerful tool it can easily be misused in various ways
+In this section we examine several problems in which a poorly implemented recur
+sion causes drastic inefciency and we discuss some strategies for recognizing and
+avoid such pitfalls
+We begin by revisiting the element uniqueness problem dened on page 135
+of Section 333 We can use the following recursive formulation to determine if
+all n elements of a sequence are unique As a base case when n  1 the elements
+are trivially unique For n 2 the elements are unique if and only if the rst n1
+elements are unique the last n1 items are unique and the rst and last elements
+are different as that is the only pair that was not already checked as a subcase A
+recursive implementation based on this idea is given in Code Fragment 46 named
+unique3 to differentiate it from unique1 and unique2 from Chapter 3
+1
+def unique3S start stop
+2
+Return True if there are no duplicate elements in slice Sstartstop
+3
+if stop start  1 return True
+ at most one item
+4
+elif not uniqueS start stop1 return False  rst part has duplicate
+5
+elif not uniqueS start1 stop return False  second part has duplicate
+6
+else return Sstart  Sstop1
+ do rst and last dier
+Code Fragment 46 Recursive unique3 for testing element uniqueness
+Unfortunately this is a terribly inefcient use of recursion The nonrecursive
+part of each call uses O1 time so the overall running time will be proportional to
+the total number of recursive invocations To analyze the problem we let n denote
+the number of entries under consideration that is let n stop start
+If n  1 then the running time of unique3 is O1 since there are no recursive
+calls for this case In the general case the important observation is that a single call
+to unique3 for a problem of size n may result in two recursive calls on problems of
+size n 1 Those two calls with size n 1 could in turn result in four calls two
+each with a range of size n 2 and thus eight calls with size n 3 and so on
+Thus in the worst case the total number of function calls is given by the geometric
+summation
+1242n1
+which is equal to 2n 1 by Proposition 35 Thus the running time of function
+unique3 is O2n This is an incredibly inefcient function for solving the ele
+ment uniqueness problem Its inefciency comes not from the fact that it uses
+recursionit comes from the fact that it uses recursion poorly which is something
+we address in Exercise C411
+wwwitebooksinfo
+

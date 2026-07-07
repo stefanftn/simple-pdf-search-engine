@@ -1,0 +1,55 @@
+113 AVL Trees
+483
+By substituting the above value of i in Formula 113 we obtain for h 3
+nh
+
+2h
+21 n
+
+h2
+h
+2
+
+2
+
+
+2h
+21n1
+
+2
+h
+2 1
+114
+By taking logarithms of both sides of Formula 114 we obtain
+lognh  h
+2 1
+from which we get
+h  2lognh2
+115
+which implies that an AVL tree storing n entries has height at most 2logn2
+By Proposition 112 and the analysis of binary search trees given in Section 111
+the operation
+getitem
+ in a map implemented with an AVL tree runs in time
+Ologn where n is the number of items in the map Of course we still have to
+show how to maintain the heightbalance property after an insertion or deletion
+1131
+Update Operations
+Given a binary search tree T we say that a position is balanced if the absolute
+value of the difference between the heights of its children is at most 1 and we say
+that it is unbalanced otherwise Thus the heightbalance property characterizing
+AVL trees is equivalent to saying that every position is balanced
+The insertion and deletion operations for AVL trees begin similarly to the corre
+sponding operations for standard binary search trees but with postprocessing for
+each operation to restore the balance of any portions of the tree that are adversely
+affected by the change
+Insertion
+Suppose that tree T satises the heightbalance property and hence is an AVL tree
+prior to the insertion of a new item An insertion of a new item in a binary search
+tree as described in Section 1113 results in a new node at a leaf position p This
+action may violate the heightbalance property see for example Figure 1112a
+yet the only positions that may become unbalanced are ancestors of p because
+those are the only positions whose subtrees have changed Therefore let us de
+scribe how to restructure T to x any unbalance that may have occurred
+wwwitebooksinfo
+

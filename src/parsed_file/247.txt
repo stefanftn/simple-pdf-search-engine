@@ -1,0 +1,44 @@
+226
+Chapter 5 ArrayBased Sequences
+C518 Give a formal proof that any sequence of n append or pop operations on
+an initially empty dynamic array takes On time if using the strategy
+described in Exercise C516
+C519 Consider a variant of Exercise C516 in which an array of capacity N is
+resized to capacity precisely that of the number of elements any time the
+number of elements in the array goes strictly below N4 Give a formal
+proof that any sequence of n append or pop operations on an initially
+empty dynamic array takes On time
+C520 Consider a variant of Exercise C516 in which an array of capacity N is
+resized to capacity precisely that of the number of elements any time the
+number of elements in the array goes strictly below N2 Show that there
+exists a sequence of n operations that requires n2 time to execute
+C521 In Section 542 we described four different ways to compose a long
+string 1 repeated concatenation 2 appending to a temporary list and
+then joining 3 using list comprehension with join and 4 using genera
+tor comprehension with join Develop an experiment to test the efciency
+of all four of these approaches and report your ndings
+C522 Develop an experiment to compare the relative efciency of the extend
+method of Pythons list class versus using repeated calls to append to
+accomplish the equivalent task
+C523 Based on the discussion of page 207 develop an experiment to compare
+the efciency of Pythons list comprehension syntax versus the construc
+tion of a list by means of repeated calls to append
+C524 Perform experiments to evaluate the efciency of the remove method of
+Pythons list class as we did for insert on page 205 Use known values so
+that all removals occur either at the beginning middle or end of the list
+Report your results akin to Table 55
+C525 The syntax dataremovevalue for Python list data removes only the rst
+occurrence of element value from the list Give an implementation of a
+function with signature remove alldata value that removes all occur
+rences of value from the given list such that the worstcase running time
+of the function is On on a list with n elements Not that it is not efcient
+enough in general to rely on repeated calls to remove
+C526 Let B be an array of size n 6 containing integers from 1 to n5 inclu
+sive with exactly ve repeated Describe a good algorithm for nding the
+ve integers in B that are repeated
+C527 Given a Python list L of n positive integers each represented with k 
+logn 1 bits describe an Ontime method for nding a kbit integer
+not in L
+C528 Argue why any solution to the previous problem must run in n time
+wwwitebooksinfo
+

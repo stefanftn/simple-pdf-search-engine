@@ -1,0 +1,45 @@
+106 Exercises
+453
+R1012 What is the result of Exercise R109 when collisions are handled by dou
+ble hashing using the secondary hash function hk  7k mod 7
+R1013 What is the worstcase time for putting n entries in an initially empty hash
+table with collisions resolved by chaining What is the best case
+R1014 Show the result of rehashing the hash table shown in Figure 106 into a
+table of size 19 using the new hash function hk  3k mod 17
+R1015 Our HashMapBase class maintains a load factor  05 Reimplement
+that class to allow the user to specify the maximum load and adjust the
+concrete subclasses accordingly
+R1016 Give a pseudocode description of an insertion into a hash table that uses
+quadratic probing to resolve collisions assuming we also use the trick of
+replacing deleted entries with a special deactivated entry object
+R1017 Modify our ProbeHashMap to use quadratic probing
+R1018 Explain why a hash table is not suited to implement a sorted map
+R1019 Describe how a sorted list implemented as a doubly linked list could be
+used to implement the sorted map ADT
+R1020 What is the worstcase asymptotic running time for performing n deletions
+from a SortedTableMap instance that initially contains 2n entries
+R1021 Consider the following variant of the nd index method from Code Frag
+ment 108 in the context of the SortedTableMap class
+def nd indexself k low high
+if high  low
+return high  1
+else
+mid  low  high  2
+if self tablemid key  k
+return self nd indexk mid  1 high
+else
+return self nd indexk low mid 1
+Does this always produce the same result as the original version Justify
+your answer
+R1022 What is the expected running time of the methods for maintaining a max
+ima set if we insert n pairs such that each pair has lower cost and perfor
+mance than one before it What is contained in the sorted map at the end
+of this series of operations What if each pair had a lower cost and higher
+performance than the one before it
+R1023 Draw an example skip list S that results from performing the following
+series of operations on the skip list shown in Figure 1013 del S38
+S48 
+x  S24 
+y  del S55 Record your coin ips as well
+wwwitebooksinfo
+

@@ -1,0 +1,45 @@
+15 Functions
+23
+15
+Functions
+In this section we explore the creation of and use of functions in Python As we
+did in Section 122 we draw a distinction between functions and methods We
+use the general term function to describe a traditional stateless function that is in
+voked without the context of a particular class or an instance of that class such as
+sorteddata We use the more specic term method to describe a member function
+that is invoked upon a specic object using an objectoriented message passing syn
+tax such as datasort In this section we only consider pure functions methods
+will be explored with more general objectoriented principles in Chapter 2
+We begin with an example to demonstrate the syntax for dening functions in
+Python The following function counts the number of occurrences of a given target
+value within any form of iterable data set
+def countdata target
+n  0
+for item in data
+if item  target
+ found a match
+n  1
+return n
+The rst line beginning with the keyword def serves as the functions signature
+This establishes a new identier as the name of the function count in this exam
+ple and it establishes the number of parameters that it expects as well as names
+identifying those parameters data and target in this example Unlike Java and
+C Python is a dynamically typed language and therefore a Python signature
+does not designate the types of those parameters nor the type if any of a return
+value Those expectations should be stated in the functions documentation see
+Section 223 and can be enforced within the body of the function but misuse of a
+function will only be detected at runtime
+The remainder of the function denition is known as the body of the func
+tion As is the case with control structures in Python the body of a function is
+typically expressed as an indented block of code Each time a function is called
+Python creates a dedicated activation record that stores information relevant to the
+current call This activation record includes what is known as a namespace see
+Section 110 to manage all identiers that have local scope within the current call
+The namespace includes the functions parameters and any other identiers that are
+dened locally within the body of the function An identier in the local scope
+of the function caller has no relation to any identier with the same name in the
+callers scope although identiers in different scopes may be aliases to the same
+object In our rst example the identier n has scope that is local to the function
+call as does the identier item which is established as the loop variable
+wwwitebooksinfo
+

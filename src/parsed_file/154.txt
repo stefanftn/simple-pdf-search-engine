@@ -1,0 +1,64 @@
+33 Asymptotic Analysis
+133
+Our second implementation for computing prex averages prex average2 is
+presented in Code Fragment 33
+1
+def prex average2S
+2
+Return list such that for all j Aj equals average of S0  Sj
+3
+n  lenS
+4
+A  0
+n
+ create new list of n zeros
+5
+for j in rangen
+6
+Aj  sumS0j1  j1
+ record the average
+7
+return A
+Code Fragment 33 Algorithm prex average2
+This approach is essentially the same highlevel algorithm as in prex average1
+but we have replaced the inner loop by using the single expression sumS0j1
+to compute the partial sum S0 S j While the use of that function greatly
+simplies the presentation of the algorithm it is worth asking how it affects the
+efciency Asymptotically this implementation is no better Even though the ex
+pression sumS0j1 seems like a single command it is a function call and
+an evaluation of that function takes O j  1 time in this context Technically the
+computation of the slice S0j1 also uses O j  1 time as it constructs a new
+list instance for storage So the running time of prex average2 is still dominated
+by a series of steps that take time proportional to 123n and thus On2
+A LinearTime Algorithm
+Our nal algorithm prex averages3 is given in Code Fragment 34 Just as with
+our rst two algorithms we are interested in computing for each j the prex sum
+S0  S1    S j denoted as total in our code so that we can then compute
+the prex average Aj total  j  1 However there is a key difference that
+results in much greater efciency
+1
+def prex average3S
+2
+Return list such that for all j Aj equals average of S0  Sj
+3
+n  lenS
+4
+A  0
+n
+ create new list of n zeros
+5
+total  0
+ compute prex sum as S0  S1  
+6
+for j in rangen
+7
+total  Sj
+ update prex sum to include Sj
+8
+Aj  total  j1
+ compute average based on current sum
+9
+return A
+Code Fragment 34 Algorithm prex average3
+wwwitebooksinfo
+

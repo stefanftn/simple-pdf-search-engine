@@ -1,0 +1,73 @@
+15 Functions
+29
+Common BuiltIn Functions
+Calling Syntax
+Description
+absx
+Return the absolute value of a number
+alliterable
+Return True if boole is True for each element e
+anyiterable
+Return True if boole is True for at least one element e
+chrinteger
+Return a onecharacter string with the given Unicode code point
+divmodx y
+Return x  y x  y as tuple if x and y are integers
+hashobj
+Return an integer hash value for the object see Chapter 10
+idobj
+Return the unique integer serving as an identity for the object
+inputprompt
+Return a string from standard input the prompt is optional
+isinstanceobj cls
+Determine if obj is an instance of the class or a subclass
+iteriterable
+Return a new iterator object for the parameter see Section 18
+leniterable
+Return the number of elements in the given iteration
+mapf iter1 iter2 
+Return an iterator yielding the result of function calls fe1 e2 
+for respective elements e1 iter1e2 iter2
+maxiterable
+Return the largest element of the given iteration
+maxa b c 
+Return the largest of the arguments
+miniterable
+Return the smallest element of the given iteration
+mina b c 
+Return the smallest of the arguments
+nextiterator
+Return the next element reported by the iterator see Section 18
+openlename mode
+Open a le with the given name and access mode
+ordchar
+Return the Unicode code point of the given character
+powx y
+Return the value xy as an integer if x and y are integers
+equivalent to x
+y
+powx y z
+Return the value xy mod z as an integer
+printobj1 obj2 
+Print the arguments with separating spaces and trailing newline
+rangestop
+Construct an iteration of values 0 1  stop1
+rangestart stop
+Construct an iteration of values start start1  stop1
+rangestart stop step
+Construct an iteration of values start startstep start2 step 
+reversedsequence
+Return an iteration of the sequence in reverse
+roundx
+Return the nearest int value a tie is broken toward the even value
+roundx k
+Return the value rounded to the nearest 10k returntype matches x
+sortediterable
+Return a list containing elements of the iterable in sorted order
+sumiterable
+Return the sum of the elements in the iterable must be numeric
+typeobj
+Return the class to which the instance obj belongs
+Table 14 Commonly used builtin function in Python
+wwwitebooksinfo
+

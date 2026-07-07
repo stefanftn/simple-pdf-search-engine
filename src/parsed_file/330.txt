@@ -1,0 +1,52 @@
+81 General Trees
+309
+Height
+The height of a position p in a tree T is also dened recursively
+ If p is a leaf then the height of p is 0
+ Otherwise the height of p is one more than the maximum of the heights of
+ps children
+The height of a nonempty tree T is the height of the root of T For example the
+tree of Figure 82 has height 4 In addition height can also be viewed as follows
+Proposition 84 The height of a nonempty tree T is equal to the maximum of
+the depths of its leaf positions
+We leave the justication of this fact to an exercise R83 We present an
+algorithm height1 implemented in Code Fragment 84 as a nonpublic method
+height1 of the Tree class It computes the height of a nonempty tree T based on
+Proposition 84 and the algorithm depth from Code Fragment 83
+58
+def height1self
+ works but On2 worstcase time
+59
+Return the height of the tree
+60
+return maxselfdepthp for p in selfpositions  if selfis leafp
+Code Fragment 84 Method height1 of the Tree class Note that this method calls
+the depth method
+Unfortunately algorithm height1 is not very efcient We have not yet dened
+the positions method we will see that it can be implemented to run in On time
+where n is the number of positions of T Because height1 calls algorithm depthp
+on each leaf of T its running time is On  pLdp  1 where L is the set of
+leaf positions of T In the worst case the sum pLdp  1 is proportional to n2
+See Exercise C833 Thus algorithm height1 runs in On2 worstcase time
+We can compute the height of a tree more efciently in On worstcase time
+by relying instead on the original recursive denition To do this we will param
+eterize a function based on a position within the tree and calculate the height of
+the subtree rooted at that position Algorithm height2 shown as nonpublic method
+height2 in Code Fragment 85 computes the height of tree T in this way
+61
+def height2self p
+ time is linear in size of subtree
+62
+Return the height of the subtree rooted at Position p
+63
+if selfis leafp
+64
+return 0
+65
+else
+66
+return 1  maxself height2c for c in selfchildrenp
+Code Fragment 85 Method height2 for computing the height of a subtree rooted
+at a position p of a Tree
+wwwitebooksinfo
+

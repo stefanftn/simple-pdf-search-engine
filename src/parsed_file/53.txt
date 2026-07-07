@@ -1,0 +1,57 @@
+32
+Chapter 1 Python Primer
+When processing a le the proxy maintains a current position within the le as
+an offset from the beginning measured in number of bytes When opening a le
+with mode
+r
+or
+w  the position is initially 0 if opened in append mode a 
+the position is initially at the end of the le The syntax fpclose closes the le
+associated with proxy fp ensuring that any written contents are saved A summary
+of methods for reading and writing a le is given in Table 15
+Calling Syntax
+Description
+fpread
+Return the remaining contents of a readable le as a string
+fpreadk
+Return the next k bytes of a readable le as a string
+fpreadline
+Return remainder of the current line of a readable le as a string
+fpreadlines
+Return all remaining lines of a readable le as a list of strings
+for line in fp
+Iterate all remaining lines of a readable le
+fpseekk
+Change the current position to be at the kth byte of the le
+fptell
+Return the current position measured as byteoffset from the start
+fpwritestring
+Write given string at current position of the writable le
+fpwritelinesseq
+Write each of the strings of the given sequence at the current
+position of the writable le This command does not insert
+any newlines beyond those that are embedded in the strings
+print lefp
+Redirect output of print function to the le
+Table 15 Behaviors for interacting with a text le via a le proxy named fp
+Reading from a File
+The most basic command for reading via a proxy is the read method When invoked
+on le proxy fp as fpreadk the command returns a string representing the next k
+bytes of the le starting at the current position Without a parameter the syntax
+fpread returns the remaining contents of the le in entirety For convenience
+les can be read a line at a time using the readline method to read one line or
+the readlines method to return a list of all remaining lines Files also support the
+forloop syntax with iteration being line by line eg for line in fp
+Writing to a File
+When a le proxy is writable for example if created with access mode
+w
+or
+a  text can be written using methods write or writelines For example if we de
+ne fp  open resultstxt 
+w  the syntax fpwrite Hello Worldn 
+writes a single line to the le with the given string Note well that write does not
+explicitly add a trailing newline so desired newline characters must be embedded
+directly in the string parameter Recall that the output of the print method can be
+redirected to a le using a keyword parameter as described in Section 16
+wwwitebooksinfo
+

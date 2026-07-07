@@ -1,0 +1,85 @@
+122 MergeSort
+549
+A BottomUp Nonrecursive MergeSort
+There is a nonrecursive version of arraybased mergesort which runs in Onlogn
+time It is a bit faster than recursive mergesort in practice as it avoids the extra
+overheads of recursive calls and temporary memory at each level The main idea
+is to perform mergesort bottomup performing the merges level by level going up
+the mergesort tree Given an input array of elements we begin by merging every
+successive pair of elements into sorted runs of length two We merge these runs into
+runs of length four merge these new runs into runs of length eight and so on until
+the array is sorted To keep the space usage reasonable we deploy a second array
+that stores the merged runs swapping input and output arrays after each iteration
+We give a Python implementation in Code Fragment 124 A similar bottomup
+approach can be used for sorting linked lists See Exercise C1229
+1
+def mergesrc result start inc
+2
+Merge srcstartstartinc and srcstartincstart2 inc into result
+3
+end1  startinc
+ boundary for run 1
+4
+end2  minstart2 inc lensrc
+ boundary for run 2
+5
+x y z  start startinc start
+ index into run 1 run 2 result
+6
+while x  end1 and y  end2
+7
+if srcx  srcy
+8
+resultz  srcx x  1
+ copy from run 1 and increment x
+9
+else
+10
+resultz  srcy y  1
+ copy from run 2 and increment y
+11
+z  1
+ increment z to reect new result
+12
+if x  end1
+13
+resultzend2  srcxend1
+ copy remainder of run 1 to output
+14
+elif y  end2
+15
+resultzend2  srcyend2
+ copy remainder of run 2 to output
+16
+17
+def merge sortS
+18
+Sort the elements of Python list S using the mergesort algorithm
+19
+n  lenS
+20
+logn  mathceilmathlogn2
+21
+src dest  S None
+n
+ make temporary storage for dest
+22
+for i in 2
+k for k in rangelogn
+ pass i creates all runs of length 2i
+23
+for j in range0 n 2 i
+ each pass merges two length i runs
+24
+mergesrc dest j i
+25
+src dest  dest src
+ reverse roles of lists
+26
+if S is not src
+27
+S0n  src0n
+ additional copy to get results to S
+Code Fragment 124 An implementation of the nonrecursive mergesort algorithm
+wwwitebooksinfo
+

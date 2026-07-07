@@ -1,0 +1,62 @@
+114 Splay Trees
+499
+Proposition 113 Let  be the variation of rT caused by a single splaying sub
+step a zig zigzig or zigzag for a node x in T We have the following
+  3rxrx2 if the substep is a zigzig or zigzag
+  3rxrx if the substep is a zig
+Justication
+We use the fact see Proposition B1 Appendix A that if a  0
+b  0 and c  ab
+logalogb  2logc2
+116
+Let us consider the change in rT caused by each type of splaying substep
+zigzig Recall Figure 1116 Since the size of each node is one more than the
+size of its two children note that only the ranks of x y and z change in a
+zigzig operation where y is the parent of x and z is the parent of y Also
+rx  rz ry rx and rx ry Thus
+
+
+rxryrzrxryrz
+
+ryrzrxry
+
+rxrz2rx
+117
+Note that nx  nz  nx Thus rx  rz  2rx 2 as per For
+mula 116 that is
+rz  2rxrx2
+This inequality and Formula 117 imply
+
+
+rx2rxrx22rx
+
+3rxrx2
+zigzag Recall Figure 1117 Again by the denition of size and rank only the
+ranks of x y and z change where y denotes the parent of x and z denotes the
+parent of y Also rx  ry  rz  rx Thus
+
+
+rxryrzrxryrz
+
+ryrzrxry
+
+ryrz2rx
+118
+Note that nynz  nx hence ryrz  2rx2 as per For
+mula 116 Thus
+
+
+2rx22rx
+
+2rxrx2 3rxrx2
+zig Recall Figure 1118 In this case only the ranks of x and y change where y
+denotes the parent of x Also ry ry and rx rx Thus
+
+
+ryrxryrx
+
+rxrx
+
+3rxrx
+wwwitebooksinfo
+

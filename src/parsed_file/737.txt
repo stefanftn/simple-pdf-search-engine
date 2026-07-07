@@ -1,0 +1,82 @@
+716
+Chapter 15 Memory Management and BTrees
+1541
+Multiway Merging
+In a standard mergesort Section 122 the merge process combines two sorted
+sequences into one by repeatedly taking the smaller of the items at the front of the
+two respective lists In a dway merge we repeatedly nd the smallest among the
+items at the front of the d sequences and place it as the next element of the merged
+sequence We continue until all elements are included
+In the context of an externalmemory sorting algorithm if main memory has
+size M and each block has size B we can store up to MB blocks within main
+memory at any given time We specically choose d  MB 1 so that we can
+afford to keep one block from each input sequence in main memory at any given
+time and to have one additional block to use as a buffer for the merged sequence
+See Figure 155
+Q
+11
+13
+16
+19
+33
+44
+53
+56
+60
+66
+75
+72
+78
+88
+25
+27
+40
+43
+41
+49
+50
+57
+37
+46
+52
+58
+35
+48
+51
+59
+45
+54
+65
+42
+30
+39
+12
+24
+26
+34
+17
+18
+29
+7
+8
+10
+Figure 155 A dway merge with d  5 and B  4 Blocks that currently reside in
+main memory are shaded
+We maintain the smallest unprocessed element from each input sequence in
+main memory requesting the next block from a sequence when the preceding block
+has been exhausted Similarly we use one block of internal memory to buffer the
+merged sequence ushing that block to external memory when full In this way
+the total number of transfers performed during a single dway merge is OnB
+since we scan each block of list Si once and we write out each block of the merged
+list S once In terms of computation time choosing the smallest of d values can
+trivially be performed using Od operations If we are willing to devote Od
+internal memory we can maintain a priority queue identifying the smallest element
+from each sequence thereby performing each step of the merge in Ologd time
+by removing the minimum element and replacing it with the next element from the
+same sequence Hence the internal time for the dway merge is Onlogd
+Proposition 153 Given an arraybased sequence S of n elements stored com
+pactly in external memory we can sort S with OnBlognBlogMB block
+transfers and Onlogn internal computations where M is the size of the internal
+memory and B is the size of a block
+wwwitebooksinfo
+

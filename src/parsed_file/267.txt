@@ -1,0 +1,45 @@
+246
+Chapter 6 Stacks Queues and Deques
+Shrinking the Underlying Array
+A desirable property of a queue implementation is to have its space usage be n
+where n is the current number of elements in the queue Our ArrayQueue imple
+mentation as given in Code Fragments 66 and 67 does not have this property
+It expands the underlying array when enqueue is called with the queue at full ca
+pacity but the dequeue implementation never shrinks the underlying array As a
+consequence the capacity of the underlying array is proportional to the maximum
+number of elements that have ever been stored in the queue not the current number
+of elements
+We discussed this very issue on page 200 in the context of dynamic arrays and
+in subsequent Exercises C516 through C520 of that chapter A robust approach
+is to reduce the array to half of its current size whenever the number of elements
+stored in it falls below one fourth of its capacity We can implement this strategy by
+adding the following two lines of code in our dequeue method just after reducing
+self size at line 38 of Code Fragment 66 to reect the loss of an element
+if 0  self size  lenself data  4
+self resizelenself data  2
+Analyzing the ArrayBased Queue Implementation
+Table 63 describes the performance of our arraybased implementation of the queue
+ADT assuming the improvement described above for occasionally shrinking the
+size of the array With the exception of the resize utility all of the methods rely
+on a constant number of statements involving arithmetic operations comparisons
+and assignments Therefore each method runs in worstcase O1 time except
+for enqueue and dequeue which have amortized bounds of O1 time for reasons
+similar to those given in Section 53
+Operation
+Running Time
+Qenqueuee
+O1
+Qdequeue
+O1
+Qrst
+O1
+Qis empty
+O1
+lenQ
+O1
+amortized
+Table 63 Performance of an arraybased implementation of a queue The bounds
+for enqueue and dequeue are amortized due to the resizing of the array The space
+usage is On where n is the current number of elements in the queue
+wwwitebooksinfo
+

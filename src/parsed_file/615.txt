@@ -1,0 +1,43 @@
+594
+Chapter 13 Text Processing
+133
+Dynamic Programming
+In this section we discuss the dynamic programming algorithmdesign technique
+This technique is similar to the divideandconquer technique Section 1221 in
+that it can be applied to a wide variety of different problems Dynamic program
+ming can often be used to take problems that seem to require exponential time and
+produce polynomialtime algorithms to solve them In addition the algorithms that
+result from applications of the dynamic programming technique are usually quite
+simpleoften needing little more than a few lines of code to describe some nested
+loops for lling in a table
+1331
+Matrix ChainProduct
+Rather than starting out with an explanation of the general components of the dy
+namic programming technique we begin by giving a classic concrete example
+Suppose we are given a collection of n twodimensional matrices for which we
+wish to compute the mathematical product
+A  A0 A1 A2 An1
+where Ai is a di  di1 matrix for i  012n 1 In the standard matrix
+multiplication algorithm which is the one we will use to multiply a dematrix B
+times an e fmatrix C we compute the product A as
+Ai j 
+e1
+
+k0
+BikCk j
+This denition implies that matrix multiplication is associative that is it implies
+that B  C  D  B C  D Thus we can parenthesize the expression for A any
+way we wish and we will end up with the same answer However we will not
+necessarily perform the same number of primitive that is scalar multiplications
+in each parenthesization as is illustrated in the following example
+Example 134 Let B be a 210matrix let C be a 1050matrix and let D be
+a 50  20matrix Computing B  C  D requires 2  10  20  10  50  20  10400
+multiplications whereas computing BCD requires 2105025020  3000
+multiplications
+The matrix chainproduct problem is to determine the parenthesization of the
+expression dening the product A that minimizes the total number of scalar mul
+tiplications performed As the example above illustrates the differences between
+parenthesizations can be dramatic so nding a good solution can result in signi
+cant speedups
+wwwitebooksinfo
+

@@ -1,0 +1,61 @@
+116 RedBlack Trees
+515
+Case 1 The Sibling s of y Is Black or None See Figure 1133 In this case
+the double red denotes the fact that we have added the new node to a cor
+responding 3node of the 24 tree T  effectively creating a malformed
+4node This formation has one red node y that is the parent of another
+red node x while we want it to have the two red nodes as siblings instead
+To x this problem we perform a trinode restructuring of T The trinode
+restructuring is done by the operation restructurex which consists of the
+following steps see again Figure 1133 this operation is also discussed in
+Section 112
+ Take node x its parent y and grandparent z and temporarily relabel
+them as a b and c in lefttoright order so that a b and c will be
+visited in this order by an inorder tree traversal
+ Replace the grandparent z with the node labeled b and make nodes a
+and c the children of b keeping inorder relationships unchanged
+After performing the restructurex operation we color b black and we color
+a and c red Thus the restructuring eliminates the doublered problem No
+tice that the portion of any path through the restructured part of the tree is
+incident to exactly one black node both before and after the trinode restruc
+turing Therefore the black depth of the tree is unaffected
+z
+s
+x
+y
+10
+20
+30
+x
+z
+y
+s
+10
+30
+20
+y
+x
+z
+s
+30
+20
+10
+x
+z
+y
+s
+30
+10
+20
+a
+b
+a
+c
+10
+30
+20
+b
+Figure 1133 Restructuring a redblack tree to remedy a double red a the four
+congurations for x y and z before restructuring b after restructuring
+wwwitebooksinfo
+

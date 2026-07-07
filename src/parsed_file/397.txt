@@ -1,0 +1,55 @@
+376
+Chapter 9 Priority Queues
+933
+ArrayBased Representation of a Complete Binary Tree
+The arraybased representation of a binary tree Section 832 is especially suitable
+for a complete binary tree T We recall that in this implementation the elements
+of T are stored in an arraybased list A such that the element at position p in T is
+stored in A with index equal to the level number fp of p dened as follows
+ If p is the root of T then fp  0
+ If p is the left child of position q then fp  2fq1
+ If p is the right child of position q then fp  2fq2
+With this implementation the elements of T have contiguous indices in the range
+0n1 and the last position of T is always at index n1 where n is the number
+of positions of T For example Figure 94 illustrates the arraybased representation
+of the heap structure originally portrayed in Figure 91
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+4C
+6Z 15K 9F 7Q 20B 16X 25J 14E 12H 11S 8W
+5A
+Figure 94 An arraybased representation of the heap from Figure 91
+Implementing a priority queue using an arraybased heap representation allows
+us to avoid some complexities of a nodebased tree structure In particular the add
+and remove min operations of a priority queue both depend on locating the last
+index of a heap of size n With the arraybased representation the last position
+is at index n1 of the array Locating the last position of a complete binary tree
+implemented with a linked structure requires more effort See Exercise C934
+If the size of a priority queue is not known in advance use of an arraybased
+representation does introduce the need to dynamically resize the array on occasion
+as is done with a Python list The space usage of such an arraybased representation
+of a complete binary tree with n nodes is On and the time bounds of methods for
+adding or removing elements become amortized See Section 531
+934
+Python Heap Implementation
+We provide a Python implementation of a heapbased priority queue in Code Frag
+ments 94 and 95 We use an arraybased representation maintaining a Python list
+of item composites Although we do not formally use the binary tree ADT Code
+Fragment 94 includes nonpublic utility functions that compute the level numbering
+of a parent or child of another This allows us to describe the rest of our algorithms
+using treelike terminology of parent left and right However the relevant vari
+ables are integer indexes not position objects We use recursion to implement
+the repetition in the upheap and downheap utilities
+wwwitebooksinfo
+

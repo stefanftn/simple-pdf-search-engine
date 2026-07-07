@@ -1,0 +1,69 @@
+111 Binary Search Trees
+463
+1112
+Searches
+The most important consequence of the structural property of a binary search tree
+is its namesake search algorithm We can attempt to locate a particular key in a
+binary search tree by viewing it as a decision tree recall Figure 87 In this case
+the question asked at each position p is whether the desired key k is less than equal
+to or greater than the key stored at position p which we denote as pkey If the
+answer is less than then the search continues in the left subtree If the answer
+is equal then the search terminates successfully If the answer is greater than
+then the search continues in the right subtree Finally if we reach an empty subtree
+then the search terminates unsuccessfully See Figure 112
+80
+82
+54
+28
+93
+65
+32
+97
+44
+88
+17
+8
+76
+29
+82
+54
+28
+93
+65
+32
+97
+44
+88
+17
+8
+80
+76
+29
+a
+b
+Figure 112 a A successful search for key 65 in a binary search tree b an
+unsuccessful search for key 68 that terminates because there is no subtree to the
+left of the key 76
+We describe this approach in Code Fragment 112 If key k occurs in a subtree
+rooted at p a call to TreeSearchT p k results in the position at which the key
+is found in this case the
+getitem
+map operation would return the associated
+value at that position In the event of an unsuccessful search the TreeSearch al
+gorithm returns the nal position explored on the search path which we will later
+make use of when determining where to insert a new item in a search tree
+Algorithm TreeSearchT p k
+if k  pkey then
+return p
+successful search
+else if k  pkey and Tleftp is not None then
+return TreeSearchT Tleftp k
+recur on left subtree
+else if k  pkey and Trightp is not None then
+return TreeSearchT Trightp k
+recur on right subtree
+return p
+unsuccessful search
+Code Fragment 112 Recursive search in a binary search tree
+wwwitebooksinfo
+

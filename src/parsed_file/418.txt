@@ -1,0 +1,67 @@
+96 Exercises
+397
+Creativity
+C926 Show how to implement the stack ADT using only a priority queue and
+one additional integer instance variable
+C927 Show how to implement the FIFO queue ADT using only a priority queue
+and one additional integer instance variable
+C928 Professor Idle suggests the following solution to the previous problem
+Whenever an item is inserted into the queue it is assigned a key that is
+equal to the current size of the queue Does such a strategy result in FIFO
+semantics Prove that it is so or provide a counterexample
+C929 Reimplement the SortedPriorityQueue using a Python list Make sure to
+maintain remove mins O1 performance
+C930 Give a nonrecursive implementation of the upheap method for the class
+HeapPriorityQueue
+C931 Give a nonrecursive implementation of the
+downheap method for the
+class HeapPriorityQueue
+C932 Assume that we are using a linked representation of a complete binary
+tree T and an extra reference to the last node of that tree Show how to
+update the reference to the last node after operations add or remove min
+in Ologn time where n is the current number of nodes of T Be sure
+and handle all possible cases as illustrated in Figure 912
+C933 When using a linkedtree representation for a heap an alternative method
+for nding the last node during an insertion in a heap T is to store in the
+last node and each leaf node of T a reference to the leaf node immedi
+ately to its right wrapping to the rst node in the next lower level for the
+rightmost leaf node Show how to maintain such references in O1 time
+per operation of the priority queue ADT assuming that T is implemented
+with a linked structure
+11S
+2B
+5A
+4C
+6Z
+9F
+15K
+25J
+12H
+14E
+16X
+7Q
+8W
+10L
+20B
+z
+w
+5A
+6Z
+20B
+9F
+15K
+25J
+14E
+16X
+7Q
+12H
+4C
+w
+z
+a
+b
+Figure 912 Updating the last node in a complete binary tree after operation add or
+remove Node w is the last node before operation add or after operation remove
+Node z is the last node after operation add or before operation remove
+wwwitebooksinfo
+

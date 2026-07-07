@@ -1,0 +1,58 @@
+136
+Chapter 3 Algorithm Analysis
+1
+def unique1S
+2
+Return True if there are no duplicate elements in sequence S
+3
+for j in rangelenS
+4
+for k in rangej1 lenS
+5
+if Sj  Sk
+6
+return False
+ found duplicate pair
+7
+return True
+ if we reach this elements were unique
+Code Fragment 37 Algorithm unique1 for testing element uniqueness
+those pairs refer to elements that are equivalent to each other It does this using two
+nested for loops such that the rst iteration of the outer loop causes n1 iterations
+of the inner loop the second iteration of the outer loop causes n 2 iterations of
+the inner loop and so on Thus the worstcase running time of this function is
+proportional to
+n1n221
+which we recognize as the familiar On2 summation from Proposition 33
+Using Sorting as a ProblemSolving Tool
+An even better algorithm for the element uniqueness problem is based on using
+sorting as a problemsolving tool In this case by sorting the sequence of elements
+we are guaranteed that any duplicate elements will be placed next to each other
+Thus to determine if there are any duplicates all we need to do is perform a sin
+gle pass over the sorted sequence looking for consecutive duplicates A Python
+implementation of this algorithm is as follows
+1
+def unique2S
+2
+Return True if there are no duplicate elements in sequence S
+3
+temp  sortedS
+ create a sorted copy of S
+4
+for j in range1 lentemp
+5
+if Sj1  Sj
+6
+return False
+ found duplicate pair
+7
+return True
+ if we reach this elements were unique
+Code Fragment 38 Algorithm unique2 for testing element uniqueness
+The builtin function sorted as described in Section 152 produces a copy of
+the original list with elements in sorted order It guarantees a worstcase running
+time of Onlogn see Chapter 12 for a discussion of common sorting algorithms
+Once the data is sorted the subsequent loop runs in On time and so the entire
+unique2 algorithm runs in Onlogn time
+wwwitebooksinfo
+

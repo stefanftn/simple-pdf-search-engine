@@ -1,0 +1,102 @@
+662
+Chapter 14 Graph Algorithms
+Algorithm ShortestPathGs
+Input A weighted graph G with nonnegative edge weights and a distinguished
+vertex s of G
+Output The length of a shortest path from s to v for each vertex v of G
+Initialize Ds  0 and Dv  for each vertex v  s
+Let a priority queue Q contain all the vertices of G using the D labels as keys
+while Q is not empty do
+pull a new vertex u into the cloud
+u  value returned by Qremove min
+for each vertex v adjacent to u such that v is in Q do
+perform the relaxation procedure on edge uv
+if Duwuv  Dv then
+Dv  Duwuv
+Change to Dv the key of vertex v in Q
+return the label Dv of each vertex v
+Code Fragment 1412 Pseudocode for Dijkstras algorithm solving the single
+source shortestpath problem
+337
+1846
+187
+849
+1258
+1090
+867
+144
+946
+621
+2704
+184
+2342
+1235
+740
+1391
+1121
+PVD
+1464
+802
+BWI
+DFW
+LAX
+ORD
+MIA
+SFO
+BOS
+JFK
+
+
+
+
+0
+
+
+
+
+1464
+621
+740
+1391
+1121
+946
+184
+2704
+2342
+1235
+802
+337
+1846
+187
+849
+PVD
+1258
+1090
+867
+144
+DFW
+JFK
+MIA
+ORD
+BWI
+LAX
+BOS
+SFO
+
+946
+621
+184
+0
+
+
+
+
+a
+b
+Figure 1415 An execution of Dijkstras algorithm on a weighted graph The start
+vertex is BWI A box next to each vertex v stores the label Dv The edges of
+the shortestpath tree are drawn as thick arrows and for each vertex u outside the
+cloud we show the current best edge for pulling in u with a thick line Continues
+in Figure 1416
+wwwitebooksinfo
+

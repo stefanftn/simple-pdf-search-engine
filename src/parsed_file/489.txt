@@ -1,0 +1,52 @@
+468
+Chapter 11 Search Trees
+1114
+Python Implementation
+In Code Fragments 114 through 118 we dene a TreeMap class that implements
+the sorted map ADT using a binary search tree In fact our implementation is more
+general We support all of the standard map operations Section 1011 all ad
+ditional sorted map operations Section 103 and positional operations including
+rst last nd positionk beforep afterp and deletep
+Our TreeMap class takes advantage of multiple inheritance for code reuse
+inheriting from the LinkedBinaryTree class of Section 831 for our representation
+as a positional binary tree and from the MapBase class from Code Fragment 102
+of Section 1014 to provide us with the keyvalue composite item and the concrete
+behaviors from the collectionsMutableMapping abstract base class We subclass
+the nested Position class to support more specic pkey and pvalue accessors
+for our map rather than the pelement syntax inherited from the tree ADT
+We dene several nonpublic utilities most notably a
+subtree searchp k
+method that corresponds to the TreeSearch algorithm of Code Fragment 112 That
+returns a position ideally one that contains the key k or otherwise the last position
+that is visited on the search path We rely on the fact that the nal position dur
+ing an unsuccessful search is either the nearest key less than k or the nearest key
+greater than k This search utility becomes the basis for the public nd positionk
+method and also for internal use when searching inserting or deleting items from
+a map as well as for the robust searches of the sorted map ADT
+When making structural modications to the tree we rely on nonpublic update
+methods such as add right that are inherited from the LinkedBinaryTree class
+see Section 831 It is important that these inherited methods remain nonpublic
+as the search tree property could be violated through misuse of such operations
+Finally we note that our code is peppered with calls to presumed methods
+named rebalance insert rebalance delete and rebalance access These meth
+ods serve as hooks for future use when balancing search trees we discuss them in
+Section 112 We conclude with a brief guide to the organization of our code
+Code Fragment 114 Beginning of TreeMap class including redened Position
+class and nonpublic search utilities
+Code Fragment 115 Positional methods rst last beforep afterp
+and nd positionp accessor
+Code Fragment 116 Selected methods of the sorted map ADT nd min
+nd gek and nd rangestart stop related methods
+are omitted for the sake of brevity
+Code Fragment 117
+getitem
+k
+setitem
+k v and
+iter
+
+Code Fragment 118 Deletion either by position as deletep or by key as
+delitem
+k
+wwwitebooksinfo
+

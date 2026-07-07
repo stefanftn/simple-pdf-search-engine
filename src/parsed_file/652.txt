@@ -1,0 +1,52 @@
+142 Data Structures for Graphs
+631
+Performance of the Adjacency List Structure
+Table 143 summarizes the performance of the adjacency list structure implemen
+tation of a graph assuming that the primary collection V and all secondary collec
+tions Iv are implemented with doubly linked lists
+Asymptotically the space requirements for an adjacency list are the same as
+an edge list structure using On  m space for a graph with n vertices and m
+edges The primary list of vertices uses On space The sum of the lengths of
+all secondary lists is Om for reasons that were formalized in Propositions 148
+and 149 In short an undirected edge uv is referenced in both Iu and Iv but
+its presence in the graph results in only a constant amount of additional space
+We have already noted that the incident edgesv method can be achieved in
+Odegv time based on use of Iv We can achieve the degreev method of
+the graph ADT to use O1 time assuming collection Iv can report its size in
+similar time To locate a specic edge for implementing get edgeuv we can
+search through either Iu and Iv By choosing the smaller of the two we get
+Omindegudegv running time
+The rest of the bounds in Table 143 can be achieved with additional care To
+efciently support deletions of edges an edge uv would need to maintain a ref
+erence to its positions within both Iu and Iv so that it could be deleted from
+those collections in O1 time To remove a vertex v we must also remove any
+incident edges but at least we can locate those edges in Odegv time
+The easiest way to support edges in Om and count edges in O1 is to
+maintain an auxiliary list E of edges as in the edge list representation Otherwise
+we can implement the edges method in Onm time by accessing each secondary
+list and reporting its edges taking care not to report an undirected edge uv twice
+Operation
+Running Time
+vertex count edge count
+O1
+vertices
+On
+edges
+Om
+get edgeuv
+Omindegudegv
+degreev
+O1
+incident edgesv
+Odegv
+insert vertexx insert edgeuvx
+O1
+remove edgee
+O1
+remove vertexv
+Odegv
+Table 143 Running times of the methods of a graph implemented with the adja
+cency list structure The space used is Onm where n is the number of vertices
+and m is the number of edges
+wwwitebooksinfo
+

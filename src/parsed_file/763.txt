@@ -1,0 +1,100 @@
+742
+Index
+directed 620 621 657
+acyclic 655657
+strongly connected 623
+mixed 621
+reachability 651654
+shortest paths 654
+simple 622
+traversal 638650
+undirected 620 621
+weighted 659696
+greedy method 603 660 661
+Guibas Leonidas 535
+Guttag John 108 254 298
+Harmonic number 131 180 728
+hash code 411415
+cyclicshift 413414
+polynomial 413
+hash function 415
+hash table 410426
+clustering 419
+collision 411
+collision resolution 417419
+double hashing 419
+linear probing 418
+quadratic probing 419
+HashMapBase class 422423
+header sentinel 270
+heap 370384
+bottomup construction 380384
+heapsort 384 388389
+HeapPriorityQueue class 377378 382
+heapq module 384
+height of a tree 309310 474
+heightbalance property 481 483
+Hell Pavol 696
+Hennessy John 719
+heuristic 289
+hierarchy 82
+Hoare C A R 580
+hook 342 468 478
+Hopcroft John 254 298 535 696
+Hopper Grace 36
+Horners method 146
+HTML 236238 251 582
+Huang BingChao 580
+Huffman coding 601602
+IO complexity 711
+id function 29
+identier 4
+IDLE 2
+immutable type 7 11 415
+implied method 76
+import statement 48
+in operator 1415 75
+indegree 621
+inplace algorithm 389 396 559 702
+incidence collection 630
+incident 621
+incoming edges 621
+independent 729 730
+index 186
+negative 14
+zeroindexing 9 14
+IndexError 20 33 34 83 232 303
+induction 138139 162
+inx notation 359
+inheritance 8295
+multiple 468
+inorder tree traversal 331 335336 461
+476
+input function 29 3031
+insertionsort 214215 285286 387
+instance 57
+instantiation 6
+int class 7 8
+integrated development environment 2
+internal memory 705
+Internet 227
+interpreter 2
+inversion 567 578
+inverted le 456
+IOError 33 37
+is not operator 12
+is operator 12 76
+isinstance function 29 34
+isomorphism 355
+iterable type 9 21 35 39
+iterator 3940 76 79 87
+J
+aJ
+a Joseph 361
+Jarn
+k Vojt
+ech 696
+join function of str class 723
+Jones Richard 719
+wwwitebooksinfo
+

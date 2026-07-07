@@ -1,0 +1,63 @@
+570
+Chapter 12 Sorting and Selection
+DecorateSortUndecorate Design Pattern
+Pythons support for a key function when sorting is implemented using what is
+known as the decoratesortundecorate design pattern It proceeds in 3 steps
+1 Each element of the list is temporarily replaced with a decorated version
+that includes the result of the key function applied to the element
+2 The list is sorted based upon the natural order of the keys Figure 1216
+3 The decorated elements are replaced by the original elements
+1
+0
+2
+3
+4
+5
+6
+3
+4
+4
+blue
+5
+green
+red
+yellow
+7
+magenta
+cyan
+Figure 1216 A list of decorated strings using their lengths as decoration This
+list has been sorted by those keys
+Although there is already builtin support for Python if we were to implement
+such a strategy ourselves a natural way to represent a decorated element is using
+the same composition strategy that we used for representing keyvalue pairs within
+a priority queue Code Fragment 91 of Section 921 includes just such an Item
+class dened so that the  operator for items relies upon the given keys With such
+a composition we could trivially adapt any sorting algorithm to use the decorate
+sortundecorate pattern as demonstrated in Code Fragment 128 with mergesort
+1
+def decorated merge sortdata keyNone
+2
+Demonstration of the decoratesortundecorate pattern
+3
+if key is not None
+4
+for j in rangelendata
+5
+dataj  Itemkeydataj dataj
+ decorate each element
+6
+merge sortdata
+ sort with existing algorithm
+7
+if key is not None
+8
+for j in rangelendata
+9
+dataj  dataj value
+ undecorate each element
+Code Fragment 128 An approach for implementing the decoratesortundecorate
+pattern based upon the arraybased mergesort of Code Fragment 121 The Item
+class is identical to that which was used in the PriorityQueueBase class See Code
+Fragment 91
+wwwitebooksinfo
+

@@ -1,0 +1,40 @@
+116
+Chapter 3 Algorithm Analysis
+We note that most handheld calculators have a button marked LOG but this is
+typically for calculating the logarithm base10 not basetwo
+Computing the logarithm function exactly for any integer n involves the use
+of calculus but we can use an approximation that is good enough for our pur
+poses without calculus In particular we can easily compute the smallest integer
+greater than or equal to logb n its socalled ceiling logb n For positive integer
+n this value is equal to the number of times we can divide n by b before we get
+a number less than or equal to 1 For example the evaluation of log3 27is 3
+because 27333  1 Likewise log4 64is 3 because 64444  1
+and log2 12is 4 because 122222  075 1
+The following proposition describes several important identities that involve
+logarithms for any base greater than 1
+Proposition 31 Logarithm Rules Given real numbers a  0 b  1 c  0
+and d  1 we have
+1 logbac  logb alogb c
+2 logbac  logb alogb c
+3 logbac  clogb a
+4 logb a  logd alogd b
+5 blogd a  alogd b
+By convention the unparenthesized notation lognc denotes the value lognc
+We use a notational shorthand logcn to denote the quantity lognc in which the
+result of the logarithm is raised to a power
+The above identities can be derived from converse rules for exponentiation that
+we will present on page 121 We illustrate these identities with a few examples
+Example 32 We demonstrate below some interesting applications of the loga
+rithm rules from Proposition 31 using the usual convention that the base of a
+logarithm is 2 if it is omitted
+ log2n  log2logn  1logn by rule 1
+ logn2  lognlog2  logn1 by rule 2
+ logn3  3logn by rule 3
+ log2n  nlog2  n1  n by rule 3
+ log4 n  lognlog4  logn2 by rule 4
+ 2logn  nlog2  n1  n by rule 5
+As a practical matter we note that rule 4 gives us a way to compute the basetwo
+logarithm on a calculator that has a base10 logarithm button LOG for
+log2 n  LOG nLOG 2
+wwwitebooksinfo
+

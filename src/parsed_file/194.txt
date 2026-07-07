@@ -1,0 +1,62 @@
+44 Further Examples of Recursion
+173
+1
+def powerx n
+2
+Compute the value x
+n for integer n
+3
+if n  0
+4
+return 1
+5
+else
+6
+partial  powerx n  2
+ rely on truncated division
+7
+result  partial
+partial
+8
+if n  2  1
+ if n odd include extra factor of x
+9
+result
+ x
+10
+return result
+Code Fragment 412 Computing the power function using repeated squaring
+To illustrate the execution of our improved algorithm Figure 412 provides a
+recursion trace of the computation power2 13
+return 64
+64
+2  8192
+power2 13
+power2 6
+power2 3
+power2 1
+power2 0
+return 1
+return 1
+1
+2  2
+return 2
+2
+2  8
+return 8
+8  64
+Figure 412 Recursion trace for an execution of power2 13
+To analyze the running time of the revised algorithm we observe that the expo
+nent in each recursive call of function powerxn is at most half of the preceding
+exponent As we saw with the analysis of binary search the number of times that
+we can divide n in half before getting to one or less is Ologn Therefore our new
+formulation of the power function results in Ologn recursive calls Each individ
+ual activation of the function uses O1 operations excluding the recursive calls
+and so the total number of operations for computing powerxn is Ologn This
+is a signicant improvement over the original Ontime algorithm
+The improved version also provides signicant saving in reducing the memory
+usage The rst version has a recursive depth of On and therefore On activation
+records are simultaneous stored in memory Because the recursive depth of the
+improved version is Ologn its memory usages is Ologn as well
+wwwitebooksinfo
+

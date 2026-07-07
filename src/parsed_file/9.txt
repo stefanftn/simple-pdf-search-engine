@@ -1,0 +1,62 @@
+viii
+Preface
+We delay treatment of objectoriented programming in Python until Chapter 2
+This chapter is useful for those new to Python and for those who may be familiar
+with Python yet not with objectoriented programming
+In terms of mathematical background we assume the reader is somewhat famil
+iar with topics from highschool mathematics Even so in Chapter 3 we discuss
+the seven mostimportant functions for algorithm analysis In fact sections that use
+something other than one of these seven functions are considered optional and are
+indicated with a star  We give a summary of other useful mathematical facts
+including elementary probability in Appendix B
+Relation to Computer Science Curriculum
+To assist instructors in designing a course in the context of the IEEEACM 2013
+Computing Curriculum the following table describes curricular knowledge units
+that are covered within this book
+Knowledge Unit
+Relevant Material
+ALBasic Analysis
+Chapter 3 and Sections 42  1224
+ALAlgorithmic Strategies
+Sections 1221 1321 133  1342
+ALFundamental Data Structures
+and Algorithms
+Sections 413 552 941 93 102 111 132
+Chapter 12  much of Chapter 14
+ALAdvanced Data Structures
+Sections 53 104 112 through 116 1231
+135 1451  153
+ARMemory System Organization
+and Architecture
+Chapter 15
+DSSets Relations and Functions
+Sections 1051 1052  94
+DSProof Techniques
+Sections 34 42 532 936  1241
+DSBasics of Counting
+Sections 242 622 1224 822  Appendix B
+DSGraphs and Trees
+Much of Chapters 8 and 14
+DSDiscrete Probability
+Sections 1111 102 1042  1231
+PLObjectOriented Programming
+Much of the book yet especially Chapter 2 and
+Sections 74 951 1013  1121
+PLFunctional Programming
+Section 110
+SDFAlgorithms and Design
+Sections 21 33  1221
+SDFFundamental Programming
+Concepts
+Chapters 1  4
+SDFFundamental Data Structures
+Chapters 6  7 Appendix A and Sections 121
+52 54 91  101
+SDFDevelopmental Methods
+Sections 17  22
+SESoftware Design
+Sections 21  213
+Mapping IEEEACM 2013 Computing Curriculum knowledge units to coverage in
+this book
+wwwitebooksinfo
+

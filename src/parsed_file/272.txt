@@ -1,0 +1,43 @@
+64 Exercises
+251
+R611 Give a simple adapter that implements our queue ADT while using a
+collectionsdeque instance for storage
+R612 What values are returned during the following sequence of deque ADT op
+erations on initially empty deque add rst4 add last8 add last9
+add rst5 back delete rst delete last add last7 rst
+last add last6 delete rst delete rst
+R613 Suppose you have a deque D containing the numbers 12345678
+in this order Suppose further that you have an initially empty queue Q
+Give a code fragment that uses only D and Q and no other variables and
+results in D storing the elements in the order 12354678
+R614 Repeat the previous problem using the deque D and an initially empty
+stack S
+Creativity
+C615 Suppose Alice has picked three distinct integers and placed them into a
+stack S in random order Write a short straightline piece of pseudocode
+with no loops or recursion that uses only one comparison and only one
+variable x yet that results in variable x storing the largest of Alices three
+integers with probability 23 Argue why your method is correct
+C616 Modify the ArrayStack implementation so that the stacks capacity is lim
+ited to maxlen elements where maxlen is an optional parameter to the
+constructor that defaults to None If push is called when the stack is at
+full capacity throw a Full exception dened similarly to Empty
+C617 In the previous exercise we assume that the underlying list is initially
+empty Redo that exercise this time preallocating an underlying list with
+length equal to the stacks maximum capacity
+C618 Show how to use the transfer function described in Exercise R63 and
+two temporary stacks to replace the contents of a given stack S with those
+same elements but in reversed order
+C619 In Code Fragment 65 we assume that opening tags in HTML have form
+name as with li More generally HTML allows optional attributes
+to be expressed as part of an opening tag
+The general form used is
+name attribute1value1 attribute2value2 for example
+a table can be given a border and additional padding by using an opening
+tag of table border3 cellpadding5 Modify Code Frag
+ment 65 so that it can properly match tags even when an opening tag
+may include one or more such attributes
+C620 Describe a nonrecursive algorithm for enumerating all permutations of the
+numbers 12n using an explicit stack
+wwwitebooksinfo
+

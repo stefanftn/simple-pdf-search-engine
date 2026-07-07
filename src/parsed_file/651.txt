@@ -1,0 +1,54 @@
+630
+Chapter 14 Graph Algorithms
+1422
+Adjacency List Structure
+In contrast to the edge list representation of a graph the adjacency list structure
+groups the edges of a graph by storing them in smaller secondary containers that
+are associated with each individual vertex Specically for each vertex v we main
+tain a collection Iv called the incidence collection of v whose entries are edges
+incident to v In the case of a directed graph outgoing and incoming edges can be
+respectively stored in two separate collections Ioutv and Iinv Traditionally the
+incidence collection Iv for a vertex v is a list which is why we call this way of
+representing a graph the adjacency list structure
+We require that the primary structure for an adjacency list maintain the col
+lection V of vertices in a way so that we can locate the secondary structure Iv
+for a given vertex v in O1 time This could be done by using a positional list
+to represent V with each Vertex instance maintaining a direct reference to its Iv
+incidence collection we illustrate such an adjacency list structure of a graph in Fig
+ure 145 If vertices can be uniquely numbered from 0 to n1 we could instead
+use a primary arraybased structure to access the appropriate secondary lists
+The primary benet of an adjacency list is that the collection Iv contains ex
+actly those edges that should be reported by the method incident edgesv There
+fore we can implement this method by iterating the edges of Iv in Odegv
+time where degv is the degree of vertex v This is the best possible outcome for
+any graph representation because there are degv edges to be reported
+h
+e
+g
+v
+u
+w
+z
+f
+f
+h
+h
+g
+e
+f
+e
+g
+u
+v
+w
+z
+V
+a
+b
+Figure 145 a An undirected graph G b a schematic representation of the ad
+jacency list structure for G Collection V is the primary list of vertices and each
+vertex has an associated list of incident edges Although not diagrammed as such
+we presume that each edge of the graph is represented with a unique Edge instance
+that maintains references to its endpoint vertices
+wwwitebooksinfo
+

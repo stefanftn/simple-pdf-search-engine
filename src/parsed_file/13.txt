@@ -1,0 +1,115 @@
+xii
+Contents
+2
+ObjectOriented Programming
+56
+21
+Goals Principles and Patterns
+               
+57
+211
+ObjectOriented Design Goals
+             
+57
+212
+ObjectOriented Design Principles
+           
+58
+213
+Design Patterns                      
+61
+22
+Software Development
+                    
+62
+221
+Design                           
+62
+222
+PseudoCode
+                      
+64
+223
+Coding Style and Documentation             
+64
+224
+Testing and Debugging                  
+67
+23
+Class Denitions                         
+69
+231
+Example CreditCard Class                
+69
+232
+Operator Overloading and Pythons Special Methods  
+74
+233
+Example Multidimensional Vector Class         
+77
+234
+Iterators                          
+79
+235
+Example Range Class                   
+80
+24
+Inheritance                            
+82
+241
+Extending the CreditCard Class              
+83
+242
+Hierarchy of Numeric Progressions            
+87
+243
+Abstract Base Classes                   
+93
+25
+Namespaces and ObjectOrientation
+            
+96
+251
+Instance and Class Namespaces              
+96
+252
+Name Resolution and Dynamic Dispatch          100
+26
+Shallow and Deep Copying                    101
+27
+Exercises
+                             103
+3
+Algorithm Analysis
+109
+31
+Experimental Studies                       111
+311
+Moving Beyond Experimental Analysis           113
+32
+The Seven Functions Used in This Book            115
+321
+Comparing Growth Rates                  122
+33
+Asymptotic Analysis                        123
+331
+The BigOh Notation                   123
+332
+Comparative Analysis                    128
+333
+Examples of Algorithm Analysis
+             130
+34
+Simple Justication Techniques                 137
+341
+By Example                         137
+342
+The Contra Attack                    137
+343
+Induction and Loop Invariants
+              138
+35
+Exercises
+                             141
+wwwitebooksinfo
+

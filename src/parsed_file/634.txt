@@ -1,0 +1,42 @@
+136 Exercises
+613
+136
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R131 List the prexes of the string P aaabbaaa that are also sufxes of P
+R132 What is the longest proper prex of the string cgtacgttcgtacg that
+is also a sufx of this string
+R133 Draw a gure illustrating the comparisons done by bruteforce pattern
+matching for the text aaabaadaabaaa and pattern aabaaa
+R134 Repeat the previous problem for the BoyerMoore algorithm not counting
+the comparisons made to compute the lastc function
+R135 Repeat Exercise R133 for the KnuthMorrisPratt algorithm not count
+ing the comparisons made to compute the failure function
+R136 Compute a map representing the last function used in the BoyerMoore
+patternmatching algorithm for characters in the pattern string
+the quick brown fox jumped over a lazy cat
+R137 Compute a table representing the KnuthMorrisPratt failure function for
+the pattern string cgtacgttcgtac
+R138 What is the best way to multiply a chain of matrices with dimensions that
+are 105 52 220 2012 124 and 460 Show your work
+R139 In Figure 138 we illustrate that GTTTAA is a longest common subse
+quence for the given strings X and Y However that answer is not unique
+Give another common subsequence of X and Y having length six
+R1310 Show the longest common subsequence array L for the two strings
+X
+
+skullandbones
+Y
+
+lullabybabies
+What is a longest common subsequence between these strings
+R1311 Draw the frequency array and Huffman tree for the following string
+dogs do not spot hot pots or cats
+R1312 Draw a standard trie for the following set of strings
+ abab baba ccccc bbaaaa caa bbaacc cbcc cbca 
+R1313 Draw a compressed trie for the strings given in the previous problem
+R1314 Draw the compact representation of the sufx trie for the string
+minimize minime
+wwwitebooksinfo
+

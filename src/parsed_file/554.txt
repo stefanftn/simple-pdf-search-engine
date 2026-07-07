@@ -1,0 +1,41 @@
+117 Exercises
+533
+C1156 The standard splaying step requires two passes one downward pass to
+nd the node x to splay followed by an upward pass to splay the node
+x Describe a method for splaying and searching for x in one downward
+pass Each substep now requires that you consider the next two nodes
+in the path down to x with a possible zig substep performed at the end
+Describe how to perform the zigzig zigzag and zig steps
+C1157 Consider a variation of splay trees called halfsplay trees where splaying
+a node at depth d stops as soon as the node reaches depth d2 Perform
+an amortized analysis of halfsplay trees
+C1158 Describe a sequence of accesses to an nnode splay tree T where n is odd
+that results in T consisting of a single chain of nodes such that the path
+down T alternates between left children and right children
+C1159 As a positional structure our TreeMap implementation has a subtle aw
+A position instance p associated with an keyvalue pair kv should re
+main valid as long as that item remains in the map In particular that
+position should be unaffected by calls to insert or delete other items in the
+collection Our algorithm for deleting an item from a binary search tree
+may fail to provide such a guarantee in particular because of our rule for
+using the inorder predecessor of a key as a replacement when deleting a
+key that is located in a node with two children Given an explicit series of
+Python commands that demonstrates such a aw
+C1160 How might the TreeMap implementation be changed to avoid the aw
+described in the previous problem
+Projects
+P1161 Perform an experimental study to compare the speed of our AVL tree
+splay tree and redblack tree implementations for various sequences of
+operations
+P1162 Redo the previous exercise including an implementation of skip lists
+See Exercise P1053
+P1163 Implement the Map ADT using a 24 tree See Section 1011
+P1164 Redo the previous exercise including all methods of the Sorted Map ADT
+See Section 103
+P1165 Redo Exercise P1163 providing positional support as we did for bi
+nary search trees Section 1111 so as to include methods rst last
+beforep afterp and nd positionk Each item should have a dis
+tinct position in this abstraction even though several items may be stored
+at a single node of a tree
+wwwitebooksinfo
+

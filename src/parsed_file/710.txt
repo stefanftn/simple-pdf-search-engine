@@ -1,0 +1,44 @@
+148 Exercises
+689
+R1428 Describe the meaning of the graphical conventions used in Figure 149
+illustrating a DFS traversal What do the line thicknesses signify What
+do the arrows signify How about dashed lines
+R1429 Repeat Exercise R1428 for Figure 148 that illustrates a directed DFS
+traversal
+R1430 Repeat Exercise R1428 for Figure 1410 that illustrates a BFS traversal
+R1431 Repeat Exercise R1428 for Figure 1411 illustrating the FloydWarshall
+algorithm
+R1432 Repeat Exercise R1428 for Figure 1413 that illustrates the topological
+sorting algorithm
+R1433 Repeat Exercise R1428 for Figures 1415 and 1416 illustrating Dijkstras
+algorithm
+R1434 Repeat Exercise R1428 for Figures 1420 and 1421 that illustrate the
+PrimJarn
+k algorithm
+R1435 Repeat Exercise R1428 for Figures 1422 through 1424 that illustrate
+Kruskals algorithm
+R1436 George claims he has a fast way to do path compression in a partition
+structure starting at a position p He puts p into a list L and starts follow
+ing parent pointers Each time he encounters a new position q he adds q
+to L and updates the parent pointer of each node in L to point to qs parent
+Show that Georges algorithm runs in h2 time on a path of length h
+Creativity
+C1437 Give a Python implementation of the remove vertexv method for our
+adjacency map implementation of Section 1425 making sure your im
+plementation works for both directed and undirected graphs Your method
+should run in Odegv time
+C1438 Give a Python implementation of the remove edgee method for our ad
+jacency map implementation of Section 1425 making sure your imple
+mentation works for both directed and undirected graphs Your method
+should run in O1 time
+C1439 Suppose we wish to represent an nvertex graph G using the edge list
+structure assuming that we identify the vertices with the integers in the set
+01n1 Describe how to implement the collection E to support
+Ologntime performance for the get edgeuv method How are you
+implementing the method in this case
+C1440 Let T be the spanning tree rooted at the start vertex produced by the depth
+rst search of a connected undirected graph G Argue why every edge of
+G not in T goes from a vertex in T to one of its ancestors that is it is a
+back edge
+wwwitebooksinfo
+

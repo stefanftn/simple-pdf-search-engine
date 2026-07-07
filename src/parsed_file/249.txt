@@ -1,0 +1,42 @@
+Chapter
+6
+Stacks Queues and Deques
+Contents
+61
+Stacks                              
+229
+611
+The Stack Abstract Data Type                230
+612
+Simple ArrayBased Stack Implementation          231
+613
+Reversing Data Using a Stack
+               235
+614
+Matching Parentheses and HTML Tags
+          236
+62
+Queues                             
+239
+621
+The Queue Abstract Data Type
+              240
+622
+ArrayBased Queue Implementation
+            241
+63
+DoubleEnded Queues                     
+247
+631
+The Deque Abstract Data Type
+              247
+632
+Implementing a Deque with a Circular Array         248
+633
+Deques in the Python Collections Module          249
+64
+Exercises
+                           
+250
+wwwitebooksinfo
+

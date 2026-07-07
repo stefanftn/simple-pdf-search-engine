@@ -1,0 +1,87 @@
+526
+Chapter 11 Search Trees
+10
+ positionalbased utility methods 
+11
+ we consider a nonexistent child to be trivially black
+12
+def set redself p p node red  True
+13
+def set blackself p p node red  False
+14
+def set colorself p make red p node red  make red
+15
+def is redself p return p is not None and p node red
+16
+def is red leafself p return self is redp and selfis leafp
+17
+18
+def get red childself p
+19
+Return a red child of p or None if no such child
+20
+for child in selfleftp selfrightp
+21
+if self is redchild
+22
+return child
+23
+return None
+24
+25
+ support for insertions 
+26
+def rebalance insertself p
+27
+self resolve redp
+ new node is always red
+28
+29
+def resolve redself p
+30
+if selfis rootp
+31
+self set blackp
+ make root black
+32
+else
+33
+parent  selfparentp
+34
+if self is redparent
+ double red problem
+35
+uncle  selfsiblingparent
+36
+if not self is reduncle
+ Case 1 misshapen 4node
+37
+middle  self restructurep
+ do trinode restructuring
+38
+self set blackmiddle
+ and then x colors
+39
+self set redselfleftmiddle
+40
+self set redselfrightmiddle
+41
+else
+ Case 2 overfull 5node
+42
+grand  selfparentparent
+43
+self set redgrand
+ grandparent becomes red
+44
+self set blackselfleftgrand
+ its children become black
+45
+self set blackselfrightgrand
+46
+self resolve redgrand
+ recur at red grandparent
+Code Fragment 1116 Continuation of the RedBlackTreeMap class Continued
+from Code Fragment 1115 and concluded in Code Fragment 1117
+wwwitebooksinfo
+

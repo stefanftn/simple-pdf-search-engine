@@ -1,0 +1,62 @@
+364
+Chapter 9 Priority Queues
+912
+The Priority Queue ADT
+Formally we model an element and its priority as a keyvalue pair We dene the
+priority queue ADT to support the following methods for a priority queue P
+Paddk v Insert an item with key k and value v into priority queue P
+Pmin Return a tuple kv representing the key and value of an
+item in priority queue P with minimum key but do not re
+move the item an error occurs if the priority queue is empty
+Premove min Remove an item with minimum key from priority queue P
+and return a tuple kv representing the key and value of the
+removed item an error occurs if the priority queue is empty
+Pis empty Return True if priority queue P does not contain any items
+lenP Return the number of items in priority queue P
+A priority queue may have multiple entries with equivalent keys in which case
+methods min and remove min may report an arbitrary choice of item having mini
+mum key Values may be any type of object
+In our initial model for a priority queue we assume that an elements key re
+mains xed once it has been added to a priority queue In Section 95 we consider
+an extension that allows a user to update an elements key within the priority queue
+Example 91 The following table shows a series of operations and their effects
+on an initially empty priority queue P The Priority Queue column is somewhat
+deceiving since it shows the entries as tuples and sorted by key Such an internal
+representation is not required of a priority queue
+Operation
+Return Value
+Priority Queue
+Padd5A
+5A
+Padd9C
+5A 9C
+Padd3B
+3B 5A 9C
+Padd7D
+3B 5A 7D 9C
+Pmin
+3B
+3B 5A 7D 9C
+Premove min
+3B
+5A 7D 9C
+Premove min
+5A
+7D 9C
+lenP
+2
+7D 9C
+Premove min
+7D
+9C
+Premove min
+9C
+ 
+Pis empty
+True
+ 
+Premove min
+error
+ 
+wwwitebooksinfo
+

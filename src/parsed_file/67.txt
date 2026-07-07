@@ -1,0 +1,53 @@
+46
+Chapter 1 Python Primer
+110
+Scopes and Namespaces
+When computing a sum with the syntax x  y in Python the names x and y must
+have been previously associated with objects that serve as values a NameError
+will be raised if no such denitions are found The process of determining the
+value associated with an identier is known as name resolution
+Whenever an identier is assigned to a value that denition is made with a
+specic scope Toplevel assignments are typically made in what is known as global
+scope Assignments made within the body of a function typically have scope that is
+local to that function call Therefore an assignment x  5 within a function has
+no effect on the identier x in the broader scope
+Each distinct scope in Python is represented using an abstraction known as a
+namespace A namespace manages all identiers that are currently dened in a
+given scope Figure 18 portrays two namespaces one being that of a caller to our
+count function from Section 15 and the other being the local namespace during
+the execution of that function
+A
+str
+A
+str
+CS
+oat
+356
+int
+2
+item
+data
+grades
+major
+gpa
+target
+n
+list
+str
+B
+str
+A
+str
+Figure 18 A portrayal of the two namespaces associated with a users call
+countgrades
+A  as dened in Section 15 The left namespace is the callers
+and the right namespace represents the local scope of the function
+Python implements a namespace with its own dictionary that maps each iden
+tifying string eg
+n  to its associated value Python provides several ways to
+examine a given namespace The function dir reports the names of the identiers
+in a given namespace ie the keys of the dictionary while the function vars
+returns the full dictionary By default calls to dir and vars report on the most
+locally enclosing namespace in which they are executed
+wwwitebooksinfo
+

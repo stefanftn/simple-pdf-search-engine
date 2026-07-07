@@ -1,0 +1,103 @@
+35 Exercises
+143
+1
+def example1S
+2
+Return the sum of the elements in sequence S
+3
+n  lenS
+4
+total  0
+5
+for j in rangen
+ loop from 0 to n1
+6
+total  Sj
+7
+return total
+8
+9
+def example2S
+10
+Return the sum of the elements with even index in sequence S
+11
+n  lenS
+12
+total  0
+13
+for j in range0 n 2
+ note the increment of 2
+14
+total  Sj
+15
+return total
+16
+17
+def example3S
+18
+Return the sum of the prex sums of sequence S
+19
+n  lenS
+20
+total  0
+21
+for j in rangen
+ loop from 0 to n1
+22
+for k in range1j
+ loop from 0 to j
+23
+total  Sk
+24
+return total
+25
+26
+def example4S
+27
+Return the sum of the prex sums of sequence S
+28
+n  lenS
+29
+prex  0
+30
+total  0
+31
+for j in rangen
+32
+prex  Sj
+33
+total  prex
+34
+return total
+35
+36
+def example5A B
+ assume that A and B have equal length
+37
+Return the number of elements in B equal to the sum of prex sums in A
+38
+n  lenA
+39
+count  0
+40
+for i in rangen
+ loop from 0 to n1
+41
+total  0
+42
+for j in rangen
+ loop from 0 to n1
+43
+for k in range1j
+ loop from 0 to j
+44
+total  Ak
+45
+if Bi  total
+46
+count  1
+47
+return count
+Code Fragment 310 Some sample algorithms for analysis
+wwwitebooksinfo
+

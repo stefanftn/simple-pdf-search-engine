@@ -1,0 +1,61 @@
+11 Python Overview
+3
+112
+Preview of a Python Program
+As a simple introduction Code Fragment 11 presents a Python program that com
+putes the gradepoint average GPA for a student based on letter grades that are
+entered by a user Many of the techniques demonstrated in this example will be
+discussed in the remainder of this chapter At this point we draw attention to a few
+highlevel issues for readers who are new to Python as a programming language
+Pythons syntax relies heavily on the use of whitespace Individual statements
+are typically concluded with a newline character although a command can extend
+to another line either with a concluding backslash character  or if an opening
+delimiter has not yet been closed such as the  character in dening value map
+Whitespace is also key in delimiting the bodies of control structures in Python
+Specically a block of code is indented to designate it as the body of a control
+structure and nested control structures use increasing amounts of indentation In
+Code Fragment 11 the body of the while loop consists of the subsequent 8 lines
+including a nested conditional structure
+Comments are annotations provided for human readers yet ignored by the
+Python interpreter The primary syntax for comments in Python is based on use
+of the  character which designates the remainder of the line as a comment
+print Welcome to the GPA calculator 
+print Please enter all your letter grades one per line 
+print Enter a blank line to designate the end 
+ map from letter grade to point value
+points   A 40
+A 40
+A 367
+B 333
+B 30
+B 267
+C 233
+C 20
+C 167
+D 133
+D 10
+F 00
+num courses  0
+total points  0
+done  False
+while not done
+grade  input 
+ read line from user
+if grade 
+
+ empty line was entered
+done  True
+elif grade not in points
+ unrecognized grade entered
+printUnknown grade
+0
+being ignoredformatgrade
+else
+num courses  1
+total points  pointsgrade
+if num courses  0
+ avoid division by zero
+print Your GPA is 03 formattotal points  num courses
+Code Fragment 11 A Python program that computes a gradepoint average GPA
+wwwitebooksinfo
+

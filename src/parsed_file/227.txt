@@ -1,0 +1,60 @@
+206
+Chapter 5 ArrayBased Sequences
+Removing Elements from a List
+Pythons list class offers several ways to remove an element from a list A call to
+pop removes the last element from a list This is most efcient because all other
+elements remain in their original location This is effectively an O1 operation
+but the bound is amortized because Python will occasionally shrink the underlying
+dynamic array to conserve memory
+The parameterized version popk removes the element that is at index k  n
+of a list shifting all subsequent elements leftward to ll the gap that results from
+the removal The efciency of this operation is Onk as the amount of shifting
+depends upon the choice of index k as illustrated in Figure 517 Note well that this
+implies that pop0 is the most expensive call using n time see experiments
+in Exercise R58
+k
+2
+1
+0
+n1
+Figure 517 Removing an element at index k of a dynamic array
+The list class offers another method named remove that allows the caller to
+specify the value that should be removed not the index at which it resides For
+mally it removes only the rst occurrence of such a value from a list or raises a
+ValueError if no such value is found An implementation of such behavior is given
+in Code Fragment 56 again using our DynamicArray class for illustration
+Interestingly there is no efcient case for remove every call requires n
+time One part of the process searches from the beginning until nding the value at
+index k while the rest iterates from k to the end in order to shift elements leftward
+This linear behavior can be observed experimentally see Exercise C524
+1
+def removeself value
+2
+Remove rst occurrence of value or raise ValueError
+3
+ note we do not consider shrinking the dynamic array in this version
+4
+for k in rangeself n
+5
+if self Ak  value
+ found a match
+6
+for j in rangek self n 1
+ shift others to ll gap
+7
+self Aj  self Aj1
+8
+self Aself n 1  None
+ help garbage collection
+9
+self n  1
+ we have one less item
+10
+return
+ exit immediately
+11
+raise ValueError value not found 
+ only reached if no match
+Code Fragment 56 Implementation of remove for our DynamicArray class
+wwwitebooksinfo
+

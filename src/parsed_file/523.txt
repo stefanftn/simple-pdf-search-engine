@@ -1,0 +1,41 @@
+502
+Chapter 11 Search Trees
+115
+24 Trees
+In this section we consider a data structure known as a 24 tree It is a particular
+example of a more general structure known as a multiway search tree in which
+internal nodes may have more than two children Other forms of multiway search
+trees will be discussed in Section 153
+1151
+Multiway Search Trees
+Recall that general trees are dened so that internal nodes may have many children
+In this section we discuss how general trees can be used as multiway search trees
+Map items stored in a search tree are pairs of the form kv where k is the key and
+v is the value associated with the key
+Denition of a Multiway Search Tree
+Let w be a node of an ordered tree We say that w is a dnode if w has d children
+We dene a multiway search tree to be an ordered tree T that has the following
+properties which are illustrated in Figure 1123a
+ Each internal node of T has at least two children That is each internal node
+is a dnode such that d 2
+ Each internal dnode w of T with children c1cd stores an ordered set of
+d 1 keyvalue pairs k1v1 kd1vd1 where k1  kd1
+ Let us conventionally dene k0  and kd   For each item kv
+stored at a node in the subtree of w rooted at ci i  1d we have that
+ki1 k ki
+That is if we think of the set of keys stored at w as including the special ctitious
+keys k0  and kd   then a key k stored in the subtree of T rooted at a
+child node ci must be in between two keys stored at w This simple viewpoint
+gives rise to the rule that a dnode stores d 1 regular keys and it also forms the
+basis of the algorithm for searching in a multiway search tree
+By the above denition the external nodes of a multiway search do not store
+any data and serve only as placeholders These external nodes can be efciently
+represented by None references as has been our convention with binary search
+trees Section 111 However for the sake of exposition we will discuss these
+as actual nodes that do not store anything Based on this denition there is an
+interesting relationship between the number of keyvalue pairs and the number of
+external nodes in a multiway search tree
+Proposition 117 An nitem multiway search tree has n1 external nodes
+We leave the justication of this proposition as an exercise C1152
+wwwitebooksinfo
+

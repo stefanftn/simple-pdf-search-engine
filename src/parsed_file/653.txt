@@ -1,0 +1,61 @@
+632
+Chapter 14 Graph Algorithms
+1423
+Adjacency Map Structure
+In the adjacency list structure we assume that the secondary incidence collections
+are implemented as unordered linked lists Such a collection Iv uses space pro
+portional to Odegv allows an edge to be added or removed in O1 time and
+allows an iteration of all edges incident to vertex v in Odegv time However
+the best implementation of get edgeuv requires Omindegudegv time
+because we must search through either Iu or Iv
+We can improve the performance by using a hashbased map to implement Iv
+for each vertex v Specically we let the opposite endpoint of each incident edge
+serve as a key in the map with the edge structure serving as the value We call such
+a graph representation an adjacency map See Figure 146 The space usage for
+an adjacency map remains On m because Iv uses Odegv space for each
+vertex v as with the adjacency list
+The advantage of the adjacency map relative to an adjacency list is that the
+get edgeuv method can be implemented in expected O1 time by searching for
+vertex u as a key in Iv or vice versa This provides a likely improvement over the
+adjacency list while retaining the worstcase bound of Omindegudegv
+In comparing the performance of adjacency map to other representations see
+Table 141 we nd that it essentially achieves optimal running times for all meth
+ods making it an excellent allpurpose choice as a graph representation
+h
+e
+g
+v
+u
+w
+z
+f
+g
+h
+w
+h
+u
+u
+w
+v
+g
+e
+f
+e
+w
+v
+u
+z
+f
+v
+w
+z
+V
+a
+b
+Figure 146 a An undirected graph G b a schematic representation of the ad
+jacency map structure for G Each vertex maintains a secondary map in which
+neighboring vertices serve as keys with the connecting edges as associated values
+Although not diagrammed as such we presume that there is a unique Edge instance
+for each edge of the graph and that it maintains references to its endpoint vertices
+wwwitebooksinfo
+

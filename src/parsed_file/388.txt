@@ -1,0 +1,83 @@
+92 Implementing a Priority Queue
+367
+1
+class UnsortedPriorityQueuePriorityQueueBase  base class denes Item
+2
+A minoriented priority queue implemented with an unsorted list
+3
+4
+def nd minself
+ nonpublic utility
+5
+Return Position of item with minimum key
+6
+if selfis empty
+ is empty inherited from base class
+7
+raise Empty Priority queue is empty 
+8
+small  self datarst
+9
+walk  self dataaftersmall
+10
+while walk is not None
+11
+if walkelement   smallelement
+12
+small  walk
+13
+walk  self dataafterwalk
+14
+return small
+15
+16
+def
+init
+self
+17
+Create a new empty Priority Queue
+18
+self data  PositionalList
+19
+20
+def
+len
+self
+21
+Return the number of items in the priority queue
+22
+return lenself data
+23
+24
+def addself key value
+25
+Add a keyvalue pair
+26
+self dataadd lastself Itemkey value
+27
+28
+def minself
+29
+Return but do not remove kv tuple with minimum key
+30
+p  self nd min
+31
+item  pelement
+32
+return item key item value
+33
+34
+def remove minself
+35
+Remove and return kv tuple with minimum key
+36
+p  self nd min
+37
+item  self datadeletep
+38
+return item key item value
+Code Fragment 92 An implementation of a priority queue using an unsorted
+list The parent class PriorityQueueBase is given in Code Fragment 91 and the
+PositionalList class is from Section 74
+wwwitebooksinfo
+

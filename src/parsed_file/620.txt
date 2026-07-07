@@ -1,0 +1,58 @@
+133 Dynamic Programming
+599
+The LCS Algorithm
+The denition of L jk satises subproblem optimization for we cannot have a
+longest common subsequence without also having longest common subsequences
+for the subproblems Also it uses subproblem overlap because a subproblem so
+lution L jk can be used in several other problems namely the problems L j1k
+L jk1 and L j1k1 Turning this denition of L jk into an algorithm is actually
+quite straightforward We create an n1m1 array L dened for 0 j n
+and 0 k m We initialize all entries to 0 in particular so that all entries of the
+form L j0 and L0k are zero Then we iteratively build up values in L until we have
+Lnm the length of a longest common subsequence of X and Y We give a Python
+implementation of this algorithm in Code Fragment 136
+1
+def LCSX Y
+2
+Return table such that Ljk is length of LCS for X0j and Y0k
+3
+n m  lenX lenY
+ introduce convenient notations
+4
+L  0
+m1 for k in rangen1
+ n1 x m1 table
+5
+for j in rangen
+6
+for k in rangem
+7
+if Xj  Yk
+ align this match
+8
+Lj1k1  Ljk  1
+9
+else
+ choose to ignore one character
+10
+Lj1k1  maxLjk1 Lj1k
+11
+return L
+Code Fragment 136 Dynamic programming algorithm for the LCS problem
+The running time of the algorithm of the LCS algorithm is easy to analyze
+for it is dominated by two nested for loops with the outer one iterating n times
+and the inner one iterating m times Since the ifstatement and assignment inside
+the loop each requires O1 primitive operations this algorithm runs in Onm
+time Thus the dynamic programming technique can be applied to the longest
+common subsequence problem to improve signicantly over the exponentialtime
+bruteforce solution to the LCS problem
+The LCS function of Code Fragment 136 computes the length of the longest
+common subsequence stored as Lnm but not the subsequence itself Fortunately
+it is easy to extract the actual longest common subsequence if given the complete
+table of L jk values computed by the LCS function The solution can be recon
+structed back to front by reverse engineering the calculation of length Lnm At any
+position L jk if xj  yk then the length is based on the common subsequence as
+sociated with length L j1k1 followed by common character xj We can record xj
+as part of the sequence and then continue the analysis from L j1k1 If xj  yk
+wwwitebooksinfo
+

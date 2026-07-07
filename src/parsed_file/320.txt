@@ -1,0 +1,60 @@
+Chapter
+8
+Trees
+Contents
+81
+General Trees
+                        
+300
+811
+Tree Denitions and Properties                301
+812
+The Tree Abstract Data Type
+               305
+813
+Computing Depth and Height                 308
+82
+Binary Trees
+                         
+311
+821
+The Binary Tree Abstract Data Type             313
+822
+Properties of Binary Trees
+                 315
+83
+Implementing Trees                      
+317
+831
+Linked Structure for Binary Trees               317
+832
+ArrayBased Representation of a Binary Tree
+       325
+833
+Linked Structure for General Trees              327
+84
+Tree Traversal Algorithms                   
+328
+841
+Preorder and Postorder Traversals of General Trees     328
+842
+BreadthFirst Tree Traversal
+                330
+843
+Inorder Traversal of a Binary Tree
+             331
+844
+Implementing Tree Traversals in Python           333
+845
+Applications of Tree Traversals                337
+846
+Euler Tours and the Template Method Pattern      341
+85
+Case Study An Expression Tree               
+348
+86
+Exercises
+                           
+352
+wwwitebooksinfo
+

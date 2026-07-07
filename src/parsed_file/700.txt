@@ -1,0 +1,90 @@
+147 Minimum Spanning Trees
+679
+144
+1391
+740
+621
+867
+1090
+1258
+849
+187
+1846
+337
+802
+1235
+2342
+2704
+184
+946
+PVD
+1464
+1121
+BOS
+JFK
+BWI
+ORD
+MIA
+DFW
+SFO
+LAX
+144
+1391
+740
+621
+867
+1090
+1258
+849
+187
+1846
+337
+802
+1235
+2342
+2704
+184
+946
+PVD
+1464
+1121
+ORD
+JFK
+BWI
+MIA
+DFW
+SFO
+LAX
+BOS
+m
+n
+Figure 1424 Example of an execution of Kruskals MST algorithm continued
+The edge considered in n merges the last two clusters which concludes this exe
+cution of Kruskals algorithm Continued from Figure 1423
+The Running Time of Kruskals Algorithm
+There are two primary contributions to the running time of Kruskals algorithm
+The rst is the need to consider the edges in nondecreasing order of their weights
+and the second is the management of the cluster partition Analyzing its running
+time requires that we give more details on its implementation
+The ordering of edges by weight can be implemented in Omlogm either by
+use of a sorting algorithm or a priority queue Q If that queue is implemented with
+a heap we can initialize Q in Omlogm time by repeated insertions or in Om
+time using bottomup heap construction see Section 936 and the subsequent
+calls to remove min each run in Ologm time since the queue has size Om We
+note that since m is On2 for a simple graph Ologm is the same as Ologn
+Therefore the running time due to the ordering of edges is Omlogn
+The remaining task is the management of clusters To implement Kruskals
+algorithm we must be able to nd the clusters for vertices u and v that are endpoints
+of an edge e to test whether those two clusters are distinct and if so to merge
+those two clusters into one None of the data structures we have studied thus far
+are well suited for this task However we conclude this chapter by formalizing
+the problem of managing disjoint partitions and introducing efcient unionnd
+data structures In the context of Kruskals algorithm we perform at most 2m
+nd operations and n 1 union operations We will see that a simple unionnd
+structure can perform that combination of operations in Om  nlogn time see
+Proposition 1426 and a more advanced structure can support an even faster time
+For a connected graph m n1 and therefore the bound of Omlogn time
+for ordering the edges dominates the time for managing the clusters We conclude
+that the running time of Kruskals algorithm is Omlogn
+wwwitebooksinfo
+

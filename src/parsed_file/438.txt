@@ -1,0 +1,52 @@
+102 Hash Tables
+417
+1022
+CollisionHandling Schemes
+The main idea of a hash table is to take a bucket array A and a hash function h and
+use them to implement a map by storing each item kv in the bucket Ahk
+This simple idea is challenged however when we have two distinct keys k1 and k2
+such that hk1  hk2 The existence of such collisions prevents us from simply
+inserting a new item kv directly into the bucket Ahk It also complicates our
+procedure for performing insertion search and deletion operations
+Separate Chaining
+A simple and efcient way for dealing with collisions is to have each bucket A j
+store its own secondary container holding items kv such that hk  j A natural
+choice for the secondary container is a small map instance implemented using a list
+as described in Section 1015 This collision resolution rule is known as separate
+chaining and is illustrated in Figure 106
+A
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+0
+11
+12
+12
+38
+25
+90
+54
+28
+41
+36
+18
+10
+Figure 106 A hash table of size 13 storing 10 items with integer keys with colli
+sions resolved by separate chaining The compression function is hk  k mod 13
+For simplicity we do not show the values associated with the keys
+In the worst case operations on an individual bucket take time proportional to
+the size of the bucket Assuming we use a good hash function to index the n items
+of our map in a bucket array of capacity N the expected size of a bucket is nN
+Therefore if given a good hash function the core map operations run in OnN
+The ratio   nN called the load factor of the hash table should be bounded by
+a small constant preferably below 1 As long as  is O1 the core operations on
+the hash table run in O1 expected time
+wwwitebooksinfo
+

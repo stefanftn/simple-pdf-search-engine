@@ -1,0 +1,70 @@
+75 Sorting a Positional List
+285
+75
+Sorting a Positional List
+In Section 552 we introduced the insertionsort algorithm in the context of an
+arraybased sequence In this section we develop an implementation that operates
+on a PositionalList relying on the same highlevel algorithm in which each element
+is placed relative to a growing collection of previously sorted elements
+We maintain a variable named marker that represents the rightmost position of
+the currently sorted portion of a list During each pass we consider the position just
+past the marker as the pivot and consider where the pivots element belongs relative
+to the sorted portion we use another variable named walk to move leftward from
+the marker as long as there remains a preceding element with value larger than the
+pivots A typical conguration of these variables is diagrammed in Figure 715 A
+Python implementation of this strategy is given in Code 717
+15
+22
+25
+29
+36
+23
+53
+11
+42
+marker
+pivot
+walk
+Figure 715 Overview of one step of our insertionsort algorithm The shaded
+elements those up to and including marker have already been sorted In this step
+the pivots element should be relocated immediately before the walk position
+1
+def insertion sortL
+2
+Sort PositionalList of comparable elements into nondecreasing order
+3
+if lenL  1
+ otherwise no need to sort it
+4
+marker  Lrst
+5
+while marker  Llast
+6
+pivot  Laftermarker
+ next item to place
+7
+value  pivotelement
+8
+if value  markerelement
+ pivot is already sorted
+9
+marker  pivot
+ pivot becomes new marker
+10
+else
+ must relocate pivot
+11
+walk  marker
+ nd leftmost item greater than value
+12
+while walk  Lrst  and Lbeforewalkelement   value
+13
+walk  Lbeforewalk
+14
+Ldeletepivot
+15
+Ladd beforewalk value
+ reinsert value before walk
+Code Fragment 717 Python code for performing insertionsort on a positional list
+wwwitebooksinfo
+

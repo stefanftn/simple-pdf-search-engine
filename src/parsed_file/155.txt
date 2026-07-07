@@ -1,0 +1,51 @@
+134
+Chapter 3 Algorithm Analysis
+In our rst two algorithms the prex sum is computed anew for each value of j
+That contributed O j time for each j leading to the quadratic behavior In algo
+rithm prex average3 we maintain the current prex sum dynamically effectively
+computing S0S1 S j as total  Sj where value total is equal to the
+sum S0  S1    S j 1 computed by the previous pass of the loop over j
+The analysis of the running time of algorithm prex average3 follows
+ Initializing variables n and total uses O1 time
+ Initializing the list A uses On time
+ There is a single for loop which is controlled by counter j The maintenance
+of that counter by the range iterator contributes a total of On time
+ The body of the loop is executed n times for j  0n 1 Thus state
+ments total  Sj and Aj  total  j1 are executed n times each
+Since each of these statements uses O1 time per iteration their overall
+contribution is On time
+The running time of algorithm prex average3 is given by the sum of the four
+terms The rst is O1 and the remaining three are On By a simple application
+of Proposition 39 the running time of prex average3 is On which is much
+better than the quadratic time of algorithms prex average1 and prex average2
+ThreeWay Set Disjointness
+Suppose we are given three sequences of numbers A B and C We will assume
+that no individual sequence contains duplicate values but that there may be some
+numbers that are in two or three of the sequences The threeway set disjointness
+problem is to determine if the intersection of the three sequences is empty namely
+that there is no element x such that x A x B and x C A simple Python
+function to determine this property is given in Code Fragment 35
+1
+def disjoint1A B C
+2
+Return True if there is no element common to all three lists
+3
+for a in A
+4
+for b in B
+5
+for c in C
+6
+if a  b  c
+7
+return False
+ we found a common value
+8
+return True
+ if we reach this sets are disjoint
+Code Fragment 35 Algorithm disjoint1 for testing threeway set disjointness
+This simple algorithm loops through each possible triple of values from the
+three sets to see if those values are equivalent If each of the original sets has size
+n then the worstcase running time of this function is On3
+wwwitebooksinfo
+

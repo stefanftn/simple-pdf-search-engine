@@ -1,0 +1,93 @@
+218
+Chapter 5 ArrayBased Sequences
+1
+class CaesarCipher
+2
+Class for doing encryption and decryption using a Caesar cipher
+3
+4
+def
+init
+self shift
+5
+Construct Caesar cipher using given integer shift for rotation
+6
+encoder  None
+26
+ temp array for encryption
+7
+decoder  None
+26
+ temp array for decryption
+8
+for k in range26
+9
+encoderk  chrk  shift  26  ord A 
+10
+decoderk  chrk shift  26  ord A 
+11
+self forward 
+joinencoder
+ will store as string
+12
+self backward 
+joindecoder
+ since xed
+13
+14
+def encryptself message
+15
+Return string representing encripted message
+16
+return
+self transformmessage self forward
+17
+18
+def decryptself secret
+19
+Return decrypted message given encrypted secret
+20
+return
+self transformsecret self backward
+21
+22
+def transformself original code
+23
+Utility to perform transformation based on given code string
+24
+msg  listoriginal
+25
+for k in rangelenmsg
+26
+if msgkisupper
+27
+j  ordmsgk ord A 
+ index from 0 to 25
+28
+msgk  codej
+ replace this character
+29
+return
+joinmsg
+30
+31
+if
+name
+
+main 
+32
+cipher  CaesarCipher3
+33
+message  THE EAGLE IS IN PLAY MEET AT JOE S
+34
+coded  cipherencryptmessage
+35
+print Secret
+ coded
+36
+answer  cipherdecryptcoded
+37
+print Message  answer
+Code Fragment 511 A complete Python class for the Caesar cipher
+wwwitebooksinfo
+

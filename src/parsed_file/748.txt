@@ -1,0 +1,71 @@
+Appendix B Useful Mathematical Facts
+727
+Proposition B5 If 0 k n then
+n
+k
+k
+
+n
+k
+
+nk
+k 
+Proposition B6 Stirlings Approximation
+n 
+
+2n
+n
+e
+n 
+1 1
+12n n
+
+
+where n is O1n2
+The Fibonacci progression is a numeric progression such that F0  0 F1  1
+and Fn  Fn1 Fn2 for n 2
+Proposition B7 If Fn is dened by the Fibonacci progression then Fn is gn
+where g  1
+
+52 is the socalled golden ratio
+Summations
+There are a number of useful facts about summations
+Proposition B8 Factoring summations
+n
+
+i1
+afi  a
+n
+
+i1
+fi
+provided a does not depend upon i
+Proposition B9 Reversing the order
+n
+
+i1
+m
+
+j1
+fi j 
+m
+
+j1
+n
+
+i1
+fi j
+One special form of is a telescoping sum
+n
+
+i1
+ fifi1  fnf0
+which arises often in the amortized analysis of a data structure or algorithm
+The following are some other facts about summations that arise often in the
+analysis of data structures and algorithms
+Proposition B10 n
+i1 i  nn12
+Proposition B11 n
+i1 i2  nn12n16
+wwwitebooksinfo
+

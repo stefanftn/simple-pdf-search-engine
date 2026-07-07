@@ -1,0 +1,42 @@
+Appendix B Useful Mathematical Facts
+729
+Example B18 Consider an experiment that consists of ipping a coin until it
+comes up heads This sample space is innite with each outcome being a sequence
+of i tails followed by a single ip that comes up heads for i  123
+A probability space is a sample space S together with a probability function
+Pr that maps subsets of S to real numbers in the interval 01 It captures math
+ematically the notion of the probability of certain events occurring Formally
+each subset A of S is called an event and the probability function Pr is assumed to
+possess the following basic properties with respect to events dened from S
+1 Pr  0
+2 PrS  1
+3 0 PrA 1 for any A S
+4 If AB S and AB   then PrAB  PrAPrB
+Two events A and B are independent if
+PrAB  PrAPrB
+A collection of events A1A2An is mutually independent if
+PrAi1 Ai2 Aik  PrAi1PrAi2PrAik
+for any subset Ai1Ai2Aik
+The conditional probability that an event A occurs given an event B is denoted
+as PrAB and is dened as the ratio
+PrAB
+PrB
+
+assuming that PrB  0
+An elegant way for dealing with events is in terms of random variables Intu
+itively random variables are variables whose values depend upon the outcome of
+some experiment Formally a random variable is a function X that maps outcomes
+from some sample space S to real numbers An indicator random variable is a
+random variable that maps outcomes to the set 01 Often in data structure and
+algorithm analysis we use a random variable X to characterize the running time of
+a randomized algorithm In this case the sample space S is dened by all possible
+outcomes of the random sources used in the algorithm
+We are most interested in the typical average or expected value of such a
+random variable The expected value of a random variable X is dened as
+EX  
+x
+xPrX  x
+where the summation is dened over the range of X which in this case is assumed
+to be discrete
+wwwitebooksinfo
+

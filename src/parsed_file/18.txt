@@ -1,0 +1,60 @@
+Contents
+xvii
+12 Sorting and Selection
+536
+121 Why Study Sorting Algorithms                 537
+122 MergeSort                             538
+1221 DivideandConquer                     538
+1222 ArrayBased Implementation of MergeSort
+       543
+1223 The Running Time of MergeSort
+            544
+1224 MergeSort and Recurrence Equations          546
+1225 Alternative Implementations of MergeSort
+       547
+123 QuickSort
+                            550
+1231 Randomized QuickSort                   557
+1232 Additional Optimizations for QuickSort          559
+124 Studying Sorting through an Algorithmic Lens
+       562
+1241 Lower Bound for Sorting
+                 562
+1242 LinearTime Sorting BucketSort and RadixSort     564
+125 Comparing Sorting Algorithms                  567
+126 Pythons BuiltIn Sorting Functions               569
+1261 Sorting According to a Key Function            569
+127 Selection
+                             571
+1271 PruneandSearch                      571
+1272 Randomized QuickSelect                  572
+1273 Analyzing Randomized QuickSelect            573
+128 Exercises
+                             574
+13 Text Processing
+581
+131 Abundance of Digitized Text                   582
+1311 Notations for Strings and the Python str Class       583
+132 PatternMatching Algorithms
+                 584
+1321 Brute Force                         584
+1322 The BoyerMoore Algorithm
+               586
+1323 The KnuthMorrisPratt Algorithm             590
+133 Dynamic Programming                      594
+1331 Matrix ChainProduct                    594
+1332 DNA and Text Sequence Alignment
+           597
+134 Text Compression and the Greedy Method
+         601
+1341 The Human Coding Algorithm
+             602
+1342 The Greedy Method                     603
+135 Tries                                 604
+1351 Standard Tries                        604
+1352 Compressed Tries                      608
+1353 Sux Tries
+                        610
+1354 Search Engine Indexing                   612
+wwwitebooksinfo
+

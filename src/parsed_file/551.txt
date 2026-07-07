@@ -1,0 +1,42 @@
+530
+Chapter 11 Search Trees
+R1124 Consider a tree T storing 100000 entries What is the worstcase height
+of T in the following cases
+a T is a binary search tree
+b T is an AVL tree
+c T is a splay tree
+d T is a 24 tree
+e T is a redblack tree
+R1125 Draw an example of a redblack tree that is not an AVL tree
+R1126 Let T be a redblack tree and let p be the position of the parent of the
+original node that is deleted by the standard search tree deletion algorithm
+Prove that if p has zero children the removed node was a red leaf
+R1127 Let T be a redblack tree and let p be the position of the parent of the
+original node that is deleted by the standard search tree deletion algorithm
+Prove that if p has one child the deletion has caused a black decit at p
+except for the case when the one remaining child is a red leaf
+R1128 Let T be a redblack tree and let p be the position of the parent of the
+original node that is deleted by the standard search tree deletion algorithm
+Prove that if p has two children the removed node was black and had one
+red child
+Creativity
+C1129 Explain how to use an AVL tree or a redblack tree to sort n comparable
+elements in Onlogn time in the worst case
+C1130 Can we use a splay tree to sort n comparable elements in Onlogn time
+in the worst case Why or why not
+C1131 Repeat Exercise C1028 for the TreeMap class
+C1132 Show that any nnode binary tree can be converted to any other nnode
+binary tree using On rotations
+C1133 For a key k that is not found in binary search tree T prove that both the
+greatest key less than k and the least key greater than k lie on the path
+traced by the search for k
+C1134 In Section 1112 we claim that the nd range method of a binary search
+tree executes in Osh time where s is the number of items found within
+the range and h is the height of the tree Our implementation in Code
+Fragment 116 begins by searching for the starting key and then repeat
+edly calling the after method until reaching the end of the range Each call
+to after is guaranteed to run in Oh time This suggests a weaker Osh
+bound for nd range since it involves Os calls to after Prove that this
+implementation achieves the stronger Osh bound
+wwwitebooksinfo
+

@@ -1,0 +1,41 @@
+136 Exercises
+617
+P1348 Perform an experimental analysis of the efciency number of character
+comparisons performed of the bruteforce and KMP patternmatching al
+gorithms for varyinglength patterns
+P1349 Perform an experimental analysis of the efciency number of charac
+ter comparisons performed of the bruteforce and BoyerMoore pattern
+matching algorithms for varyinglength patterns
+P1350 Perform an experimental comparison of the relative speeds of the brute
+force KMP and BoyerMoore patternmatching algorithms Document
+the relative running times on large text documents that are then searched
+using varyinglength patterns
+P1351 Experiment with the efciency of the nd method of Pythons str class
+and develop a hypothesis about which patternmatching algorithm it uses
+Try using inputs that are likely to cause both bestcase and worstcase
+running times for various algorithms Describe your experiments and your
+conclusions
+P1352 Implement a compression and decompression scheme that is based on
+Huffman coding
+P1353 Create a class that implements a standard trie for a set of ASCII strings
+The class should have a constructor that takes a list of strings as an argu
+ment and the class should have a method that tests whether a given string
+is stored in the trie
+P1354 Create a class that implements a compressed trie for a set of ASCII strings
+The class should have a constructor that takes a list of strings as an argu
+ment and the class should have a method that tests whether a given string
+is stored in the trie
+P1355 Create a class that implements a prex trie for an ASCII string The class
+should have a constructor that takes a string as an argument and a method
+for pattern matching on the string
+P1356 Implement the simplied search engine described in Section 1354 for
+the pages of a small Web site Use all the words in the pages of the site
+as index terms excluding stop words such as articles prepositions and
+pronouns
+P1357 Implement a search engine for the pages of a small Web site by adding
+a pageranking feature to the simplied search engine described in Sec
+tion 1354 Your pageranking feature should return the most relevant
+pages rst Use all the words in the pages of the site as index terms ex
+cluding stop words such as articles prepositions and pronouns
+wwwitebooksinfo
+

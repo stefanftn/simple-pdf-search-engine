@@ -1,0 +1,57 @@
+34 Simple Justication Techniques
+139
+Proposition 320 Consider the Fibonacci function Fn which is dened such
+that F1  1 F2  2 and Fn  Fn 2  Fn 1 for n  2 See Sec
+tion 18 We claim that Fn  2n
+Justication
+We will show our claim is correct by induction
+Base cases n 2 F1  1  2  21 and F2  2  4  22
+Induction step n  2 Suppose our claim is true for all n  n Consider Fn
+Since n  2 Fn  Fn2Fn1 Moreover since both n2 and n1 are
+less than n we can apply the inductive assumption sometimes called the inductive
+hypothesis to imply that Fn  2n2 2n1 since
+2n2 2n1  2n1 2n1  22n1  2n
+Let us do another inductive argument this time for a fact we have seen before
+Proposition 321 which is the same as Proposition 33
+n
+
+i1
+i  nn1
+2
+
+Justication
+We will justify this equality by induction
+Base case n  1 Trivial for 1  nn12 if n  1
+Induction step n 2 Assume the claim is true for n  n Consider n
+n
+
+i1
+i  n
+n1
+
+i1
+i
+By the induction hypothesis then
+n
+
+i1
+i  n n1n
+2
+
+which we can simplify as
+n n1n
+2
+ 2nn2 n
+2
+ n2 n
+2
+ nn1
+2
+
+We may sometimes feel overwhelmed by the task of justifying something true
+for all n 1 We should remember however the concreteness of the inductive tech
+nique It shows that for any particular n there is a nite stepbystep sequence of
+implications that starts with something true and leads to the truth about n In short
+the inductive argument is a template for building a sequence of direct justications
+wwwitebooksinfo
+

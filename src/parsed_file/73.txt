@@ -1,0 +1,45 @@
+52
+Chapter 1 Python Primer
+Creativity
+C113 Write a pseudocode description of a function that reverses a list of n
+integers so that the numbers are listed in the opposite order than they
+were before and compare this method to an equivalent Python function
+for doing the same thing
+C114 Write a short Python function that takes a sequence of integer values and
+determines if there is a distinct pair of numbers in the sequence whose
+product is odd
+C115 Write a Python function that takes a sequence of numbers and determines
+if all the numbers are different from each other that is they are distinct
+C116 In our implementation of the scale function page 25 the body of the loop
+executes the command dataj
+ factor We have discussed that numeric
+types are immutable and that use of the  operator in this context causes
+the creation of a new instance not the mutation of an existing instance
+How is it still possible then that our implementation of scale changes the
+actual parameter sent by the caller
+C117 Had we implemented the scale function page 25 as follows does it work
+properly
+def scaledata factor
+for val in data
+val
+ factor
+Explain why or why not
+C118 Demonstrate how to use Pythons list comprehension syntax to produce
+the list 0 2 6 12 20 30 42 56 72 90
+C119 Demonstrate how to use Pythons list comprehension syntax to produce
+the list  a 
+b 
+c  
+z  but without having to type all 26 such
+characters literally
+C120 Pythons random module includes a function shuedata that accepts a
+list of elements and randomly reorders the elements so that each possi
+ble order occurs with equal probability The random module includes a
+more basic function randinta b that returns a uniformly random integer
+from a to b including both endpoints Using only the randint function
+implement your own version of the shue function
+C121 Write a Python program that repeatedly reads lines from standard input
+until an EOFError is raised and then outputs those lines in reverse order
+a user can indicate end of input by typing ctrlD
+wwwitebooksinfo
+

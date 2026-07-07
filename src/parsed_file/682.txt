@@ -1,0 +1,38 @@
+146 Shortest Paths
+661
+1462
+Dijkstras Algorithm
+The main idea in applying the greedy method pattern to the singlesource shortest
+path problem is to perform a weighted breadthrst search starting at the source
+vertex s In particular we can use the greedy method to develop an algorithm that
+iteratively grows a cloud of vertices out of s with the vertices entering the cloud
+in order of their distances from s Thus in each iteration the next vertex chosen
+is the vertex outside the cloud that is closest to s The algorithm terminates when
+no more vertices are outside the cloud or when those outside the cloud are not
+connected to those within the cloud at which point we have a shortest path from
+s to every vertex of G that is reachable from s This approach is a simple but
+nevertheless powerful example of the greedy method design pattern Applying the
+greedy method to the singlesource shortestpath problem results in an algorithm
+known as Dijkstras algorithm
+Edge Relaxation
+Let us dene a label Dv for each vertex v in V which we use to approximate the
+distance in G from s to v The meaning of these labels is that Dv will always store
+the length of the best path we have found so far from s to v Initially Ds  0 and
+Dv  for each v  s and we dene the set C which is our cloud of vertices
+to initially be the empty set At each iteration of the algorithm we select a vertex
+u not in C with smallest Du label and we pull u into C In general we will use
+a priority queue to select among the vertices outside the cloud In the very rst
+iteration we will of course pull s into C Once a new vertex u is pulled into C we
+then update the label Dv of each vertex v that is adjacent to u and is outside of
+C to reect the fact that there may be a new and better way to get to v via u This
+update operation is known as a relaxation procedure for it takes an old estimate
+and checks if it can be improved to get closer to its true value The specic edge
+relaxation operation is as follows
+Edge Relaxation
+if Duwuv  Dv then
+Dv  Duwuv
+Algorithm Description and Example
+We give the pseudocode for Dijkstras algorithm in Code Fragment 1412 and
+illustrate several iterations of Dijkstras algorithm in Figures 1415 through 1417
+wwwitebooksinfo
+

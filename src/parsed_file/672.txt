@@ -1,0 +1,65 @@
+144 Transitive Closure
+651
+144
+Transitive Closure
+We have seen that graph traversals can be used to answer basic questions of reach
+ability in a directed graph In particular if we are interested in knowing whether
+there is a path from vertex u to vertex v in a graph we can perform a DFS or BFS
+traversal starting at u and observe whether v is discovered If representing a graph
+with an adjacency list or adjacency map we can answer the question of reachability
+for u and v in Onm time see Propositions 1415 and 1417
+In certain applications we may wish to answer many reachability queries more
+efciently in which case it may be worthwhile to precompute a more convenient
+representation of a graph For example the rst step for a service that computes
+driving directions from an origin to a destination might be to assess whether the
+destination is reachable Similarly in an electricity network we may wish to be
+able to quickly determine whether current ows from one particular vertex to an
+other Motivated by such applications we introduce the following denition The
+transitive closure of a directed graph 
+G is itself a directed graph 
+Gsuch that the
+vertices of 
+Gare the same as the vertices of 
+G and 
+Ghas an edge uv when
+ever 
+G has a directed path from u to v including the case where uv is an edge of
+the original 
+G
+If a graph is represented as an adjacency list or adjacency map we can compute
+its transitive closure in Onnm time by making use of n graph traversals one
+from each starting vertex For example a DFS starting at vertex u can be used to
+determine all vertices reachable from u and thus a collection of edges originating
+with u in the transitive closure
+In the remainder of this section we explore an alternative technique for comput
+ing the transitive closure of a directed graph that is particularly well suited for when
+a directed graph is represented by a data structure that supports O1time lookup
+for the get edgeuv method for example the adjacencymatrix structure Let 
+G
+be a directed graph with n vertices and m edges We compute the transitive closure
+of 
+G in a series of rounds We initialize 
+G0  
+G We also arbitrarily number the
+vertices of 
+G as v1v2 vn We then begin the computation of the rounds begin
+ning with round 1 In a generic round k we construct directed graph 
+Gk starting
+with 
+Gk  
+Gk1 and adding to 
+Gk the directed edge vivj if directed graph 
+Gk1
+contains both the edges vivk and vkvj In this way we will enforce a simple
+rule embodied in the proposition that follows
+Proposition 1418 For i  1 n directed graph 
+Gk has an edge vivj if and
+only if directed graph 
+G has a directed path from vi to vj whose intermediate
+vertices if any are in the set v1vk In particular 
+Gn is equal to 
+G the
+transitive closure of 
+G
+wwwitebooksinfo
+

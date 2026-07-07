@@ -1,0 +1,65 @@
+102 Hash Tables
+421
+Operation
+List
+Hash Table
+expected
+worst case
+getitem
+On
+O1
+On
+setitem
+On
+O1
+On
+delitem
+On
+O1
+On
+len
+O1
+O1
+O1
+iter
+On
+On
+On
+Table 102 Comparison of the running times of the methods of a map realized by
+means of an unsorted list as in Section 1015 or a hash table We let n denote
+the number of items in the map and we assume that the bucket array supporting
+the hash table is maintained such that its capacity is proportional to the number of
+items in the map
+In practice hash tables are among the most efcient means for implementing
+a map and it is essentially taken for granted by programmers that their core oper
+ations run in constant time Pythons dict class is implemented with hashing and
+the Python interpreter relies on dictionaries to retrieve an object that is referenced
+by an identier in a given namespace See Sections 110 and 25 The basic com
+mand c  a  b involves two calls to
+getitem
+in the dictionary for the local
+namespace to retrieve the values identied as a and b and a call to
+setitem
+to store the result associated with name c in that namespace In our own algorithm
+analysis we simply presume that such dictionary operations run in constant time
+independent of the number of entries in the namespace Admittedly the number
+of entries in a typical namespace can almost surely be bounded by a constant
+In a 2003 academic paper 31 researchers discuss the possibility of exploiting
+a hash tables worstcase performance to cause a denialofservice DoS attack
+of Internet technologies For many published algorithms that compute hash codes
+they note that an attacker could precompute a very large number of moderatelength
+strings that all hash to the identical 32bit hash code Recall that by any of the
+hashing schemes we describe other than double hashing if two keys are mapped
+to the same hash code they will be inseparable in the collision resolution
+In late 2011 another team of researchers demonstrated an implementation of
+just such an attack 61 Web servers allow a series of keyvalue parameters to be
+embedded in a URL using a syntax such as key1val1key2val2key3val3
+Typically those keyvalue pairs are immediately stored in a map by the server
+and a limit is placed on the length and number of such parameters presuming that
+storage time in the map will be linear in the number of entries If all keys were
+to collide that storage requires quadratic time causing the server to perform an
+inordinate amount of work In spring of 2012 Python developers distributed a
+security patch that introduces randomization into the computation of hash codes
+for strings making it less tractable to reverse engineer a set of colliding strings
+wwwitebooksinfo
+

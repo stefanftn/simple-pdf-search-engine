@@ -1,0 +1,64 @@
+500
+Chapter 11 Search Trees
+Proposition 114 Let T be a splay tree with root t and let  be the total variation
+of rT caused by splaying a node x at depth d We have
+ 3rtrxd 2
+Justication
+Splaying node x consists of c  d2splaying substeps each
+of which is a zigzig or a zigzag except possibly the last one which is a zig if
+d is odd Let r0x  rx be the initial rank of x and for i  1c let rix be
+the rank of x after the ith substep and i be the variation of rT caused by the ith
+substep By Proposition 113 the total variation  of rT caused by splaying x is
+
+
+c
+
+i1
+i
+
+2
+c
+
+i1
+3rixri1x2
+
+3rcxr0x2c2
+
+3rtrxd 2
+By Proposition 114 if we make a payment of 3rtrx2 cyberdollars
+towards the splaying of node x we have enough cyberdollars to maintain the in
+variant keeping rw cyberdollars at each node w in T and pay for the entire
+splaying work which costs d cyberdollars Since the size of the root t is n its
+rank rt  logn Given that rx 0 the payment to be made for splaying is
+Ologn cyberdollars To complete our analysis we have to compute the cost for
+maintaining the invariant when a node is inserted or deleted
+When inserting a new node w into a splay tree with n keys the ranks of all
+the ancestors of w are increased Namely let w0wiwd be the ancestors of w
+where w0  w wi is the parent of wi1 and wd is the root For i  1d let
+nwi and nwi be the size of wi before and after the insertion respectively and
+let rwi and rwi be the rank of wi before and after the insertion We have
+nwi  nwi1
+Also since nwi  1 nwi1 for i  01d 1 we have the following for
+each i in this range
+rwi  lognwi  lognwi1 lognwi1  rwi1
+Thus the total variation of rT caused by the insertion is
+d
+
+i1
+	
+rwirwi
+
+
+rwd
+d1
+
+i1
+rwi1rwi
+
+rwdrw0
+
+logn
+Therefore a payment of Ologn cyberdollars is sufcient to maintain the invariant
+when a new node is inserted
+wwwitebooksinfo
+

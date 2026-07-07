@@ -1,0 +1,46 @@
+452
+Chapter 10 Maps Hash Tables and Skip Lists
+106
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R101 Give a concrete implementation of the pop method in the context of the
+MutableMapping class relying only on the ve primary abstract methods
+of that class
+R102 Give a concrete implementation of the items method in the context of
+the MutableMapping class relying only on the ve primary abstract meth
+ods of that class What would its running time be if directly applied to the
+UnsortedTableMap subclass
+R103 Give a concrete implementation of the items method directly within the
+UnsortedTableMap class ensuring that the entire iteration runs in On
+time
+R104 What is the worstcase running time for inserting n keyvalue pairs into an
+initially empty map M that is implemented with the UnsortedTableMap
+class
+R105 Reimplement the UnsortedTableMap class from Section 1015 using the
+PositionalList class from Section 74 rather than a Python list
+R106 Which of the hash table collisionhandling schemes could tolerate a load
+factor above 1 and which could not
+R107 Our Position classes for lists and trees support the
+eq
+method so that
+two distinct position instances are considered equivalent if they refer to the
+same underlying node in a structure For positions to be allowed as keys
+in a hash table there must be a denition for the
+hash
+method that
+is consistent with this notion of equivalence Provide such a
+hash
+method
+R108 What would be a good hash code for a vehicle identication number that
+is a string of numbers and letters of the form 9X9XX99X9XX999999
+where a 9 represents a digit and an X represents a letter
+R109 Draw the 11entry hash table that results from using the hash function
+hi  3i5 mod 11 to hash the keys 12 44 13 88 23 94 11 39 20
+16 and 5 assuming collisions are handled by chaining
+R1010 What is the result of the previous exercise assuming collisions are han
+dled by linear probing
+R1011 Show the result of Exercise R109 assuming collisions are handled by
+quadratic probing up to the point where the method fails
+wwwitebooksinfo
+

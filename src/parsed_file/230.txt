@@ -1,0 +1,51 @@
+54 Efciency of Pythons Sequence Types
+209
+While the preceding code fragment accomplishes the goal it may be terribly
+inefcient Because strings are immutable the command letters  c would
+presumably compute the concatenation letters  c as a new string instance and
+then reassign the identier letters to that result Constructing that new string
+would require time proportional to its length If the nal result has n characters the
+series of concatenations would take time proportional to the familiar sum 1 2
+3n and therefore On2 time
+Inefcient code of this type is widespread in Python perhaps because of the
+somewhat natural appearance of the code and mistaken presumptions about how
+the  operator is evaluated with strings
+Some later implementations of the
+Python interpreter have developed an optimization to allow such code to complete
+in linear time but this is not guaranteed for all Python implementations The op
+timization is as follows The reason that a command letters  c causes a new
+string instance to be created is that the original string must be left unchanged if
+another variable in a program refers to that string On the other hand if Python
+knew that there were no other references to the string in question it could imple
+ment  more efciently by directly mutating the string as a dynamic array As
+it happens the Python interpreter already maintains what are known as reference
+counts for each object this count is used in part to determine if an object can be
+garbage collected See Section 1512 But in this context it provides a means to
+detect when no other references exist to a string thereby allowing the optimization
+A more standard Python idiom to guarantee linear time composition of a string
+is to use a temporary list to store individual pieces and then to rely on the join
+method of the str class to compose the nal result Using this technique with our
+previous example would appear as follows
+temp   
+ start with empty list
+for c in document
+if cisalpha
+tempappendc
+ append alphabetic character
+letters 
+jointemp
+ compose overall result
+This approach is guaranteed to run in On time First we note that the series of
+up to n append calls will require a total of On time as per the denition of the
+amortized cost of that operation The nal call to join also guarantees that it takes
+time that is linear in the nal length of the composed string
+As we discussed at the end of the previous section we can further improve
+the practical execution time by using a list comprehension syntax to build up the
+temporary list rather than by repeated calls to append That solution appears as
+letters 
+joinc for c in document if cisalpha
+Better yet we can entirely avoid the temporary list with a generator comprehension
+letters 
+joinc for c in document if cisalpha
+wwwitebooksinfo
+

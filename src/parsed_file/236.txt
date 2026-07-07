@@ -1,0 +1,253 @@
+55 Using ArrayBased Sequences
+215
+1
+def insertion sortA
+2
+Sort list of comparable elements into nondecreasing order
+3
+for k in range1 lenA
+ from 1 to n1
+4
+cur  Ak
+ current element to be inserted
+5
+j  k
+ nd correct index j for current
+6
+while j  0 and Aj1  cur
+ element Aj1 must be after current
+7
+Aj  Aj1
+8
+j  1
+9
+Aj  cur
+ cur is now in the right place
+Code Fragment 510 Python code for performing insertionsort on a list
+insert
+insert
+insert
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Done
+0
+C
+A
+E
+H G
+F
+B
+C
+A
+E
+H G
+F
+D
+B
+E
+H G
+F
+C
+D
+A
+H G
+F
+B
+C
+D
+E
+A
+F
+B
+C
+D
+E
+H
+A
+G
+F
+B
+C
+D
+E
+H
+E
+H G
+F
+D
+C
+B
+B
+E
+H G
+F
+D
+C
+A
+F
+B
+C
+D
+E
+H
+B
+C
+D
+E
+H
+G
+B
+A
+A
+B
+C
+D
+E
+G
+H
+A
+B
+C
+F
+F
+G
+A
+G
+H
+E
+A
+D
+C
+D
+E
+H
+H
+G
+F
+E
+D
+G
+C
+A
+B
+D
+no move
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+1
+2
+3
+4
+5
+6
+7
+cur
+1
+2
+3
+4
+5
+6
+7
+move
+move
+move
+no move
+no move
+no move
+no move
+move
+no move
+move
+move
+1
+Figure 520 Execution of the insertionsort algorithm on an array of eight charac
+ters Each row corresponds to an iteration of the outer loop and each copy of the
+sequence in a row corresponds to an iteration of the inner loop The current element
+that is being inserted is highlighted in the array and shown as the cur value
+wwwitebooksinfo
+

@@ -1,0 +1,50 @@
+113 AVL Trees
+487
+Performance of AVL Trees
+By Proposition 112 the height of an AVL tree with n items is guaranteed to be
+Ologn Because the standard binary search tree operation had running times
+bounded by the height see Table 111 and because the additional work in main
+taining balance factors and restructuring an AVL tree can be bounded by the length
+of a path in the tree the traditional map operations run in worstcase logarithmic
+time with an AVL tree We summarize these results in Table 112 and illustrate
+this performance in Figure 1115
+Operation
+Running Time
+k in T
+Ologn
+Tk  v
+Ologn
+Tdeletep del Tk
+Ologn
+Tnd positionk
+Ologn
+Trst Tlast Tnd min Tnd max
+Ologn
+Tbeforep Tafterp
+Ologn
+Tnd ltk Tnd lek Tnd gtk Tnd gek
+Ologn
+Tnd rangestart stop
+Oslogn
+iterT reversedT
+On
+Table 112 Worstcase running times of operations for an nitem sorted map real
+ized as an AVL tree T with s denoting the number of items reported by nd range
+Ologn
+O1
+Height
+Time per level
+Worstcase time
+AVL Tree T
+down phase
+up phase
+Ologn
+O1
+O1
+Figure 1115 Illustrating the running time of searches and updates in an A
+VL tree
+The time performance is O1 per level broken into a down phase which typi
+cally involves searching and an up phase which typically involves updating height
+values and performing local trinode restructurings rotations
+wwwitebooksinfo
+

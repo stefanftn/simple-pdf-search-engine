@@ -1,0 +1,67 @@
+4
+Chapter 1 Python Primer
+12
+Objects in Python
+Python is an objectoriented language and classes form the basis for all data types
+In this section we describe key aspects of Pythons object model and we intro
+duce Pythons builtin classes such as the int class for integers the oat class
+for oatingpoint values and the str class for character strings A more thorough
+presentation of objectorientation is the focus of Chapter 2
+121
+Identiers Objects and the Assignment Statement
+The most important of all Python commands is an assignment statement such as
+temperature  986
+This command establishes temperature as an identier also known as a name
+and then associates it with the object expressed on the righthand side of the equal
+sign in this case a oatingpoint object with value 986 We portray the outcome
+of this assignment in Figure 11
+oat
+986
+temperature
+Figure 11 The identier temperature references an instance of the oat class
+having value 986
+Identiers
+Identiers in Python are casesensitive so temperature and Temperature are dis
+tinct names Identiers can be composed of almost any combination of letters
+numerals and underscore characters or more general Unicode characters The
+primary restrictions are that an identier cannot begin with a numeral thus 9lives
+is an illegal name and that there are 33 specially reserved words that cannot be
+used as identiers as shown in Table 11
+Reserved Words
+False
+as
+continue
+else
+from
+in
+not
+return
+yield
+None
+assert
+def
+except
+global
+is
+or
+try
+True
+break
+del
+nally
+if
+lambda
+pass
+while
+and
+class
+elif
+for
+import
+nonlocal
+raise
+with
+Table 11 A listing of the reserved words in Python These names cannot be used
+as identiers
+wwwitebooksinfo
+

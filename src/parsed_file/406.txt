@@ -1,0 +1,59 @@
+94 Sorting with a Priority Queue
+385
+94
+Sorting with a Priority Queue
+In dening the priority queue ADT we noted that any type of object can be used as
+a key but that any pair of keys must be comparable to each other and that the set
+of keys be naturally ordered In Python it is common to rely on the  operator to
+dene such an order in which case the following properties must be satised
+ Irreexive property k  k
+ Transitive property if k1  k2 and k2  k3 then k1  k3
+Formally such a relationship denes what is known as a strict weak order as it
+allows for keys to be considered equal to each other but the broader equivalence
+classes are totally ordered as they can be uniquely arranged from smallest to largest
+due to the transitive property
+As our rst application of priority queues we demonstrate how they can be
+used to sort a collection C of comparable elements That is we can produce a
+sequence of elements of C in increasing order or at least in nondecreasing order if
+there are duplicates The algorithm is quite simplewe insert all elements into an
+initially empty priority queue and then we repeatedly call remove min to retrieve
+the elements in nondecreasing order
+An implementation of this algorithm is given in Code Fragment 97 assuming
+that C is a positional list See Chapter 74 We use an original element of the
+collection as both a key and value when calling Paddelement element
+1
+def pq sortC
+2
+Sort a collection of elements stored in a positional list
+3
+n  lenC
+4
+P  PriorityQueue
+5
+for j in rangen
+6
+element  CdeleteCrst
+7
+Paddelement element
+ use element as key and value
+8
+for j in rangen
+9
+kv  Premove min
+10
+Cadd lastv
+ store smallest remaining element in C
+Code Fragment 97 An implementation of the pq sort function assuming an ap
+propriate implementation of a PriorityQueue class Note that each element of the
+input list C serves as its own key in the priority queue P
+With a minor modication to this code we can provide more general sup
+port sorting elements according to an ordering other than the default For exam
+ple when working with strings the  operator denes a lexicographic ordering
+which is an extension of the alphabetic ordering to Unicode For example we have
+that
+12
+
+4
+because of the order of the rst character of each string just as
+wwwitebooksinfo
+

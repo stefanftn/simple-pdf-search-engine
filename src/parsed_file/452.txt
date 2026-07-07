@@ -1,0 +1,89 @@
+103 Sorted Maps
+431
+40
+def
+setitem
+self k v
+41
+Assign value v to key k overwriting existing value if present
+42
+j  self nd indexk 0 lenself table 1
+43
+if j  lenself table and self tablej key  k
+44
+self tablej value  v
+ reassign value
+45
+else
+46
+self tableinsertj self Itemkv
+ adds new item
+47
+48
+def
+delitem
+self k
+49
+Remove item associated with key k raise KeyError if not found
+50
+j  self nd indexk 0 lenself table 1
+51
+if j  lenself table or self tablej key  k
+52
+raise KeyError Key Error
+ reprk
+53
+self tablepopj
+ delete item
+54
+55
+def
+iter
+self
+56
+Generate keys of the map ordered from minimum to maximum
+57
+for item in self table
+58
+yield item key
+59
+60
+def
+reversed
+self
+61
+Generate keys of the map ordered from maximum to minimum
+62
+for item in reversedself table
+63
+yield item key
+64
+65
+def nd minself
+66
+Return keyvalue pair with minimum key or None if empty
+67
+if lenself table  0
+68
+return self table0 key self table0 value
+69
+else
+70
+return None
+71
+72
+def nd maxself
+73
+Return keyvalue pair with maximum key or None if empty
+74
+if lenself table  0
+75
+return self table1 key self table1 value
+76
+else
+77
+return None
+Code Fragment 109 An implementation of a SortedTableMap class together with
+Code Fragments 108 and 1010
+wwwitebooksinfo
+

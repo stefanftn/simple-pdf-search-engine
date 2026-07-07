@@ -1,0 +1,46 @@
+396
+Chapter 9 Priority Queues
+R912 Consider a situation in which a user has numeric keys and wishes to have
+a priority queue that is maximumoriented How could a standard min
+oriented priority queue be used for such a purpose
+R913 Illustrate the execution of the inplace heapsort algorithm on the follow
+ing input sequence 25164102339182615
+R914 Let T be a complete binary tree such that position p stores an element
+with key fp where fp is the level number of p see Section 832 Is
+tree T a heap Why or why not
+R915 Explain why the description of downheap bubbling does not consider the
+case in which position p has a right child but not a left child
+R916 Is there a heap H storing seven entries with distinct keys such that a pre
+order traversal of H yields the entries of H in increasing or decreasing
+order by key How about an inorder traversal How about a postorder
+traversal If so give an example if not say why
+R917 Let H be a heap storing 15 entries using the arraybased representation of
+a complete binary tree What is the sequence of indices of the array that
+are visited in a preorder traversal of H What about an inorder traversal
+of H What about a postorder traversal of H
+R918 Show that the sum
+n
+
+i1
+logi
+which appears in the analysis of heapsort is nlogn
+R919 Bill claims that a preorder traversal of a heap will list its keys in nonde
+creasing order Draw an example of a heap that proves him wrong
+R920 Hillary claims that a postorder traversal of a heap will list its keys in non
+increasing order Draw an example of a heap that proves her wrong
+R921 Show all the steps of the algorithm for removing the entry 16X from the
+heap of Figure 91 assuming the entry had been identied with a locator
+R922 Show all the steps of the algorithm for replacing key of entry 5A with
+18 in the heap of Figure 91 assuming the entry had been identied with
+a locator
+R923 Draw an example of a heap whose keys are all the odd numbers from 1 to
+59 with no repeats such that the insertion of an entry with key 32 would
+cause upheap bubbling to proceed all the way up to a child of the root
+replacing that childs key with 32
+R924 Describe a sequence of n insertions in a heap that requires nlogn time
+to process
+R925 Complete Figure 99 by showing all the steps of the inplace heapsort
+algorithm Show both the array and the associated heap at the end of each
+step
+wwwitebooksinfo
+

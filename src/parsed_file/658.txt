@@ -1,0 +1,70 @@
+142 Data Structures for Graphs
+637
+40
+def get edgeself u v
+41
+Return the edge from u to v or None if not adjacent
+42
+return self outgoingugetv
+ returns None if v not adjacent
+43
+44
+def degreeself v outgoingTrue
+45
+Return number of outgoing edges incident to vertex v in the graph
+46
+47
+If graph is directed optional parameter used to count incoming edges
+48
+
+49
+adj  self outgoing if outgoing else self incoming
+50
+return lenadjv
+51
+52
+def incident edgesself v outgoingTrue
+53
+Return all outgoing edges incident to vertex v in the graph
+54
+55
+If graph is directed optional parameter used to request incoming edges
+56
+
+57
+adj  self outgoing if outgoing else self incoming
+58
+for edge in adjvvalues
+59
+yield edge
+60
+61
+def insert vertexself xNone
+62
+Insert and return a new Vertex with element x
+63
+v  selfVertexx
+64
+self outgoingv   
+65
+if selfis directed
+66
+self incomingv   
+ need distinct map for incoming edges
+67
+return v
+68
+69
+def insert edgeself u v xNone
+70
+Insert and return a new Edge from u to v with auxiliary element x
+71
+e  selfEdgeu v x
+72
+self outgoinguv  e
+73
+self incomingvu  e
+Code Fragment 143 Graph class denition continued from Code Fragment 142
+We omit errorchecking of parameters for brevity
+wwwitebooksinfo
+

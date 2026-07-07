@@ -1,0 +1,120 @@
+172
+Chapter 4 Recursion
+Recursive Algorithms for Computing Powers
+As another interesting example of the use of linear recursion we consider the prob
+lem of raising a number x to an arbitrary nonnegative integer n That is we wish
+to compute the power function dened as powerxn  xn We use the name
+power for this discussion to differentiate from the builtin function pow that pro
+vides such functionality We will consider two different recursive formulations for
+the problem that lead to algorithms with very different performance
+A trivial recursive denition follows from the fact that xn  xxn1 for n  0
+powerxn 
+ 1
+if n  0
+x powerxn1
+otherwise
+This denition leads to a recursive algorithm shown in Code Fragment 411
+1
+def powerx n
+2
+Compute the value x
+n for integer n
+3
+if n  0
+4
+return 1
+5
+else
+6
+return x
+powerx n1
+Code Fragment 411 Computing the power function using trivial recursion
+A recursive call to this version of powerxn runs in On time Its recursion
+trace has structure very similar to that of the factorial function from Figure 41
+with the parameter decreasing by one with each call and constant work performed
+at each of n1 levels
+However there is a much faster way to compute the power function using an
+alternative denition that employs a squaring technique Let k 
+ n
+2
+
+denote the
+oor of the division expressed as n  2 in Python We consider the expression
+	
+xk
+2 When n is even
+ n
+2
+
+ n
+2 and therefore
+	
+xk
+2 
+
+x
+n
+2
+2
+ xn When n is odd
+ n
+2
+
+ n1
+2
+and
+	
+xk
+2  xn1 and therefore xn  x
+	
+xk
+2 just as 213  2  26  26
+This analysis leads to the following recursive denition
+powerxn 
+
+
+
+
+
+1
+if n  0
+x
+	
+power
+	
+x
+ n
+2
+
+
+2
+if n  0 is odd
+	
+power
+	
+x
+ n
+2
+
+
+2
+if n  0 is even
+If we were to implement this recursion making two recursive calls to compute
+powerx
+ n
+2
+
+  powerx
+ n
+2
+
+ a trace of the recursion would demonstrate On
+calls We can perform signicantly fewer operations by computing powerx
+ n
+2
+
+
+as a partial result and then multiplying it by itself An implementation based on
+this recursive denition is given in Code Fragment 412
+wwwitebooksinfo
+

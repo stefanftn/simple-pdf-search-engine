@@ -1,0 +1,69 @@
+198
+Chapter 5 ArrayBased Sequences
+Proposition 51 Let S be a sequence implemented by means of a dynamic array
+with initial capacity one using the strategy of doubling the array size when full
+The total time to perform a series of n append operations in S starting from S being
+empty is On
+Justication
+Let us assume that one cyberdollar is enough to pay for the execu
+tion of each append operation in S excluding the time spent for growing the array
+Also let us assume that growing the array from size k to size 2k requires k cyber
+dollars for the time spent initializing the new array We shall charge each append
+operation three cyberdollars Thus we overcharge each append operation that does
+not cause an overow by two cyberdollars Think of the two cyberdollars proted
+in an insertion that does not grow the array as being stored with the cell in which
+the element was inserted An overow occurs when the array S has 2i elements for
+some integer i 0 and the size of the array used by the array representing S is 2i
+Thus doubling the size of the array will require 2i cyberdollars Fortunately these
+cyberdollars can be found stored in cells 2i1 through 2i 1 See Figure 514
+Note that the previous overow occurred when the number of elements became
+larger than 2i1 for the rst time and thus the cyberdollars stored in cells 2i1
+through 2i 1 have not yet been spent Therefore we have a valid amortization
+scheme in which each operation is charged three cyberdollars and all the comput
+ing time is paid for That is we can pay for the execution of n append operations
+using 3n cyberdollars In other words the amortized running time of each append
+operation is O1 hence the total running time of n append operations is On
+a
+0
+2
+4
+5
+6
+7
+3
+1
+
+
+
+
+
+
+
+
+b
+0
+2
+4
+5
+6
+7
+8
+9
+11
+3
+10
+12
+13
+14
+15
+1
+
+
+Figure 514 Illustration of a series of append operations on a dynamic array a an
+8cell array is full with two cyberdollars stored at cells 4 through 7 b an
+append operation causes an overow and a doubling of capacity Copying the eight
+old elements to the new array is paid for by the cyberdollars already stored in the
+table Inserting the new element is paid for by one of the cyberdollars charged to
+the current append operation and the two cyberdollars proted are stored at cell 8
+wwwitebooksinfo
+

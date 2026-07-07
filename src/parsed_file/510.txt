@@ -1,0 +1,85 @@
+113 AVL Trees
+489
+18
+ positionalbased utility methods 
+19
+def recompute heightself p
+20
+p node height  1  maxp nodeleft height p noderight height
+21
+22
+def isbalancedself p
+23
+return absp nodeleft height  p noderight height  1
+24
+25
+def tall childself p favorleftFalse  parameter controls tiebreaker
+26
+if p nodeleft height   1 if favorleft else 0  p noderight height
+27
+return selfleftp
+28
+else
+29
+return selfrightp
+30
+31
+def tall grandchildself p
+32
+child  self tall childp
+33
+ if child is on left favor left grandchild else favor right grandchild
+34
+alignment  child  selfleftp
+35
+return self tall childchild alignment
+36
+37
+def rebalanceself p
+38
+while p is not None
+39
+old height  p node height
+ trivially 0 if new node
+40
+if not self isbalancedp
+ imbalance detected
+41
+ perform trinode restructuring setting p to resulting root
+42
+ and recompute new local heights after the restructuring
+43
+p  self restructureself tall grandchildp
+44
+self recompute heightselfleftp
+45
+self recompute heightselfrightp
+46
+self recompute heightp
+ adjust for recent changes
+47
+if p node height  old height
+ has height changed
+48
+p  None
+ no further changes needed
+49
+else
+50
+p  selfparentp
+ repeat with parent
+51
+52
+ override balancing hooks 
+53
+def rebalance insertself p
+54
+self rebalancep
+55
+56
+def rebalance deleteself p
+57
+self rebalancep
+Code Fragment 1113 AVLTreeMap class continued from Code Fragment 1112
+wwwitebooksinfo
+

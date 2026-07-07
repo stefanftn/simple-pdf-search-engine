@@ -1,0 +1,94 @@
+590
+Chapter 13 Text Processing
+1323
+The KnuthMorrisPratt Algorithm
+In examining the worstcase performances of the bruteforce and BoyerMoore
+patternmatching algorithms on specic instances of the problem such as that given
+in Example 131 we should notice a major inefciency For a certain alignment of
+the pattern if we nd several matching characters but then detect a mismatch we
+ignore all the information gained by the successful comparisons after restarting
+with the next incremental placement of the pattern
+The KnuthMorrisPratt or KMP algorithm discussed in this section avoids
+this waste of information and in so doing it achieves a running time of Onm
+which is asymptotically optimal That is in the worst case any patternmatching
+algorithm will have to examine all the characters of the text and all the characters
+of the pattern at least once The main idea of the KMP algorithm is to precom
+pute selfoverlaps between portions of the pattern so that when a mismatch occurs
+at one location we immediately know the maximum amount to shift the pattern
+before continuing the search A motivating example is shown in Figure 135
+a
+
+
+
+
+
+
+
+
+
+
+a
+m
+a
+m
+t
+o
+n
+i
+m
+a
+a
+g
+a
+l
+t
+o
+n
+i
+m
+a
+a
+g
+a
+l
+
+t
+a
+m
+t
+o
+n
+i
+m
+a
+a
+g
+a
+l
+Text
+Pattern
+a
+a
+m
+a
+g
+l
+a
+m
+c
+Figure 135 A motivating example for the KnuthMorrisPratt algorithm If a mis
+match occurs at the indicated location the pattern could be shifted to the second
+alignment without explicit need to recheck the partial match with the prex ama
+If the mismatched character is not an l then the next potential alignment of the
+pattern can take advantage of the common a
+The Failure Function
+To implement the KMP algorithm we will precompute a failure function f that
+indicates the proper shift of P upon a failed comparison Specically the failure
+function fk is dened as the length of the longest prex of P that is a sufx
+of P1k1 note that we did not include P0 here since we will shift at least
+one unit Intuitively if we nd a mismatch upon character Pk1 the function
+fk tells us how many of the immediately preceding characters can be reused to
+restart the pattern Example 132 describes the value of the failure function for the
+example pattern from Figure 135
+wwwitebooksinfo
+

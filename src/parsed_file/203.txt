@@ -1,0 +1,42 @@
+182
+Chapter 4 Recursion
+C421 Suppose you are given an nelement sequence S containing distinct in
+tegers that are listed in increasing order Given a number k describe a
+recursive algorithm to nd two integers in S that sum to k if such a pair
+exists What is the running time of your algorithm
+C422 Develop a nonrecursive implementation of the version of power from
+Code Fragment 412 that uses repeated squaring
+Projects
+P423 Implement a recursive function with signature ndpath lename that
+reports all entries of the le system rooted at the given path having the
+given le name
+P424 Write a program for solving summation puzzles by enumerating and test
+ing all possible congurations Using your program solve the three puz
+zles given in Section 443
+P425 Provide a nonrecursive implementation of the draw interval function for
+the English ruler project of Section 412 There should be precisely 2c1
+lines of output if c represents the length of the center tick If incrementing
+a counter from 0 to 2c 2 the number of dashes for each tick line should
+be exactly one more than the number of consecutive 1s at the end of the
+binary representation of the counter
+P426 Write a program that can solve instances of the Tower of Hanoi problem
+from Exercise C414
+P427 Pythons os module provides a function with signature walkpath that
+is a generator yielding the tuple dirpath dirnames lenames for each
+subdirectory of the directory identied by string path such that string
+dirpath is the full path to the subdirectory dirnames is a list of the names
+of the subdirectories within dirpath and lenames is a list of the names
+of nondirectory entries of dirpath For example when visiting the cs016
+subdirectory of the le system shown in Figure 46 the walk would yield
+ userrtcoursescs016   homeworks 
+programs   grades 
+Give your own implementation of such a walk function
+Chapter Notes
+The use of recursion in programs belongs to the folkore of computer science for example
+see the article of Dijkstra 36 It is also at the heart of functional programming languages
+for example see the classic book by Abelson Sussman and Sussman 1 Interestingly
+binary search was rst published in 1946 but was not published in a fully correct form
+until 1962 For further discussions on lessons learned please see papers by Bentley 14
+and Lesuisse 68
+wwwitebooksinfo
+

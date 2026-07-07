@@ -1,0 +1,42 @@
+214
+Chapter 5 ArrayBased Sequences
+552
+Sorting a Sequence
+In the previous subsection we considered an application for which we added an ob
+ject to a sequence at a given position while shifting other elements so as to keep the
+previous order intact In this section we use a similar technique to solve the sorting
+problem that is starting with an unordered sequence of elements and rearranging
+them into nondecreasing order
+The InsertionSort Algorithm
+We study several sorting algorithms in this book most of which are described in
+Chapter 12 As a warmup in this section we describe a nice simple sorting al
+gorithm known as insertionsort The algorithm proceeds as follows for an array
+based sequence We start with the rst element in the array One element by itself
+is already sorted Then we consider the next element in the array If it is smaller
+than the rst we swap them Next we consider the third element in the array We
+swap it leftward until it is in its proper order with the rst two elements We then
+consider the fourth element and swap it leftward until it is in the proper order with
+the rst three We continue in this manner with the fth element the sixth and so
+on until the whole array is sorted We can express the insertionsort algorithm in
+pseudocode as shown in Code Fragment 59
+Algorithm InsertionSortA
+Input An array A of n comparable elements
+Output The array A with elements rearranged in nondecreasing order
+for k from 1 to n 1 do
+Insert Ak at its proper location within A0 A1  Ak
+Code Fragment 59 Highlevel description of the insertionsort algorithm
+This is a simple highlevel description of insertionsort If we look back to
+Code Fragment 58 of Section 551 we see that the task of inserting a new en
+try into the list of high scores is almost identical to the task of inserting a newly
+considered element in insertionsort except that game scores were ordered from
+high to low We provide a Python implementation of insertionsort in Code Frag
+ment 510 using an outer loop to consider each element in turn and an inner
+loop that moves a newly considered element to its proper location relative to the
+sorted subarray of elements that are to its left We illustrate an example run of the
+insertionsort algorithm in Figure 520
+The nested loops of insertionsort lead to an On2 running time in the worst
+case The most work is done if the array is initially in reverse order On the other
+hand if the initial array is nearly sorted or perfectly sorted insertionsort runs in
+On time because there are few or no iterations of the inner loop
+wwwitebooksinfo
+

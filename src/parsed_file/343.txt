@@ -1,0 +1,82 @@
+322
+Chapter 8 Trees
+80
+def add rootself e
+81
+Place element e at the root of an empty tree and return new Position
+82
+83
+Raise ValueError if tree nonempty
+84
+
+85
+if self root is not None raise ValueError Root exists 
+86
+self size  1
+87
+self root  self Nodee
+88
+return self make positionself root
+89
+90
+def add leftself p e
+91
+Create a new left child for Position p storing element e
+92
+93
+Return the Position of new node
+94
+Raise ValueError if Position p is invalid or p already has a left child
+95
+
+96
+node  self validatep
+97
+if node left is not None raise ValueError Left child exists 
+98
+self size  1
+99
+node left  self Nodee node
+ node is its parent
+100
+return self make positionnode left
+101
+102
+def add rightself p e
+103
+Create a new right child for Position p storing element e
+104
+105
+Return the Position of new node
+106
+Raise ValueError if Position p is invalid or p already has a right child
+107
+
+108
+node  self validatep
+109
+if node right is not None raise ValueError Right child exists 
+110
+self size  1
+111
+node right  self Nodee node
+ node is its parent
+112
+return self make positionnode right
+113
+114
+def replaceself p e
+115
+Replace the element at position p with e and return old element
+116
+node  self validatep
+117
+old  node element
+118
+node element  e
+119
+return old
+Code Fragment 810 Nonpublic update methods for the LinkedBinaryTree class
+continued in Code Fragment 811
+wwwitebooksinfo
+

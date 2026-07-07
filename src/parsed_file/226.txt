@@ -1,0 +1,61 @@
+54 Efciency of Pythons Sequence Types
+205
+k
+2
+1
+0
+n1
+Figure 516 Creating room to insert a new element at index k of a dynamic array
+that process depends upon the index of the new element and thus the number of
+other elements that must be shifted That loop copies the reference that had been
+at index n1 to index n then the reference that had been at index n2 to n1
+continuing until copying the reference that had been at index k to k  1 as illus
+trated in Figure 516 Overall this leads to an amortized Onk 1 performance
+for inserting at index k
+When exploring the efciency of Pythons append method in Section 533
+we performed an experiment that measured the average cost of repeated calls on
+varying sizes of lists see Code Fragment 54 and Table 52 We have repeated that
+experiment with the insert method trying three different access patterns
+ In the rst case we repeatedly insert at the beginning of a list
+for n in rangeN
+datainsert0 None
+ In a second case we repeatedly insert near the middle of a list
+for n in rangeN
+datainsertn  2 None
+ In a third case we repeatedly insert at the end of the list
+for n in rangeN
+datainsertn None
+The results of our experiment are given in Table 55 reporting the average time per
+operation not the total time for the entire loop As expected we see that inserting
+at the beginning of a list is most expensive requiring linear time per operation
+Inserting at the middle requires about half the time as inserting at the beginning
+yet is still n time Inserting at the end displays O1 behavior akin to append
+N
+100
+1000
+10000
+100000
+1000000
+k  0
+0482
+0765
+4014
+36643
+351590
+k  n  2
+0451
+0577
+2191
+17873
+175383
+k  n
+0420
+0422
+0395
+0389
+0397
+Table 55 Average running time of insertk val measured in microseconds as
+observed over a sequence of N calls starting with an empty list We let n denote
+the size of the current list as opposed to the nal list
+wwwitebooksinfo
+

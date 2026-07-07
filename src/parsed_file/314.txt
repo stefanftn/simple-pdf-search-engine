@@ -1,0 +1,37 @@
+77 LinkBased vs ArrayBased Sequences
+293
+Advantages of LinkBased Sequences
+ Linkbased structures provide worstcase time bounds for their operations
+This is in contrast to the amortized bounds associated with the expansion or
+contraction of a dynamic array see Section 53
+When many individual operations are part of a larger computation and we
+only care about the total time of that computation an amortized bound is as
+good as a worstcase bound precisely because it gives a guarantee on the sum
+of the time spent on the individual operations
+However if data structure operations are used in a realtime system that is de
+signed to provide more immediate responses eg an operating system Web
+server air trafc control system a long delay caused by a single amortized
+operation may have an adverse effect
+ Linkbased structures support O1time insertions and deletions at arbi
+trary positions The ability to perform a constanttime insertion or deletion
+with the PositionalList class by using a Position to efciently describe the
+location of the operation is perhaps the most signicant advantage of the
+linked list
+This is in stark contrast to an arraybased sequence Ignoring the issue of
+resizing an array inserting or deleting an element from the end of an array
+based list can be done in constant time However more general insertions and
+deletions are expensive For example with Pythons arraybased list class a
+call to insert or pop with index k uses Onk 1 time because of the loop
+to shift all subsequent elements see Section 54
+As an example application consider a text editor that maintains a document
+as a sequence of characters Although users often add characters to the end
+of the document it is also possible to use the cursor to insert or delete one or
+more characters at an arbitrary position within the document If the charac
+ter sequence were stored in an arraybased sequence such as a Python list
+each such edit operation may require linearly many characters to be shifted
+leading to On performance for each edit operation With a linkedlist rep
+resentation an arbitrary edit operation insertion or deletion of a character
+at the cursor can be performed in O1 worstcase time assuming we are
+given a position that represents the location of the cursor
+wwwitebooksinfo
+

@@ -1,0 +1,64 @@
+232
+Chapter 6 Stacks Queues and Deques
+Implementing a Stack Using a Python List
+We use the adapter design pattern to dene an ArrayStack class that uses an un
+derlying Python list for storage We choose the name ArrayStack to emphasize
+that the underlying storage is inherently array based One question that remains is
+what our code should do if a user calls pop or top when the stack is empty Our
+ADT suggests that an error occurs but we must decide what type of error When
+pop is called on an empty Python list it formally raises an IndexError as lists are
+indexbased sequences That choice does not seem appropriate for a stack since
+there is no assumption of indices Instead we can dene a new exception class that
+is more appropriate Code Fragment 61 denes such an Empty class as a trivial
+subclass of the Python Exception class
+class EmptyException
+Error attempting to access an element from an empty container
+pass
+Code Fragment 61 Denition for an Empty exception class
+The formal denition for our ArrayStack class is given in Code Fragment 62
+The constructor establishes the member self data as an initially empty Python list
+for internal storage The rest of the public stack behaviors are implemented using
+the corresponding adaptation that was outlined in Table 61
+Example Usage
+Below we present an example of the use of our ArrayStack class mirroring the
+operations at the beginning of Example 63 on page 230
+S  ArrayStack 
+ contents  
+Spush5
+ contents 5
+Spush3
+ contents 5 3
+printlenS
+ contents 5 3
+outputs 2
+printSpop
+ contents 5
+outputs 3
+printSis empty
+ contents 5
+outputs False
+printSpop
+ contents  
+outputs 5
+printSis empty
+ contents  
+outputs True
+Spush7
+ contents 7
+Spush9
+ contents 7 9
+printStop
+ contents 7 9
+outputs 9
+Spush4
+ contents 7 9 4
+printlenS
+ contents 7 9 4
+outputs 3
+printSpop
+ contents 7 9
+outputs 4
+Spush6
+ contents 7 9 6
+wwwitebooksinfo
+

@@ -1,0 +1,50 @@
+146 Shortest Paths
+659
+146
+Shortest Paths
+As we saw in Section 1433 the breadthrst search strategy can be used to nd a
+shortest path from some starting vertex to every other vertex in a connected graph
+This approach makes sense in cases where each edge is as good as any other but
+there are many situations where this approach is not appropriate
+For example we might want to use a graph to represent the roads between
+cities and we might be interested in nding the fastest way to travel crosscountry
+In this case it is probably not appropriate for all the edges to be equal to each other
+for some intercity distances will likely be much larger than others Likewise we
+might be using a graph to represent a computer network such as the Internet and
+we might be interested in nding the fastest way to route a data packet between
+two computers In this case it again may not be appropriate for all the edges to
+be equal to each other for some connections in a computer network are typically
+much faster than others for example some edges might represent lowbandwidth
+connections while others might represent highspeed beroptic connections It
+is natural therefore to consider graphs whose edges are not weighted equally
+1461
+Weighted Graphs
+A weighted graph is a graph that has a numeric for example integer label we
+associated with each edge e called the weight of edge e For e  uv we let
+notation wuv  we We show an example of a weighted graph in Figure 1414
+BOS
+JFK
+MIA
+ORD
+DFW
+SFO
+LAX
+2704
+1846
+867
+740
+1258
+1090
+802
+1464
+337
+2342
+1235
+1121
+187
+Figure 1414 A weighted graph whose vertices represent major US airports and
+whose edge weights represent distances in miles This graph has a path from JFK to
+LAX of total weight 2777 going through ORD and DFW This is the minimum
+weight path in the graph from JFK to LAX
+wwwitebooksinfo
+

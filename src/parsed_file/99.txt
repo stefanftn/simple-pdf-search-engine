@@ -1,0 +1,103 @@
+78
+Chapter 2 ObjectOriented Programming
+1
+class Vector
+2
+Represent a vector in a multidimensional space
+3
+4
+def
+init
+self d
+5
+Create ddimensional vector of zeros
+6
+self coords  0
+d
+7
+8
+def
+len
+self
+9
+Return the dimension of the vector
+10
+return lenself coords
+11
+12
+def
+getitem
+self j
+13
+Return jth coordinate of vector
+14
+return self coordsj
+15
+16
+def
+setitem
+self j val
+17
+Set jth coordinate of vector to given value
+18
+self coordsj  val
+19
+20
+def
+add
+self other
+21
+Return sum of two vectors
+22
+if lenself  lenother
+ relies on
+len
+method
+23
+raise ValueError dimensions must agree 
+24
+result  Vectorlenself
+ start with vector of zeros
+25
+for j in rangelenself
+26
+resultj  selfj  otherj
+27
+return result
+28
+29
+def
+eq
+self other
+30
+Return True if vector has same coordinates as other
+31
+return self coords  other coords
+32
+33
+def
+ne
+self other
+34
+Return True if vector diers from other
+35
+return not self  other
+ rely on existing
+eq
+denition
+36
+37
+def
+str
+self
+38
+Produce string representation of vector
+39
+return
+
+ strself coords11 
+
+ adapt list representation
+Code Fragment 24 Denition of a simple Vector class
+wwwitebooksinfo
+

@@ -1,0 +1,86 @@
+104 Skip Lists
+441
+Algorithm SkipInsertkv
+Input Key k and value v
+Output Topmost position of the item inserted in the skip list
+p  SkipSearchk
+q  None
+q will represent top node in new items tower
+i  1
+repeat
+i  i1
+if i h then
+h  h1
+add a new level to the skip list
+t  nexts
+s  insertAfterAboveNonesNone
+grow leftmost tower
+insertAfterAbovestNone
+grow rightmost tower
+while abovep is None do
+p  prevp
+scan backward
+p  abovep
+jump up to higher level
+q  insertAfterAbovepqkv
+increase height of new items tower
+until coinFlip  tails
+n  n1
+return q
+Code Fragment 1013 Insertion in a skip list Method coinFlip returns heads or
+tails each with probability 12 Instance variables n h and s hold the number
+of entries the height and the start node of the skip list
+55
+S1
+S2
+S3
+S4
+S5
+
+
+
+
+
+
+
+
+
+12
+12
+
+17
+17
+25
+25
+20
+17
+31
+
+
+17
+17
+25
+25
+31
+31
+38
+44
+44
+42
+42
+42
+55
+55
+55
+38
+39
+42
+50
+S0
+Figure 1012 Insertion of an entry with key 42 into the skip list of Figure 1010 We
+assume that the random coin ips for the new entry came up heads three times in a
+row followed by tails The positions visited are highlighted The positions inserted
+to hold the new entry are drawn with thick lines and the positions preceding them
+are agged
+wwwitebooksinfo
+

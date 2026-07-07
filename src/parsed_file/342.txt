@@ -1,0 +1,84 @@
+83 Implementing Trees
+321
+41
+ binary tree constructor 
+42
+def
+init
+self
+43
+Create an initially empty binary tree
+44
+self root  None
+45
+self size  0
+46
+47
+ public accessors 
+48
+def
+len
+self
+49
+Return the total number of elements in the tree
+50
+return self size
+51
+52
+def rootself
+53
+Return the root Position of the tree or None if tree is empty
+54
+return self make positionself root
+55
+56
+def parentself p
+57
+Return the Position of p s parent or None if p is root
+58
+node  self validatep
+59
+return self make positionnode parent
+60
+61
+def leftself p
+62
+Return the Position of p s left child or None if no left child
+63
+node  self validatep
+64
+return self make positionnode left
+65
+66
+def rightself p
+67
+Return the Position of p s right child or None if no right child
+68
+node  self validatep
+69
+return self make positionnode right
+70
+71
+def num childrenself p
+72
+Return the number of children of Position p
+73
+node  self validatep
+74
+count  0
+75
+if node left is not None
+ left child exists
+76
+count  1
+77
+if node right is not None
+ right child exists
+78
+count  1
+79
+return count
+Code Fragment 89 Public accessors for our LinkedBinaryTree class The class
+begins in Code Fragment 88 and continues in Code Fragments 810 and 811
+wwwitebooksinfo
+

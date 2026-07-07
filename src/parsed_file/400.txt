@@ -1,0 +1,43 @@
+93 Heaps
+379
+935
+Analysis of a HeapBased Priority Queue
+Table 93 shows the running time of the priority queue ADT methods for the heap
+implementation of a priority queue assuming that two keys can be compared in
+O1 time and that the heap T is implemented with an arraybased or linkedbased
+tree representation
+In short each of the priority queue ADT methods can be performed in O1 or
+in Ologn time where n is the number of entries at the time the method is exe
+cuted The analysis of the running time of the methods is based on the following
+ The heap T has n nodes each storing a reference to a keyvalue pair
+ The height of heap T is Ologn since T is complete Proposition 92
+ The min operation runs in O1 because the root of the tree contains such an
+element
+ Locating the last position of a heap as required for add and remove min
+can be performed in O1 time for an arraybased representation or Ologn
+time for a linkedtree representation See Exercise C934
+ In the worst case upheap and downheap bubbling perform a number of
+swaps equal to the height of T
+Operation
+Running Time
+lenP Pis empty
+O1
+Pmin
+O1
+Padd
+Ologn
+Premove min
+Ologn
+amortized if arraybased
+Table 93 Performance of a priority queue P realized by means of a heap We
+let n denote the number of entries in the priority queue at the time an operation is
+executed The space requirement is On The running time of operations min and
+remove min are amortized for an arraybased representation due to occasional re
+sizing of a dynamic array those bounds are worst case with a linked tree structure
+We conclude that the heap data structure is a very efcient realization of the
+priority queue ADT independent of whether the heap is implemented with a linked
+structure or an array The heapbased implementation achieves fast running times
+for both insertion and removal unlike the implementations that were based on using
+an unsorted or sorted list
+wwwitebooksinfo
+

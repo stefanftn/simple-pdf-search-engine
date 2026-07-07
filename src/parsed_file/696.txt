@@ -1,0 +1,90 @@
+147 Minimum Spanning Trees
+675
+Python Implementation
+Code Fragment 1416 presents a Python implementation of the PrimJarn
+k algo
+rithm The MST is returned as an unordered list of edges
+1
+def MST PrimJarnikg
+2
+Compute a minimum spanning tree of weighted graph g
+3
+4
+Return a list of edges that comprise the MST in arbitrary order
+5
+
+6
+d   
+ dv is bound on distance to tree
+7
+tree   
+ list of edges in spanning tree
+8
+pq  AdaptableHeapPriorityQueue 
+ dv maps to value v euv
+9
+pqlocator   
+ map from vertex to its pq locator
+10
+11
+ for each vertex v of the graph add an entry to the priority queue with
+12
+ the source having distance 0 and all others having innite distance
+13
+for v in gvertices
+14
+if lend  0
+ this is the rst node
+15
+dv  0
+ make it the root
+16
+else
+17
+dv  oat inf 
+ positive innity
+18
+pqlocatorv  pqadddv vNone
+19
+20
+while not pqis empty
+21
+keyvalue  pqremove min
+22
+uedge  value
+ unpack tuple from pq
+23
+del pqlocatoru
+ u is no longer in pq
+24
+if edge is not None
+25
+treeappendedge
+ add edge to tree
+26
+for link in gincident edgesu
+27
+v  linkoppositeu
+28
+if v in pqlocator
+ thus v not yet in tree
+29
+ see if edge uv better connects v to the growing tree
+30
+wgt  linkelement
+31
+if wgt  dv
+ better edge to v
+32
+dv  wgt
+ update the distance
+33
+pqupdatepqlocatorv dv v link
+ update the pq entry
+34
+return tree
+Code Fragment 1416 Python implementation of the PrimJarn
+k algorithm for the
+minimum spanning tree problem
+wwwitebooksinfo
+

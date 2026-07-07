@@ -1,0 +1,95 @@
+85 Case Study An Expression Tree
+349
+1
+class ExpressionTreeLinkedBinaryTree
+2
+An arithmetic expression tree
+3
+4
+def
+init
+self token leftNone rightNone
+5
+Create an expression tree
+6
+7
+In a single parameter form token should be a leaf value eg 42 
+8
+and the expression tree will have that value at an isolated node
+9
+10
+In a threeparameter version token should be an operator
+11
+and left and right should be existing ExpressionTree instances
+12
+that become the operands for the binary operator
+13
+
+14
+super
+init
+ 
+ LinkedBinaryTree initialization
+15
+if not isinstancetoken str
+16
+raise TypeError Token must be a string 
+17
+self add roottoken
+ use inherited nonpublic method
+18
+if left is not None
+ presumably threeparameter form
+19
+if token not in
+x 
+20
+raise ValueError token must be valid operator 
+21
+self attachselfroot left right
+ use inherited nonpublic method
+22
+23
+def
+str
+self
+24
+Return string representation of the expression
+25
+pieces   
+ sequence of piecewise strings to compose
+26
+self parenthesize recurselfroot pieces
+27
+return
+joinpieces
+28
+29
+def parenthesize recurself p result
+30
+Append piecewise representation of p s subtree to resulting list
+31
+if selfis leafp
+32
+resultappendstrpelement
+ leaf value as a string
+33
+else
+34
+resultappend  
+ opening parenthesis
+35
+self parenthesize recurselfleftp result
+ left subtree
+36
+resultappendpelement
+ operator
+37
+self parenthesize recurselfrightp result
+ right subtree
+38
+resultappend  
+ closing parenthesis
+Code Fragment 835 The beginning of an ExpressionTree class
+wwwitebooksinfo
+

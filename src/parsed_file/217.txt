@@ -1,0 +1,98 @@
+196
+Chapter 5 ArrayBased Sequences
+1
+import ctypes
+ provides lowlevel arrays
+2
+3
+class DynamicArray
+4
+A dynamic array class akin to a simplied Python list
+5
+6
+def
+init
+self
+7
+Create an empty array
+8
+self n  0
+ count actual elements
+9
+self capacity  1
+ default array capacity
+10
+self A  self make arrayself capacity
+ lowlevel array
+11
+12
+def
+len
+self
+13
+Return number of elements stored in the array
+14
+return self n
+15
+16
+def
+getitem
+self k
+17
+Return element at index k
+18
+if not 0  k  self n
+19
+raise IndexError invalid index 
+20
+return self Ak
+ retrieve from array
+21
+22
+def appendself obj
+23
+Add object to end of the array
+24
+if self n  self capacity
+ not enough room
+25
+self resize2
+self capacity
+ so double capacity
+26
+self Aself n  obj
+27
+self n  1
+28
+29
+def resizeself c
+ nonpublic utitity
+30
+Resize internal array to capacity c
+31
+B  self make arrayc
+ new bigger array
+32
+for k in rangeself n
+ for each existing value
+33
+Bk  self Ak
+34
+self A  B
+ use the bigger array
+35
+self capacity  c
+36
+37
+def make arrayself c
+ nonpublic utitity
+38
+Return new array with capacity c
+39
+return c
+ctypespy object 
+ see ctypes documentation
+Code Fragment 53 An implementation of a DynamicArray class using a raw array
+from the ctypes module as storage
+wwwitebooksinfo
+

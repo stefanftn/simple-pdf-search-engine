@@ -1,0 +1,43 @@
+388
+Chapter 9 Priority Queues
+942
+HeapSort
+As we have previously observed realizing a priority queue with a heap has the
+advantage that all the methods in the priority queue ADT run in logarithmic time or
+better Hence this realization is suitable for applications where fast running times
+are sought for all the priority queue methods Therefore let us again consider the
+pq sort scheme this time using a heapbased implementation of the priority queue
+During Phase 1 the ith add operation takes Ologi time since the heap has i
+entries after the operation is performed Therefore this phase takes Onlogn time
+It could be improved to On with the bottomup heap construction described in
+Section 936
+During the second phase of pq sort the jth remove min operation runs in
+Ologn j  1 since the heap has n j  1 entries at the time the operation
+is performed Summing over all j this phase takes Onlogn time so the entire
+priorityqueue sorting algorithm runs in Onlogn time when we use a heap to im
+plement the priority queue This sorting algorithm is better known as heapsort
+and its performance is summarized in the following proposition
+Proposition 94 The heapsort algorithm sorts a collection C of n elements in
+Onlogn time assuming two elements of C can be compared in O1 time
+Let us stress that the Onlogn running time of heapsort is considerably better
+than the On2 running time of selectionsort and insertionsort Section 941
+Implementing HeapSort InPlace
+If the collection C to be sorted is implemented by means of an arraybased se
+quence most notably as a Python list we can speed up heapsort and reduce its
+space requirement by a constant factor using a portion of the list itself to store the
+heap thus avoiding the use of an auxiliary heap data structure This is accomplished
+by modifying the algorithm as follows
+1 We redene the heap operations to be a maximumoriented heap with each
+positions key being at least as large as its children This can be done by
+recoding the algorithm or by adjusting the notion of keys to be negatively
+oriented At any time during the execution of the algorithm we use the left
+portion of C up to a certain index i1 to store the entries of the heap and
+the right portion of C from index i to n 1 to store the elements of the
+sequence Thus the rst i elements of C at indices 0i 1 provide the
+arraylist representation of the heap
+2 In the rst phase of the algorithm we start with an empty heap and move the
+boundary between the heap and the sequence from left to right one step at a
+time In step i for i  1n we expand the heap by adding the element at
+index i1
+wwwitebooksinfo
+

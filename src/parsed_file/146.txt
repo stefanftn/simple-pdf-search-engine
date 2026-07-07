@@ -1,0 +1,39 @@
+33 Asymptotic Analysis
+125
+Characterizing Running Times Using the BigOh Notation
+The bigOh notation is used widely to characterize running times and space bounds
+in terms of some parameter n which varies from problem to problem but is always
+dened as a chosen measure of the size of the problem For example if we
+are interested in nding the largest element in a sequence as with the nd max
+algorithm we should let n denote the number of elements in that collection Using
+the bigOh notation we can write the following mathematically precise statement
+on the running time of algorithm nd max Code Fragment 31 for any computer
+Proposition 37 The algorithm nd max for computing the maximum element
+of a list of n numbers runs in On time
+Justication
+The initialization before the loop begins requires only a constant
+number of primitive operations Each iteration of the loop also requires only a con
+stant number of primitive operations and the loop executes n times Therefore
+we account for the number of primitive operations being c c n for appropriate
+constants c and c that reect respectively the work performed during initializa
+tion and the loop body Because each primitive operation runs in constant time we
+have that the running time of algorithm nd max on an input of size n is at most a
+constant times n that is we conclude that the running time of algorithm nd max
+is On
+Some Properties of the BigOh Notation
+The bigOh notation allows us to ignore constant factors and lowerorder terms and
+focus on the main components of a function that affect its growth
+Example 38 5n4 3n3 2n2 4n1 is On4
+Justication
+Note that 5n4 3n3 2n2 4n1 53241n4  cn4
+for c  15 when n n0  1
+In fact we can characterize the growth rate of any polynomial function
+Proposition 39 If fn is a polynomial of degree d that is
+fn  a0 a1nadnd
+and ad  0 then fn is Ond
+Justication
+Note that for n 1 we have 1 n n2  nd hence
+a0 a1na2n2 adnd a0a1a2adnd
+We show that fn is Ond by dening c  a0a1ad and n0  1
+wwwitebooksinfo
+

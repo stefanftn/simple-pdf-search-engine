@@ -1,0 +1,45 @@
+43 Recursion Run Amok
+167
+An Ecient Recursion for Computing Fibonacci Numbers
+We were tempted into using the bad recursion formulation because of the way the
+nth Fibonacci number Fn depends on the two previous values Fn2 and Fn1 But
+notice that after computing Fn2 the call to compute Fn1 requires its own recursive
+call to compute Fn2 as it does not have knowledge of the value of Fn2 that was
+computed at the earlier level of recursion That is duplicative work Worse yet both
+of those calls will need to recompute the value of Fn3 as will the computation
+of Fn1 This snowballing effect is what leads to the exponential running time of
+bad recursion
+We can compute Fn much more efciently using a recursion in which each invo
+cation makes only one recursive call To do so we need to redene the expectations
+of the function Rather than having the function return a single value which is the
+nth Fibonacci number we dene a recursive function that returns a pair of con
+secutive Fibonacci numbers FnFn1 using the convention F1  0 Although
+it seems to be a greater burden to report two consecutive Fibonacci numbers in
+stead of one passing this extra information from one level of the recursion to the
+next makes it much easier to continue the process It allows us to avoid having
+to recompute the second value that was already known within the recursion An
+implementation based on this strategy is given in Code Fragment 48
+1
+def good bonaccin
+2
+Return pair of Fibonacci numbers Fn and Fn1
+3
+if n  1
+4
+return n0
+5
+else
+6
+a b  good bonaccin1
+7
+return ab a
+Code Fragment 48 Computing the nth Fibonacci number using linear recursion
+In terms of efciency the difference between the bad recursion and the good
+recursion for this problem is like night and day The bad bonacci function uses
+exponential time We claim that the execution of function good bonaccin takes
+On time Each recursive call to good bonacci decreases the argument n by 1
+therefore a recursion trace includes a series of n function calls Because the nonre
+cursive work for each call uses constant time the overall computation executes in
+On time
+wwwitebooksinfo
+

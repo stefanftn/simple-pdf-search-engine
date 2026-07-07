@@ -1,0 +1,105 @@
+135 Tries
+609
+The attentive reader may wonder whether the compression of paths provides
+any signicant advantage since it is offset by a corresponding expansion of the
+node labels Indeed a compressed trie is truly advantageous only when it is used as
+an auxiliary index structure over a collection of strings already stored in a primary
+structure and is not required to actually store all the characters of the strings in the
+collection
+Suppose for example that the collection S of strings is an array of strings S0
+S1  Ss 1 Instead of storing the label X of a node explicitly we represent
+it implicitly by a combination of three integers i j  k such that X  Si j  k
+that is X is the slice of Si consisting of the characters from the jth up to but
+not including the kth See the example in Figure 1313 Also compare with the
+standard trie of Figure 1311
+S2 
+S3 
+S4 
+S5 
+S6 
+S9 
+S8 
+S7 
+S0 
+S1 
+k
+t
+c
+o
+s
+e
+l
+l
+b
+e
+r
+a
+s
+e
+e
+l
+l
+0
+1
+2
+3
+b
+u
+l
+l
+r
+b
+u
+y
+h
+b
+i
+d
+e
+s
+t
+p
+o
+a
+b
+e
+0
+1
+2
+3
+0
+1
+2
+3
+4
+s
+a
+5 23
+3 13
+0 23
+3 35
+0 12
+7 04
+1 01
+9 34
+0 01
+6 13
+4 12
+4 24
+1 12
+1 24
+8 24
+2 24
+b
+Figure 1313 a Collection S of strings stored in an array b Compact represen
+tation of the compressed trie for S
+This additional compression scheme allows us to reduce the total space for the
+trie itself from On for the standard trie to Os for the compressed trie where n
+is the total length of the strings in S and s is the number of strings in S We must
+still store the different strings in S of course but we nevertheless reduce the space
+for the trie
+Searching in a compressed trie is not necessarily faster than in a standard tree
+since there is still need to compare every character of the desired pattern with the
+potentially multicharacter labels while traversing paths in the trie
+wwwitebooksinfo
+

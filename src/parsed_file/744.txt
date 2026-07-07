@@ -1,0 +1,72 @@
+Appendix A Character Strings in Python
+723
+Calling Syntax
+Description
+sstartswithpattern
+Return True if pattern is a prex of string s
+sendswithpattern
+Return True if pattern is a sufx of string s
+sisspace
+Return True if all characters of nonempty string are whitespace
+sisalpha
+Return True if all characters of nonempty string are alphabetic
+sislower
+Return True if there are one or more alphabetic characters
+all of which are lowercased
+sisupper
+Return True if there are one or more alphabetic characters
+all of which are uppercased
+sisdigit
+Return True if all characters of nonempty string are in 09
+sisdecimal
+Return True if all characters of nonempty string represent
+digits 09 including Unicode equivalents
+sisnumeric
+Return True if all characters of nonempty string are numeric
+Unicode characters eg 09 equivalents fraction characters
+sisalnum
+Return True if all characters of nonempty string are either
+alphabetic or numeric as per above denitions
+Table A3 Methods that test Boolean properties of strings
+Splitting and Joining Strings
+Table A4 describes several important methods of Pythons string class used to
+compose a sequence of strings together using a delimiter to separate each pair or
+to take an existing string and determine a decomposition of that string based upon
+existence of a given separating pattern
+Calling Syntax
+Description
+sepjoinstrings
+Return the composition of the given sequence of strings
+inserting sep as delimiter between each pair
+ssplitlines
+Return a list of substrings of s as delimited by newlines
+ssplitsep count
+Return a list of substrings of s as delimited by the rst count
+occurrences of sep If count is not specied split on all
+occurrences If sep is not specied use whitespace as delimiter
+srsplitsep count
+Similar to split but using the rightmost occurrences of sep
+spartitionsep
+Return head sep tail such that s  head  sep  tail
+using leftmost occurrence of sep if any else return s
+
+
+srpartitionsep
+Return head sep tail such that s  head  sep  tail
+using rightmost occurrence of sep if any else return 
+
+ s
+Table A4 Methods for splitting and joining strings
+The join method is used to assemble a string from a series of pieces An exam
+ple of its usage is
+and
+join red 
+green 
+blue  which produces the
+result red and green and blue  Note well that spaces were embedded in the
+separator string In contrast the command and join red 
+green 
+blue 
+produces the result redandgreenandblue 
+wwwitebooksinfo
+

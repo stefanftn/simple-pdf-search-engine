@@ -1,0 +1,44 @@
+76 Case Study Maintaining Access Frequencies
+289
+762
+Using a List with the MovetoFront Heuristic
+The previous implementation of a favorites list performs the accesse method in
+time proportional to the index of e in the favorites list That is if e is the kth most
+popular element in the favorites list then accessing it takes Ok time In many
+reallife access sequences eg Web pages visited by a user once an element is
+accessed it is more likely to be accessed again in the near future Such scenarios
+are said to possess locality of reference
+A heuristic or rule of thumb that attempts to take advantage of the locality of
+reference that is present in an access sequence is the movetofront heuristic To
+apply this heuristic each time we access an element we move it all the way to the
+front of the list Our hope of course is that this element will be accessed again in
+the near future Consider for example a scenario in which we have n elements and
+the following series of n2 accesses
+ element 1 is accessed n times
+ element 2 is accessed n times
+ 
+ element n is accessed n times
+If we store the elements sorted by their access counts inserting each element the
+rst time it is accessed then
+ each access to element 1 runs in O1 time
+ each access to element 2 runs in O2 time
+ 
+ each access to element n runs in On time
+Thus the total time for performing the series of accesses is proportional to
+n2n3nnn  n123n  n nn1
+2
+
+which is On3
+On the other hand if we use the movetofront heuristic inserting each element
+the rst time it is accessed then
+ each subsequent access to element 1 takes O1 time
+ each subsequent access to element 2 takes O1 time
+ 
+ each subsequent access to element n runs in O1 time
+So the running time for performing all the accesses in this case is On2 Thus
+the movetofront implementation has faster access times for this scenario Still
+the movetofront approach is just a heuristic for there are access sequences where
+using the movetofront approach is slower than simply keeping the favorites list
+ordered by access counts
+wwwitebooksinfo
+

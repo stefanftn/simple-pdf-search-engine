@@ -1,0 +1,42 @@
+Chapter
+11
+Search Trees
+Contents
+111 Binary Search Trees                      
+460
+1111 Navigating a Binary Search Tree               461
+1112 Searches                            463
+1113 Insertions and Deletions                    465
+1114 Python Implementation                    468
+1115 Performance of a Binary Search Tree             473
+112 Balanced Search Trees
+                   
+475
+1121 Python Framework for Balancing Search Trees        478
+113 AVL Trees
+                          
+481
+1131 Update Operations
+                     483
+1132 Python Implementation                    488
+114 Splay Trees                           
+490
+1141 Splaying                            490
+1142 When to Splay                         494
+1143 Python Implementation                    496
+1144 Amortized Analysis of Splaying 
+             497
+115 24 Trees                           
+502
+1151 Multiway Search Trees
+                   502
+1152 24Tree Operations                     505
+116 RedBlack Trees                        
+512
+1161 RedBlack Tree Operations                  514
+1162 Python Implementation                    525
+117 Exercises
+                           
+528
+wwwitebooksinfo
+

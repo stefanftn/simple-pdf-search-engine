@@ -1,0 +1,42 @@
+48
+Chapter 1 Python Primer
+111
+Modules and the Import Statement
+We have already introduced many functions eg max and classes eg list
+that are dened within Pythons builtin namespace Depending on the version of
+Python there are approximately 130150 denitions that were deemed signicant
+enough to be included in that builtin namespace
+Beyond the builtin denitions the standard Python distribution includes per
+haps tens of thousands of other values functions and classes that are organized in
+additional libraries known as modules that can be imported from within a pro
+gram As an example we consider the math module While the builtin namespace
+includes a few mathematical functions eg abs min max round many more
+are relegated to the math module eg sin cos sqrt That module also denes
+approximate values for the mathematical constants pi and e
+Pythons import statement loads denitions from a module into the current
+namespace One form of an import statement uses a syntax such as the following
+from math import pi sqrt
+This command adds both pi and sqrt as dened in the math module into the cur
+rent namespace allowing direct use of the identier pi or a call of the function
+sqrt2 If there are many denitions from the same module to be imported an
+asterisk may be used as a wild card as in from math import
+ but this form
+should be used sparingly The danger is that some of the names dened in the mod
+ule may conict with names already in the current namespace or being imported
+from another module and the import causes the new denitions to replace existing
+ones
+Another approach that can be used to access many denitions from the same
+module is to import the module itself using a syntax such as
+import math
+Formally this adds the identier math to the current namespace with the module
+as its value Modules are also rstclass objects in Python Once imported in
+dividual denitions from the module can be accessed using a fullyqualied name
+such as mathpi or mathsqrt2
+Creating a New Module
+To create a new module one simply has to put the relevant denitions in a le
+named with a py sufx Those denitions can be imported from any other py
+le within the same project directory For example if we were to put the denition
+of our count function see Section 15 into a le named utilitypy we could
+import that function using the syntax from utility import count
+wwwitebooksinfo
+

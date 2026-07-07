@@ -1,0 +1,42 @@
+15 Functions
+27
+As an additional example of an interesting polymorphic function we consider
+Pythons support for range Technically this is a constructor for the range class
+but for the sake of this discussion we can treat it as a pure function Three calling
+syntaxes are supported The oneparameter form rangen generates a sequence of
+integers from 0 up to but not including n A twoparameter form rangestartstop
+generates integers from start up to but not including stop A threeparameter
+form rangestart stop step generates a similar range as rangestart stop but
+with increments of size step rather than 1
+This combination of forms seems to violate the rules for default parameters
+In particular when a single parameter is sent as in rangen it serves as the stop
+value which is the second parameter the value of start is effectively 0 in that
+case However this effect can be achieved with some sleight of hand as follows
+def rangestart stopNone step1
+if stop is None
+stop  start
+start  0
+
+From a technical perspective when rangen is invoked the actual parameter n will
+be assigned to formal parameter start Within the body if only one parameter is
+received the start and stop values are reassigned to provide the desired semantics
+Keyword Parameters
+The traditional mechanism for matching the actual parameters sent by a caller to
+the formal parameters declared by the function signature is based on the concept
+of positional arguments For example with signature fooa10 b20 c30
+parameters sent by the caller are matched in the given order to the formal param
+eters An invocation of foo5 indicates that a5 while b and c are assigned their
+default values
+Python supports an alternate mechanism for sending a parameter to a function
+known as a keyword argument A keyword argument is specied by explicitly
+assigning an actual parameter to a formal parameter by name For example with
+the above denition of function foo a call fooc5 will invoke the function with
+parameters a10 b20 c5
+A functions author can require that certain parameters be sent only through the
+keywordargument syntax We never place such a restriction in our own function
+denitions but we will see several important uses of keywordonly parameters in
+Pythons standard libraries As an example the builtin max function accepts a
+keyword parameter coincidentally named key that can be used to vary the notion
+of maximum that is used
+wwwitebooksinfo
+

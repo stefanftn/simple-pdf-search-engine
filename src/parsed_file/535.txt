@@ -1,0 +1,40 @@
+514
+Chapter 11 Search Trees
+Justication
+Let T be a redblack tree storing n entries and let h be the height
+of T We justify this proposition by establishing the following fact
+logn11 h 2logn12
+Let d be the common black depth of all nodes of T having zero or one children
+Let T  be the 24 tree associated with T and let h be the height of T  excluding
+trivial leaves Because of the correspondence between redblack trees and 24
+trees we know that h  d Hence by Proposition 118 d  h logn11 By
+the red property h 2d Thus we obtain h 2logn12 The other inequality
+logn11 h follows from Proposition 88 and the fact that T has n nodes
+1161
+RedBlack Tree Operations
+The algorithm for searching in a redblack tree T is the same as that for a standard
+binary search tree Section 111 Thus searching in a redblack tree takes time
+proportional to the height of the tree which is Ologn by Proposition 119
+The correspondence between 24 trees and redblack trees provides important
+intuition that we will use in our discussion of how to perform updates in redblack
+trees in fact the update algorithms for redblack trees can seem mysteriously com
+plex without this intuition Split and fuse operations of a 24 tree will be effec
+tively mimicked by recoloring neighboring redblack tree nodes A rotation within
+a redblack tree will be used to change orientations of a 3node between the two
+forms shown in Figure 1132b
+Insertion
+Now consider the insertion of a keyvalue pair kv into a redblack tree T The
+algorithm initially proceeds as in a standard binary search tree Section 1113
+Namely we search for k in T until we reach a null subtree and we introduce a new
+leaf x at that position storing the item In the special case that x is the only node
+of T and thus the root we color it black In all other cases we color x red This
+action corresponds to inserting kv into a node of the 24 tree T  with external
+children The insertion preserves the root and depth properties of T but it may
+violate the red property Indeed if x is not the root of T and the parent y of x is
+red then we have a parent and a child namely y and x that are both red Note that
+by the root property y cannot be the root of T and by the red property which was
+previously satised the parent z of y must be black Since x and its parent are red
+but xs grandparent z is black we call this violation of the red property a double
+red at node x To remedy a double red we consider two cases
+wwwitebooksinfo
+

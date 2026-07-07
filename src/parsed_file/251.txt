@@ -1,0 +1,80 @@
+230
+Chapter 6 Stacks Queues and Deques
+611
+The Stack Abstract Data Type
+Stacks are the simplest of all data structures yet they are also among the most
+important They are used in a host of different applications and as a tool for many
+more sophisticated data structures and algorithms Formally a stack is an abstract
+data type ADT such that an instance S supports the following two methods
+Spushe Add element e to the top of stack S
+Spop Remove and return the top element from the stack S
+an error occurs if the stack is empty
+Additionally let us dene the following accessor methods for convenience
+Stop Return a reference to the top element of stack S without
+removing it an error occurs if the stack is empty
+Sis empty Return True if stack S does not contain any elements
+lenS Return the number of elements in stack S in Python we
+implement this with the special method
+len
+
+By convention we assume that a newly created stack is empty and that there is no
+a priori bound on the capacity of the stack Elements added to the stack can have
+arbitrary type
+Example 63 The following table shows a series of stack operations and their
+effects on an initially empty stack S of integers
+Operation
+Return Value
+Stack Contents
+Spush5
+
+5
+Spush3
+
+5 3
+lenS
+2
+5 3
+Spop
+3
+5
+Sis empty
+False
+5
+Spop
+5
+ 
+Sis empty
+True
+ 
+Spop
+error
+ 
+Spush7
+
+7
+Spush9
+
+7 9
+Stop
+9
+7 9
+Spush4
+
+7 9 4
+lenS
+3
+7 9 4
+Spop
+4
+7 9
+Spush6
+
+7 9 6
+Spush8
+
+7 9 6 8
+Spop
+8
+7 9 6
+wwwitebooksinfo
+

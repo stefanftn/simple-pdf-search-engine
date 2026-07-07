@@ -1,0 +1,63 @@
+111 Binary Search Trees
+465
+1113
+Insertions and Deletions
+Algorithms for inserting or deleting entries of a binary search tree are fairly straight
+forward although not trivial
+Insertion
+The map command Mk  v as supported by the
+setitem
+method begins
+with a search for key k assuming the map is nonempty If found that items
+existing value is reassigned Otherwise a node for the new item can be inserted
+into the underlying tree T in place of the empty subtree that was reached at the end
+of the failed search The binary search tree property is sustained by that placement
+note that it is placed exactly where a search would expect it Pseudocode for
+such a TreeInsert algorithm is given in in Code Fragment 113
+Algorithm TreeInsertT k v
+Input A search key k to be associated with value v
+p  TreeSearchTTrootk
+if k  pkey then
+Set ps value to v
+else if k  pkey then
+add node with item kv as left child of p
+else
+add node with item kv as right child of p
+Code Fragment 113 Algorithm for inserting a keyvalue pair into a map that is
+represented as a binary search tree
+An example of insertion into a binary search tree is shown in Figure 114
+82
+54
+28
+93
+65
+32
+97
+44
+88
+17
+8
+80
+76
+29
+68
+54
+28
+93
+65
+32
+97
+44
+88
+17
+8
+80
+76
+82
+29
+a
+b
+Figure 114 Insertion of an item with key 68 into the search tree of Figure 112
+Finding the position to insert is shown in a and the resulting tree is shown in b
+wwwitebooksinfo
+

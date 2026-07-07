@@ -1,0 +1,44 @@
+35 Exercises
+141
+35
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R31 Graph the functions 8n 4nlogn 2n2 n3 and 2n using a logarithmic scale
+for the x and yaxes that is if the function value fn is y plot this as a
+point with xcoordinate at logn and ycoordinate at logy
+R32 The number of operations executed by algorithms A and B is 8nlogn and
+2n2 respectively Determine n0 such that A is better than B for n n0
+R33 The number of operations executed by algorithms A and B is 40n2 and
+2n3 respectively Determine n0 such that A is better than B for n n0
+R34 Give an example of a function that is plotted the same on a loglog scale
+as it is on a standard scale
+R35 Explain why the plot of the function nc is a straight line with slope c on a
+loglog scale
+R36 What is the sum of all the even numbers from 0 to 2n for any positive
+integer n
+R37 Show that the following two statements are equivalent
+a The running time of algorithm A is always O fn
+b In the worst case the running time of algorithm A is O fn
+R38 Order the following functions by asymptotic growth rate
+4nlogn2n
+210
+2logn
+3n100logn
+4n
+2n
+n2 10n
+n3
+nlogn
+R39 Show that if dn is O fn then adn is O fn for any constant
+a  0
+R310 Show that if dn is O fn and en is Ogn then the product dnen
+is O fngn
+R311 Show that if dn is O fn and en is Ogn then dn  en is
+O fngn
+R312 Show that if dn is O fn and en is Ogn then dnen is not
+necessarily O fngn
+R313 Show that if dn is O fn and fn is Ogn then dn is Ogn
+R314 Show that Omaxfngn  O fngn
+wwwitebooksinfo
+

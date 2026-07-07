@@ -1,0 +1,70 @@
+244
+Chapter 6 Stacks Queues and Deques
+40
+def enqueueself e
+41
+Add an element to the back of queue
+42
+if self size  lenself data
+43
+self resize2
+lenselfdata
+ double the array size
+44
+avail  self front  self size  lenself data
+45
+self dataavail  e
+46
+self size  1
+47
+48
+def resizeself cap
+ we assume cap  lenself
+49
+Resize to a new list of capacity  lenself
+50
+old  self data
+ keep track of existing list
+51
+self data  None
+cap
+ allocate list with new capacity
+52
+walk  self front
+53
+for k in rangeself size
+ only consider existing elements
+54
+self datak  oldwalk
+ intentionally shift indices
+55
+walk  1  walk  lenold
+ use old size as modulus
+56
+self front  0
+ front has been realigned
+Code Fragment 67 Arraybased implementation of a queue continued from Code
+Fragment 66
+The implementation of
+len
+and is empty are trivial given knowledge of
+the size The implementation of the front method is also simple as the
+front
+index tells us precisely where the desired element is located within the data list
+assuming that list is not empty
+Adding and Removing Elements
+The goal of the enqueue method is to add a new element to the back of the queue
+We need to determine the proper index at which to place the new element Although
+we do not explicitly maintain an instance variable for the back of the queue we
+compute the location of the next opening based on the formula
+avail  self front  self size  lenself data
+Note that we are using the size of the queue as it exists prior to the addition of the
+new element For example consider a queue with capacity 10 current size 3 and
+rst element at index 5 The three elements of such a queue are stored at indices 5
+6 and 7 The new element should be placed at index front  size  8 In a case
+with wraparound the use of the modular arithmetic achieves the desired circular
+semantics For example if our hypothetical queue had 3 elements with the rst at
+index 8 our computation of 83  10 evaluates to 1 which is perfect since the
+three existing elements occupy indices 8 9 and 0
+wwwitebooksinfo
+

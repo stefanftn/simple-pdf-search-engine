@@ -1,0 +1,91 @@
+116 RedBlack Trees
+527
+47
+ support for deletions 
+48
+def rebalance deleteself p
+49
+if lenself  1
+50
+self set blackselfroot
+ special case ensure that root is black
+51
+elif p is not None
+52
+n  selfnum childrenp
+53
+if n  1
+ decit exists unless child is a red leaf
+54
+c  nextselfchildrenp
+55
+if not self is red leafc
+56
+self x decitp c
+57
+elif n  2
+ removed black node with red child
+58
+if self is red leafselfleftp
+59
+self set blackselfleftp
+60
+else
+61
+self set blackselfrightp
+62
+63
+def x decitself z y
+64
+Resolve black decit at z where y is the root of z s heavier subtree
+65
+if not self is redy  y is black will apply Case 1 or 2
+66
+x  self get red childy
+67
+if x is not None  Case 1 y is black and has red child x do transfer
+68
+old color  self is redz
+69
+middle  self restructurex
+70
+self set colormiddle old color
+ middle gets old color of z
+71
+self set blackselfleftmiddle
+ children become black
+72
+self set blackselfrightmiddle
+73
+else  Case 2 y is black but no red children recolor as fusion
+74
+self set redy
+75
+if self is redz
+76
+self set blackz
+ this resolves the problem
+77
+elif not selfis rootz
+78
+self x decitselfparentz selfsiblingz  recur upward
+79
+else  Case 3 y is red rotate misaligned 3node and repeat
+80
+self rotatey
+81
+self set blacky
+82
+self set redz
+83
+if z  selfrighty
+84
+self x decitz selfleftz
+85
+else
+86
+self x decitz selfrightz
+Code Fragment 1117 Conclusion of the RedBlackTreeMap class Continued from
+Code Fragment 1116
+wwwitebooksinfo
+

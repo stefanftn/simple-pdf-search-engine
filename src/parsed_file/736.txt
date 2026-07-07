@@ -1,0 +1,36 @@
+154 ExternalMemory Sorting
+715
+154
+ExternalMemory Sorting
+In addition to data structures such as maps that need to be implemented in external
+memory there are many algorithms that must also operate on input sets that are too
+large to t entirely into internal memory In this case the objective is to solve the
+algorithmic problem using as few block transfers as possible The most classic
+domain for such externalmemory algorithms is the sorting problem
+Multiway MergeSort
+An efcient way to sort a set S of n objects in external memory amounts to a sim
+ple externalmemory variation on the familiar mergesort algorithm The main idea
+behind this variation is to merge many recursively sorted lists at a time thereby
+reducing the number of levels of recursion Specically a highlevel description
+of this multiway mergesort method is to divide S into d subsets S1 S2  Sd of
+roughly equal size recursively sort each subset Si and then simultaneously merge
+all d sorted lists into a sorted representation of S If we can perform the merge pro
+cess using only OnB disk transfers then for large enough values of n the total
+number of transfers performed by this algorithm satises the following recurrence
+tn  d tndcnB
+for some constant c 1 We can stop the recursion when n B since we can
+perform a single block transfer at this point getting all of the objects into internal
+memory and then sort the set with an efcient internalmemory algorithm Thus
+the stopping criterion for tn is
+tn  1
+if nB 1
+This implies a closedform solution that tn is OnBlogdnB which is
+OnBlognBlogd
+Thus if we can choose d to be MB where M is the size of the internal memory
+then the worstcase number of block transfers performed by this multiway merge
+sort algorithm will be quite low For reasons given in the next section we choose
+d  MB1
+The only aspect of this algorithm left to specify then is how to perform the dway
+merge using only OnB block transfers
+wwwitebooksinfo
+

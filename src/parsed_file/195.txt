@@ -1,0 +1,61 @@
+174
+Chapter 4 Recursion
+442
+Binary Recursion
+When a function makes two recursive calls we say that it uses binary recursion
+We have already seen several examples of binary recursion most notably when
+drawing the English ruler Section 412 or in the bad bonacci function of Sec
+tion 43 As another application of binary recursion let us revisit the problem of
+summing the n elements of a sequence S of numbers Computing the sum of one
+or zero elements is trivial With two or more elements we can recursively com
+pute the sum of the rst half and the sum of the second half and add these sums
+together Our implementation of such an algorithm in Code Fragment 413 is
+initially invoked as binary sumA 0 lenA
+1
+def binary sumS start stop
+2
+Return the sum of the numbers in implicit slice Sstartstop
+3
+if start  stop
+ zero elements in slice
+4
+return 0
+5
+elif start  stop1
+ one element in slice
+6
+return Sstart
+7
+else
+ two or more elements in slice
+8
+mid  start  stop  2
+9
+return binary sumS start mid  binary sumS mid stop
+Code Fragment 413 Summing the elements of a sequence using binary recursion
+To analyze algorithm binary sum we consider for simplicity the case where
+n is a power of two Figure 413 shows the recursion trace of an execution of
+binary sum0 8 We label each box with the values of parameters startstop
+for that call The size of the range is divided in half at each recursive call and
+so the depth of the recursion is 1  log2 n Therefore binary sum uses Ologn
+amount of additional space which is a big improvement over the On space used
+by the linear sum function of Code Fragment 49 However the running time of
+binary sum is On as there are 2n1 function calls each requiring constant time
+01
+12
+23
+45
+67
+78
+34
+56
+02
+46
+68
+24
+04
+48
+08
+Figure 413 Recursion trace for the execution of binary sum0 8
+wwwitebooksinfo
+

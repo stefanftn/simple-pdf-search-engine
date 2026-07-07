@@ -1,0 +1,38 @@
+146 Shortest Paths
+665
+the rst wrong vertex picked
+z picked implies
+that Dz Dy
+P
+Dz  dsz
+C
+Dy  dsy
+y
+z
+s
+x
+Dx  dsx
+Figure 1418 A schematic illustration for the justication of Proposition 1423
+Moreover Dx  dsx since z is the rst incorrect vertex When x was pulled
+into C we tested and possibly updated Dy so that we had at that point
+Dy Dxwxy  dsxwxy
+But since y is the next vertex on the shortest path from s to z this implies that
+Dy  dsy
+But we are now at the moment when we are picking z not y to join C hence
+Dz Dy
+It should be clear that a subpath of a shortest path is itself a shortest path Hence
+since y is on the shortest path from s to z
+dsydyz  dsz
+Moreover dyz 0 because there are no negativeweight edges Therefore
+Dz Dy  dsy dsydyz  dsz
+But this contradicts the denition of z hence there can be no such vertex z
+The Running Time of Dijkstras Algorithm
+In this section we analyze the time complexity of Dijkstras algorithm We denote
+with n and m the number of vertices and edges of the input graph G respectively
+We assume that the edge weights can be added and compared in constant time
+Because of the high level of the description we gave for Dijkstras algorithm in
+Code Fragment 1412 analyzing its running time requires that we give more details
+on its implementation Specically we should indicate the data structures used and
+how they are implemented
+wwwitebooksinfo
+

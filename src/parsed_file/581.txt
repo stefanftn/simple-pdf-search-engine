@@ -1,0 +1,96 @@
+560
+Chapter 12 Sorting and Selection
+divide step is performed by scanning the array simultaneously using local variables
+left which advances forward and right which advances backward swapping pairs
+of elements that are in reverse order as shown in Figure 1214 When these two
+indices pass each other the division step is complete and the algorithm completes
+by recurring on these two sublists There is no explicit combine step because the
+concatenation of the two sublists is implicit to the inplace use of the original list
+It is worth noting that if a sequence has duplicate values we are not explicitly
+creating three sublists L E and G as in our original quicksort description We in
+stead allow elements equal to the pivot other than the pivot itself to be dispersed
+across the two sublists Exercise R1211 explores the subtlety of our implementa
+tion in the presence of duplicate keys and Exercise C1233 describes an inplace
+algorithm that strictly partitions into three sublists L E and G
+24
+63
+45
+17
+31
+96
+50
+l
+85
+r
+a
+24
+63
+45
+17
+31
+96
+50
+l
+85
+r
+b
+24
+63
+45
+17
+85
+96
+50
+l
+31
+r
+c
+24
+63
+45
+17
+85
+96
+50
+r
+31
+l
+d
+24
+17
+45
+63
+85
+96
+50
+31
+lr
+e
+r
+
+31
+24
+17
+45
+63
+85
+96
+50
+l
+f
+24
+17
+45
+31
+85
+96
+63
+50
+g
+Figure 1214 Divide step of inplace quicksort using index l as shorthand for iden
+tier left and index r as shorthand for identier right Index l scans the sequence
+from left to right and index r scans the sequence from right to left A swap is per
+formed when l is at an element as large as the pivot and r is at an element as small
+as the pivot A nal swap with the pivot in part f completes the divide step
+wwwitebooksinfo
+

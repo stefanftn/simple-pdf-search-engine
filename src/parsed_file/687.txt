@@ -1,0 +1,43 @@
+666
+Chapter 14 Graph Algorithms
+Let us rst assume that we are representing the graph G using an adjacency
+list or adjacency map structure This data structure allows us to step through the
+vertices adjacent to u during the relaxation step in time proportional to their number
+Therefore the time spent in the management of the nested for loop and the number
+of iterations of that loop is
+
+u in VG
+outdegu
+which is Om by Proposition 149 The outer while loop executes On times
+since a new vertex is added to the cloud during each iteration This still does not
+settle all the details for the algorithm analysis however for we must say more about
+how to implement the other principal data structure in the algorithmthe priority
+queue Q
+Referring back to Code Fragment 1412 in search of priority queue operations
+we nd that n vertices are originally inserted into the priority queue since these are
+the only insertions the maximum size of the queue is n In each of n iterations of
+the while loop a call to remove min is made to extract the vertex u with smallest
+D label from Q Then for each neighbor v of u we perform an edge relaxation
+and may potentially update the key of v in the queue Thus we actually need an
+implementation of an adaptable priority queue Section 95 in which case the key
+of a vertex v is changed using the method updatek where is the locator for
+the priority queue entry associated with vertex v In the worst case there could be
+one such update for each edge of the graph Overall the running time of Dijkstras
+algorithm is bounded by the sum of the following
+ n insertions into Q
+ n calls to the remove min method on Q
+ m calls to the update method on Q
+If Q is an adaptable priority queue implemented as a heap then each of the
+above operations run in Ologn and so the overall running time for Dijkstras
+algorithm is Onmlogn Note that if we wish to express the running time as a
+function of n only then it is On2 logn in the worst case
+Let us now consider an alternative implementation for the adaptable priority
+queue Q using an unsorted sequence See Exercise P958 This of course re
+quires that we spend On time to extract the minimum element but it affords
+very fast key updates provided Q supports locationaware entries Section 951
+Specically we can implement each key update done in a relaxation step in O1
+timewe simply change the key value once we locate the entry in Q to update
+Hence this implementation results in a running time that is On2 m which can
+be simplied to On2 since G is simple
+wwwitebooksinfo
+

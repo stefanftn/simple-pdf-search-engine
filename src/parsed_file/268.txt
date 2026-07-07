@@ -1,0 +1,39 @@
+63 DoubleEnded Queues
+247
+63
+DoubleEnded Queues
+We next consider a queuelike data structure that supports insertion and deletion
+at both the front and the back of the queue Such a structure is called a double
+ended queue or deque which is usually pronounced deck to avoid confusion
+with the dequeue method of the regular queue ADT which is pronounced like the
+abbreviation DQ
+The deque abstract data type is more general than both the stack and the queue
+ADTs The extra generality can be useful in some applications For example we
+described a restaurant using a queue to maintain a waitlist Occassionally the rst
+person might be removed from the queue only to nd that a table was not available
+typically the restaurant will reinsert the person at the rst position in the queue It
+may also be that a customer at the end of the queue may grow impatient and leave
+the restaurant We will need an even more general data structure if we want to
+model customers leaving the queue from other positions
+631
+The Deque Abstract Data Type
+To provide a symmetrical abstraction the deque ADT is dened so that deque D
+supports the following methods
+Dadd rste Add element e to the front of deque D
+Dadd laste Add element e to the back of deque D
+Ddelete rst Remove and return the rst element from deque D
+an error occurs if the deque is empty
+Ddelete last Remove and return the last element from deque D
+an error occurs if the deque is empty
+Additionally the deque ADT will include the following accessors
+Drst Return but do not remove the rst element of deque D
+an error occurs if the deque is empty
+Dlast Return but do not remove the last element of deque D
+an error occurs if the deque is empty
+Dis empty Return True if deque D does not contain any elements
+lenD Return the number of elements in deque D in Python
+we implement this with the special method
+len
+
+wwwitebooksinfo
+

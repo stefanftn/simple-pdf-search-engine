@@ -1,0 +1,38 @@
+610
+Chapter 13 Text Processing
+1353
+Sux Tries
+One of the primary applications for tries is for the case when the strings in the
+collection S are all the sufxes of a string X Such a trie is called the sufx trie also
+known as a sufx tree or position tree of string X For example Figure 1314a
+shows the sufx trie for the eight sufxes of string minimize For a sufx trie the
+compact representation presented in the previous section can be further simplied
+Namely the label of each vertex is a pair  jk indicating the string X j  k See
+Figure 1314b To satisfy the rule that no sufx of X is a prex of another sufx
+we can add a special character denoted with  that is not in the original alphabet 
+at the end of X and thus to every sufx That is if string X has length n we build
+a trie for the set of n strings X jn for j  0n1
+Saving Space
+Using a sufx trie allows us to save space over a standard trie by using several space
+compression techniques including those used for the compressed trie
+The advantage of the compact representation of tries now becomes apparent for
+sufx tries Since the total length of the sufxes of a string X of length n is
+12n  nn1
+2
+
+storing all the sufxes of X explicitly would take On2 space Even so the suf
+x trie represents these strings implicitly in On space as formally stated in the
+following proposition
+Proposition 138 The compact representation of a sufx trie T for a string X of
+length n uses On space
+Construction
+We can construct the sufx trie for a string of length n with an incremental algo
+rithm like the one given in Section 1351 This construction takes On2 time
+because the total length of the sufxes is quadratic in n However the compact
+sufx trie for a string of length n can be constructed in On time with a specialized
+algorithm different from the one for general tries This lineartime construction
+algorithm is fairly complex however and is not reported here Still we can take
+advantage of the existence of this fast construction algorithm when we want to use
+a sufx trie to solve other problems
+wwwitebooksinfo
+

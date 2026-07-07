@@ -1,0 +1,40 @@
+568
+Chapter 12 Sorting and Selection
+QuickSort
+Although its On2time worstcase performance makes quicksort susceptible in
+realtime applications where we must make guarantees on the time needed to com
+plete a sorting operation we expect its performance to be Onlogntime and ex
+perimental studies have shown that it outperforms both heapsort and mergesort on
+many tests Quicksort does not naturally provide a stable sort due to the swapping
+of elements during the partitioning step
+For decades quicksort was the default choice for a generalpurpose inmemory
+sorting algorithm Quicksort was included as the qsort sorting utility provided in C
+language libraries and was the basis for sorting utilities on Unix operating systems
+for many years It was also the standard algorithm for sorting arrays in Java through
+version 6 of that language We discuss Java7 below
+MergeSort
+Mergesort runs in Onlogn time in the worst case It is quite difcult to make
+mergesort run inplace for arrays and without that optimization the extra overhead
+of allocate a temporary array and copying between the arrays is less attractive than
+inplace implementations of heapsort and quicksort for sequences that can t en
+tirely in a computers main memory Even so mergesort is an excellent algorithm
+for situations where the input is stratied across various levels of the computers
+memory hierarchy eg cache main memory external memory In these contexts
+the way that mergesort processes runs of data in long merge streams makes the best
+use of all the data brought as a block into a level of memory thereby reducing the
+total number of memory transfers
+The GNU sorting utility and most current versions of the Linux operating sys
+tem relies on a multiway mergesort variant Since 2003 the standard sort method
+of Pythons list class has been a hybrid approach named Timsort designed by Tim
+Peters which is essentially a bottomup mergesort that takes advantage of some
+initial runs in the data while using insertionsort to build additional runs Timsort
+has also become the default algorithm for sorting arrays in Java7
+BucketSort and RadixSort
+Finally if an application involves sorting entries with small integer keys character
+strings or dtuples of keys from a discrete range then bucketsort or radixsort is
+an excellent choice for it runs in OdnN time where 0N 1 is the range of
+integer keys and d  1 for bucket sort Thus if dnN is signicantly below
+the nlogn function then this sorting method should run faster than even quicksort
+heapsort or mergesort
+wwwitebooksinfo
+

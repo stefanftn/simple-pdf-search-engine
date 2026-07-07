@@ -1,0 +1,71 @@
+85 Case Study An Expression Tree
+351
+Building an Expression Tree
+The constructor for the ExpressionTree class from Code Fragment 835 provides
+basic functionality for combining existing trees to build larger expression trees
+However the question still remains how to construct a tree that represents an ex
+pression for a given string such as 31x4952 
+To automate this process we rely on a bottomup construction algorithm as
+suming that a string can rst be tokenized so that multidigit numbers are treated
+atomically see Exercise R830 and that the expression is fully parenthesized
+The algorithm uses a stack S while scanning tokens of the input expression E to
+nd values operators and right parentheses Left parentheses are ignored
+ When we see an operator  we push that string on the stack
+ When we see a literal value v we create a singlenode expression tree T
+storing v and push T on the stack
+ When we see a right parenthesis
+  we pop the top three items from the
+stack S which represent a subexpression E1 E2 We then construct a
+tree T using trees for E1 and E2 as subtrees of the root storing  and push
+the resulting tree T back on the stack
+We repeat this until the expression E has been processed at which time the top
+element on the stack is the expression tree for E The total running time is On
+An implementation of this algorithm is given in Code Fragment 838 in the form
+of a standalone function named build expression tree which produces and returns
+an appropriate ExpressionTree instance assuming the input has been tokenized
+1
+def build expression treetokens
+2
+Returns an ExpressionTree based upon by a tokenized expression
+3
+S   
+ we use Python list as stack
+4
+for t in tokens
+5
+if t in
+x 
+ t is an operator symbol
+6
+Sappendt
+ push the operator symbol
+7
+elif t not in
+ 
+ consider t to be a literal
+8
+SappendExpressionTreet
+ push trivial tree storing value
+9
+elif t 
+ 
+ compose a new tree from three constituent parts
+10
+right  Spop 
+ right subtree as per LIFO
+11
+op  Spop 
+ operator symbol
+12
+left  Spop 
+ left subtree
+13
+SappendExpressionTreeop left right  repush tree
+14
+ we ignore a left parenthesis
+15
+return Spop
+Code Fragment 838 Implementation of a build expression tree that produces an
+ExpressionTree from a sequence of tokens representing an arithmetic expression
+wwwitebooksinfo
+

@@ -1,0 +1,52 @@
+101 Maps and Dictionaries
+403
+1011
+The Map ADT
+In this section we introduce the map ADT and dene its behaviors to be consistent
+with those of Pythons builtin dict class We begin by listing what we consider the
+most signicant ve behaviors of a map M as follows
+Mk Return the value v associated with key k in map M if
+one exists otherwise raise a KeyError In Python this is
+implemented with the special method
+getitem
+
+Mk  v Associate value v with key k in map M replacing the ex
+isting value if the map already contains an item with key
+equal to k In Python this is implemented with the special
+method
+setitem
+
+del Mk Remove from map M the item with key equal to k if M
+has no such item then raise a KeyError In Python this is
+implemented with the special method
+delitem
+
+lenM Return the number of items in map M In Python this is
+implemented with the special method
+len
+
+iterM The default iteration for a map generates a sequence of
+keys in the map In Python this is implemented with the
+special method
+iter
+ and it allows loops of the form
+for k in M
+We have highlighted the above ve behaviors because they demonstrate the core
+functionality of a mapnamely the ability to query add modify or delete a key
+value pair and the ability to report all such pairs For additional convenience
+map M should also support the following behaviors
+k in M Return True if the map contains an item with key k In
+Python this is implemented with the special
+contains
+method
+Mgetk dNone Return Mk if key k exists in the map otherwise return
+default value d This provides a form to query Mk with
+out risk of a KeyError
+Msetdefaultk d If key k exists in the map simply return Mk if key k
+does not exist set Mk  d and return that value
+Mpopk dNone Remove the item associated with key k from the map and
+return its associated value v If key k is not in the map
+return default value d or raise KeyError if parameter d is
+None
+wwwitebooksinfo
+

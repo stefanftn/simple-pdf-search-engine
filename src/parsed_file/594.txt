@@ -1,0 +1,44 @@
+127 Selection
+573
+1273
+Analyzing Randomized QuickSelect
+Showing that randomized quickselect runs in On time requires a simple prob
+abilistic argument The argument is based on the linearity of expectation which
+states that if X and Y are random variables and c is a number then
+EX Y  EXEY
+and
+EcX  cEX
+where we use EZ to denote the expected value of the expression Z
+Let tn be the running time of randomized quickselect on a sequence of size n
+Since this algorithm depends on random events its running time tn is a random
+variable We want to bound Etn the expected value of tn Say that a recursive
+invocation of our algorithm is good if it partitions S so that the size of each of L
+and G is at most 3n4 Clearly a recursive call is good with probability at least 12
+Let gn denote the number of consecutive recursive calls we make including the
+present one before we get a good one Then we can characterize tn using the
+following recurrence equation
+tn bngnt3n4
+where b 1 is a constant Applying the linearity of expectation for n  1 we get
+E tn E bngnt3n4  bnE gn E t3n4
+Since a recursive call is good with probability at least 12 and whether a recursive
+call is good or not is independent of its parent call being good the expected value
+of gn is at most the expected number of times we must ip a fair coin before it
+comes up heads That is Egn 2 Thus if we let Tn be shorthand for
+Etn then we can write the case for n  1 as
+Tn T3n42bn
+To convert this relation into a closed form let us iteratively apply this inequality
+assuming n is large So for example after two applications
+Tn T342n2b34n2bn
+At this point we should see that the general case is
+Tn 2bn
+log43 n
+
+i0
+34i
+In other words the expected running time is at most 2bn times a geometric sum
+whose base is a positive number less than 1 Thus by Proposition 35 Tn is On
+Proposition 127 The expected running time of randomized quickselect on a
+sequence S of size n is On assuming two elements of S can be compared in O1
+time
+wwwitebooksinfo
+

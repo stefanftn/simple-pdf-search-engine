@@ -1,0 +1,46 @@
+101 Maps and Dictionaries
+407
+1014
+Our MapBase Class
+We will be providing many different implementations of the map ADT in the re
+mainder of this chapter and next using a variety of data structures demonstrating a
+tradeoff of advantages and disadvantages Figure 102 provides a preview of those
+classes
+The MutableMapping abstract base class from Pythons collections module
+and discussed in the preceding pages is a valuable tool when implementing a map
+However in the interest of greater code reuse we dene our own MapBase class
+which is itself a subclass of the MutableMapping class Our MapBase class pro
+vides additional support for the composition design pattern This is a technique
+we introduced when implementing a priority queue see Section 921 in order to
+group a keyvalue pair as a single instance for internal use
+More formally our MapBase class is dened in Code Fragment 102 extend
+ing the existing MutableMapping abstract base class so that we inherit the many
+useful concrete methods that class provides We then dene a nonpublic nested
+Item class whose instances are able to store both a key and value This nested
+class is reasonably similar in design to the Item class that was dened within our
+PriorityQueueBase class in Section 921 except that for a map we provide sup
+port for both equality tests and comparisons both of which rely on the items key
+The notion of equality is necessary for all of our map implementations as a way to
+determine whether a key given as a parameter is equivalent to one that is already
+stored in the map The notion of comparisons between keys using the  operator
+will become relevant when we later introduce a sorted map ADT Section 103
+ProbeHashMap
+MutableMapping
+Section 1014
+MapBase
+Section 1031
+SortedTableMap
+Chapter 11
+TreeMap
+Section 1024
+HashMapBase
+Section 1024
+ChainHashMap
+Section 1024
+collections module
+Section 1015
+UnsortedTableMap
+additional subclasses
+Figure 102 Our hierarchy of map types with references to where they are dened
+wwwitebooksinfo
+

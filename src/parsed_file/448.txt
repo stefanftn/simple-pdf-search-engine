@@ -1,0 +1,44 @@
+103 Sorted Maps
+427
+103
+Sorted Maps
+The traditional map ADT allows a user to look up the value associated with a given
+key but the search for that key is a form known as an exact search
+For example computer systems often maintain information about events that
+have occurred such as nancial transactions organizing such events based upon
+what are known as time stamps If we can assume that time stamps are unique
+for a particular system then we might organize a map with a time stamp serving
+as the key and a record about the event that occurred at that time as the value A
+particular time stamp could serve as a reference ID for an event in which case we
+can quickly retrieve information about that event from the map However the map
+ADT does not provide any way to get a list of all events ordered by the time at
+which they occur or to search for which event occurred closest to a particular time
+In fact the fast performance of hashbased implementations of the map ADT relies
+on the intentionally scattering of keys that may seem very near to each other in
+the original domain so that they are more uniformly distributed in a hash table
+In this section we introduce an extension known as the sorted map ADT that
+includes all behaviors of the standard map plus the following
+Mnd min Return the keyvalue pair with minimum key
+or None if map is empty
+Mnd max Return the keyvalue pair with maximum key
+or None if map is empty
+Mnd ltk Return the keyvalue pair with the greatest key that
+is strictly less than k or None if no such item exists
+Mnd lek Return the keyvalue pair with the greatest key that
+is less than or equal to k or None if no such item
+exists
+Mnd gtk Return the keyvalue pair with the least key that is
+strictly greater than k or None if no such item exists
+Mnd gek Return the keyvalue pair with the least key that is
+greater than or equal to k or None if no such item
+Mnd rangestart stop Iterate all keyvalue pairs with start  key  stop
+If start is None iteration begins with minimum key if
+stop is None iteration concludes with maximum key
+iterM Iterate all keys of the map according to their natural
+order from smallest to largest
+reversedM Iterate all keys of the map in reverse order in Python
+this is implemented with the
+reversed
+method
+wwwitebooksinfo
+

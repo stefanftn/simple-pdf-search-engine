@@ -1,0 +1,50 @@
+84 Tree Traversal Algorithms
+331
+843
+Inorder Traversal of a Binary Tree
+The standard preorder postorder and breadthrst traversals that were introduced
+for general trees can be directly applied to binary trees In this section we intro
+duce another common traversal algorithm specically for a binary tree
+During an inorder traversal we visit a position between the recursive traver
+sals of its left and right subtrees The inorder traversal of a binary tree T can be
+informally viewed as visiting the nodes of T from left to right Indeed for every
+position p the inorder traversal visits p after all the positions in the left subtree of
+p and before all the positions in the right subtree of p Pseudocode for the inorder
+traversal algorithm is given in Code Fragment 815 and an example of an inorder
+traversal is portrayed in Figure 818
+Algorithm inorderp
+if p has a left child lc then
+inorderlc
+recursively traverse the left subtree of p
+perform the visit action for position p
+if p has a right child rc then
+inorderrc
+recursively traverse the right subtree of p
+Code Fragment 815 Algorithm inorder for performing an inorder traversal of a
+subtree rooted at position p of a binary tree
+3
+1
+9
+5
+4
+7
+
+3
+2
+
+3
+
+
+
+
+6
+
+
+
+Figure 818 Inorder traversal of a binary tree
+The inorder traversal algorithm has several important applications When using
+a binary tree to represent an arithmetic expression as in Figure 818 the inorder
+traversal visits positions in a consistent order with the standard representation of
+the expression as in 313952 albeit without parentheses
+wwwitebooksinfo
+

@@ -1,0 +1,98 @@
+738
+Index
+abc module 60 93 306
+Abelson Hal 182
+abs function 29 75
+abstract base class 60 9395 306 317
+406
+abstract data type v 59
+deque 247248
+graph 620626
+map 402408
+partition 681684
+positional list 279281
+priority queue 364
+queue 240
+sorted map 427
+stack 230231
+tree 305306
+abstraction 5860
+ab tree 712714
+access frequency 286
+accessors 6
+activation record 23 151 703
+actual parameter 24
+acyclic graph 623
+adaptability 57 58
+adaptable priority queue 390395 666
+667
+AdaptableHeapPriorityQueue class
+392394 667
+adapter design pattern 231
+AdelsonVelskii Georgii 481 535
+adjacency list 627 630631
+adjacency map 627 632 634
+adjacency matrix 627 633
+ADT see abstract data type
+Aggarwal Alok 719
+Aho Alfred 254 298 535 618
+Ahuja Ravindra 696
+algorithm 110
+algorithm analysis 123136
+averagecase 114
+worstcase 114
+alias 5 12 101 189
+all function 29
+alphabet 583
+amortization 164 197200 234 237 246
+376 681684
+ancestor 302
+and operator 12
+any function 29
+arc 620
+arithmetic operators 13
+arithmetic progression 89 199200
+ArithmeticError 83 303
+array 9 183222 223 227
+compact 190 711
+dynamic 192201 246
+array module 191
+ArrayQueue class 242246 248 292
+306
+ASCII 721
+assignment statement 4 24
+chained 17
+extended 16
+simultaneous 45 91
+asymptotic notation 123127 136
+bigOh 123127
+bigOmega 127 197
+bigTheta 127
+AttributeError 33 100
+AVL tree 481488
+balance factor 531
+heightbalance property 481
+back edge 647 689
+backslash character 3
+BaezaYates Ricardo 535 580 618 719
+Bar
+uvka Otakar 693 696
+base class 82
+BaseException 83 303
+Bayer Rudolf 535 719
+Beazley David 55
+Bellman Richard 618
+Bentley Jon 182 400 580
+bestt algorithm 699
+BFS see breadthrst search
+biconnected graph 690
+bigOh notation 123127
+bigOmega notation 127 197
+bigTheta notation 127
+binary heap 370384
+binary recursion 174
+binary search 155156 162163
+428433 571
+binary search tree 332 460479
+wwwitebooksinfo
+

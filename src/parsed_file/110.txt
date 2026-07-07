@@ -1,0 +1,58 @@
+24 Inheritance
+89
+An Arithmetic Progression Class
+Our rst example of a specialized progression is an arithmetic progression While
+the default progression increases its value by one in each step an arithmetic pro
+gression adds a xed constant to one term of the progression to produce the next
+For example using an increment of 4 for an arithmetic progression that starts at 0
+results in the sequence 04812 
+Code Fragment 29 presents our implementation of an ArithmeticProgression
+class which relies on Progression as its base class The constructor for this new
+class accepts both an increment value and a starting value as parameters although
+default values for each are provided By our convention ArithmeticProgression4
+produces the sequence 04812  and ArithmeticProgression4 1 produces
+the sequence 15913 
+The body of the ArithmeticProgression constructor calls the super constructor
+to initialize the current data member to the desired start value Then it directly
+establishes the new increment data member for the arithmetic progression The
+only remaining detail in our implementation is to override the advance method so
+as to add the increment to the current value
+1
+class ArithmeticProgressionProgression
+ inherit from Progression
+2
+Iterator producing an arithmetic progression
+3
+4
+def
+init
+self increment1 start0
+5
+Create a new arithmetic progression
+6
+7
+increment
+the xed constant to add to each term default 1
+8
+start
+the rst term of the progression default 0
+9
+
+10
+super
+init
+start
+ initialize base class
+11
+self increment  increment
+12
+13
+def advanceself
+ override inherited version
+14
+Update current value by adding the xed increment
+15
+self current  self increment
+Code Fragment 29 A class that produces an arithmetic progression
+wwwitebooksinfo
+

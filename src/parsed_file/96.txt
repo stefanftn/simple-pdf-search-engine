@@ -1,0 +1,208 @@
+23 Class Denitions
+75
+Common Syntax
+Special Method Form
+a  b
+a
+add
+b
+alternatively b
+radd
+a
+a b
+a
+sub
+b
+alternatively b
+rsub
+a
+a
+b
+a
+mul
+b
+alternatively b
+rmul
+a
+a  b
+a
+truediv
+b
+alternatively b
+rtruediv
+a
+a  b
+a
+oordiv
+b
+alternatively b
+roordiv
+a
+a  b
+a
+mod
+b
+alternatively b
+rmod
+a
+a
+b
+a
+pow
+b
+alternatively b
+rpow
+a
+a  b
+a
+lshift
+b
+alternatively b
+rlshift
+a
+a  b
+a
+rshift
+b
+alternatively b
+rrshift
+a
+a  b
+a
+and
+b
+alternatively b
+rand
+a
+a  b
+a
+xor
+b
+alternatively b
+rxor
+a
+a  b
+a
+or
+b
+alternatively b
+ror
+a
+a  b
+a
+iadd
+b
+a  b
+a
+isub
+b
+a
+ b
+a
+imul
+b
+
+
+a
+a
+pos
+
+a
+a
+neg
+
+a
+a
+invert
+
+absa
+a
+abs
+
+a  b
+a
+lt
+b
+a  b
+a
+le
+b
+a  b
+a
+gt
+b
+a  b
+a
+ge
+b
+a  b
+a
+eq
+b
+a  b
+a
+ne
+b
+v in a
+a
+contains
+v
+ak
+a
+getitem
+k
+ak  v
+a
+setitem
+kv
+del ak
+a
+delitem
+k
+aarg1 arg2 
+a
+call
+arg1 arg2 
+lena
+a
+len
+
+hasha
+a
+hash
+
+itera
+a
+iter
+
+nexta
+a
+next
+
+boola
+a
+bool
+
+oata
+a
+oat
+
+inta
+a
+int
+
+repra
+a
+repr
+
+reverseda
+a
+reversed
+
+stra
+a
+str
+
+Table 21 Overloaded operations implemented with Pythons special methods
+wwwitebooksinfo
+

@@ -1,0 +1,102 @@
+Contents
+xiii
+4
+Recursion
+148
+41
+Illustrative Examples
+                      150
+411
+The Factorial Function
+                  150
+412
+Drawing an English Ruler                  152
+413
+Binary Search                        155
+414
+File Systems                         157
+42
+Analyzing Recursive Algorithms                 161
+43
+Recursion Run Amok                       165
+431
+Maximum Recursive Depth in Python
+          168
+44
+Further Examples of Recursion                  169
+441
+Linear Recursion                       169
+442
+Binary Recursion
+                     174
+443
+Multiple Recursion
+                    175
+45
+Designing Recursive Algorithms                 177
+46
+Eliminating Tail Recursion
+                   178
+47
+Exercises
+                             180
+5
+ArrayBased Sequences
+183
+51
+Pythons Sequence Types                     184
+52
+LowLevel Arrays                          185
+521
+Referential Arrays                      187
+522
+Compact Arrays in Python                 190
+53
+Dynamic Arrays and Amortization                192
+531
+Implementing a Dynamic Array               195
+532
+Amortized Analysis of Dynamic Arrays           197
+533
+Pythons List Class
+                    201
+54
+Eciency of Pythons Sequence Types             202
+541
+Pythons List and Tuple Classes
+             202
+542
+Pythons String Class                    208
+55
+Using ArrayBased Sequences                  210
+551
+Storing High Scores for a Game
+             210
+552
+Sorting a Sequence                     214
+553
+Simple Cryptography
+                   216
+56
+Multidimensional Data Sets
+                  219
+57
+Exercises
+                             224
+6
+Stacks Queues and Deques
+228
+61
+Stacks                                229
+611
+The Stack Abstract Data Type               230
+612
+Simple ArrayBased Stack Implementation         231
+613
+Reversing Data Using a Stack
+              235
+614
+Matching Parentheses and HTML Tags
+         236
+wwwitebooksinfo
+

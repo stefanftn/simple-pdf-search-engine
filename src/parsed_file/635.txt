@@ -1,0 +1,46 @@
+614
+Chapter 13 Text Processing
+Creativity
+C1315 Describe an example of a text T of length n and a pattern P of length
+m such that force the bruteforce patternmatching algorithm achieves a
+running time that is nm
+C1316 Adapt the bruteforce patternmatching algorithm in order to implement a
+function rnd bruteTP that returns the index at which the rightmost
+occurrence of pattern P within text T if any
+C1317 Redo the previous problem adapting the BoyerMoore patternmatching
+algorithm appropriately to implement a function rnd boyer mooreTP
+C1318 Redo Exercise C1316 adapting the KnuthMorrisPratt patternmatching
+algorithm appropriately to implement a function rnd kmpTP
+C1319 The count method of Pythons str class reports the maximum number of
+nonoverlapping occurrences of a pattern within a string For example the
+call
+abababa count aba  returns 2 not 3 Adapt the bruteforce
+patternmatching algorithm to implement a function count bruteTP
+with similar outcome
+C1320 Redo the previous problem adapting the BoyerMoore patternmatching
+algorithm in order to implement a function count boyer mooreTP
+C1321 Redo Exercise C1319 adapting the KnuthMorrisPratt patternmatching
+algorithm appropriately to implement a function count kmpTP
+C1322 Give a justication of why the compute kmp fail function Code Frag
+ment 134 runs in Om time on a pattern of length m
+C1323 Let T be a text of length n and let P be a pattern of length m Describe an
+Onmtime method for nding the longest prex of P that is a substring
+of T
+C1324 Say that a pattern P of length m is a circular substring of a text T of length
+n  m if P is a normal substring of T or if P is equal to the concatenation
+of a sufx of T and a prex of T that is if there is an index 0 k  m
+such that P  TnmknT 0k Give an Onmtime algorithm
+for determining whether P is a circular substring of T
+C1325 The KnuthMorrisPratt patternmatching algorithm can be modied to
+run faster on binary strings by redening the failure function as
+fk  the largest j  k such that P0 j 
+pj is a sufx of P1k 1
+where 
+pj denotes the complement of the jth bit of P Describe how to
+modify the KMP algorithm to be able to take advantage of this new failure
+function and also give a method for computing this failure function Show
+that this method makes at most n comparisons between the text and the
+pattern as opposed to the 2n comparisons needed by the standard KMP
+algorithm given in Section 1323
+wwwitebooksinfo
+

@@ -1,0 +1,44 @@
+86 Exercises
+353
+R811 Find the value of the arithmetic expression associated with each subtree
+of the binary tree of Figure 88
+R812 Draw an arithmetic expression tree that has four external nodes storing
+the numbers 1 5 6 and 7 with each number stored in a distinct external
+node but not necessarily in this order and has three internal nodes each
+storing an operator from the set  so that the value of the root
+is 21 The operators may return and act on fractions and an operator may
+be used more than once
+R813 Draw the binary tree representation of the following arithmetic expres
+sion 5221297218
+R814 Justify Table 82 summarizing the running time of the methods of a tree
+represented with a linked structure by providing for each method a de
+scription of its implementation and an analysis of its running time
+R815 The LinkedBinaryTree class provides only nonpublic versions of the up
+date methods discussed on page 319 Implement a simple subclass named
+MutableLinkedBinaryTree that provides public wrapper functions for each
+of the inherited nonpublic update methods
+R816 Let T be a binary tree with n nodes and let f be the level numbering
+function of the positions of T as given in Section 832
+a Show that for every position p of T fp 2n 2
+b Show an example of a binary tree with seven nodes that attains the
+above upper bound on fp for some position p
+R817 Show how to use the Euler tour traversal to compute the level number
+fp as dened in Section 832 of each position in a binary tree T
+R818 Let T be a binary tree with n positions that is realized with an array rep
+resentation A and let f be the level numbering function of the positions
+of T as given in Section 832 Give pseudocode descriptions of each of
+the methods root parent left right is leaf and is root
+R819 Our denition of the level numbering function fp as given in Sec
+tion 832 began with the root having number 0 Some authors prefer
+to use a level numbering gp in which the root is assigned number 1 be
+cause it simplies the arithmetic for nding neighboring positions Redo
+Exercise R818 but assuming that we use a level numbering gp in
+which the root is assigned number 1
+R820 Draw a binary tree T that simultaneously satises the following
+ Each internal node of T stores a single character
+ A preorder traversal of T yields EXAMFUN
+ An inorder traversal of T yields MAFXUEN
+R821 In what order are positions visited during a preorder traversal of the tree
+of Figure 88
+wwwitebooksinfo
+

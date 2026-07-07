@@ -1,0 +1,86 @@
+748
+Index
+total order 16
+toweroftwos 684
+Towers of Hanoi 181
+trailer sentinel 270
+transitive closure 643 651654
+transitive property 385 537
+tree 164 299361 623
+abstract data type 305306
+binary see binary tree
+binary search see binary search tree
+binary tree representation 356
+child node 301
+decision 311
+depth 308310
+edge 302
+expression 312 348351
+external node 302
+height 309310
+internal node 302
+leaf 302
+level 315
+linked structure 327
+multiway 502504
+node 301
+ordered 304
+parent node 301
+path 302
+redblack see redblack tree
+root node 301
+splay see splay tree
+traversal 164 328347
+breadthrst 330 335336
+Euler tour 341347
+inorder 331 335336 461 476
+postorder 329 335
+preorder 328 333334
+24 see 24 tree
+Tree class 303 306310
+triangulation 615
+trie 604612
+compressed 608
+trinode restructuring 476 484 515
+True 7 76
+true division 13
+tryexcept structure 3638
+Tsakalidis Athanasios 535
+tuple class 7 9 10 202203
+24 tree 502511
+type function 29 449
+TypeError 3335 72 415
+Ullman Jeffrey 254 298 535 719
+Unicode 10 217 583 721
+unionnd 679 681684
+unit testing 49 68
+unittest module 68
+unpacking a sequence 44
+UnsortedPriorityQueue class 366367
+UnsortedTableMap class 408409 424
+upheap bubbling 372
+update methods 6
+ValueError 8 33 83 206 303 305
+van Leeuwen Jan 696
+van Rossum Guido 2
+vars function 46
+Vector 7778
+vertex 620
+degree 621
+virtual memory 707
+Vishkin Uzi 361
+Vitter Jeffrey 147 458 719
+Warshall Stephen 696
+Wegner Peter 108 254
+while loop 20
+whitespace 3 722724
+Williams J W J 400
+Wood Derick 298
+worstt algorithm 699
+XML 237 582
+yield statement 4041 296 334
+Zelle John 55
+zeroindexing 14 219
+ZeroDivisionError 33 36 83 303
+wwwitebooksinfo
+

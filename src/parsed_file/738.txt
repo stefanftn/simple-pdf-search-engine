@@ -1,0 +1,38 @@
+155 Exercises
+717
+155
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R151 Julia just bought a new computer that uses 64bit integers to address mem
+ory cells Argue why Julia will never in her life be able to upgrade the
+main memory of her computer so that it is the maximumsize possible
+assuming that you have to have distinct atoms to represent different bits
+R152 Describe in detail algorithms for adding an item to or deleting an item
+from an ab tree
+R153 Suppose T is a multiway tree in which each internal node has at least ve
+and at most eight children For what values of a and b is T a valid ab
+tree
+R154 For what values of d is the tree T of the previous exercise an orderd
+Btree
+R155 Consider an initially empty memory cache consisting of four pages How
+many page misses does the LRU algorithm incur on the following page
+request sequence 2341251354123
+R156 Consider an initially empty memory cache consisting of four pages How
+many page misses does the FIFO algorithm incur on the following page
+request sequence 2341251354123
+R157 Consider an initially empty memory cache consisting of four pages What
+is the maximum number of page misses that the random algorithm incurs
+on the following page request sequence 2341251354123
+Show all of the random choices the algorithm made in this case
+R158 Draw the result of inserting into an initially empty order7 Btree entries
+with keys 44023501134627866229059257264773912
+in this order
+Creativity
+C159 Describe an efcient externalmemory algorithm for removing all the du
+plicate entries in an array list of size n
+C1510 Describe an externalmemory data structure to implement the stack ADT
+so that the total number of disk transfers needed to process a sequence of
+k push and pop operations is OkB
+wwwitebooksinfo
+

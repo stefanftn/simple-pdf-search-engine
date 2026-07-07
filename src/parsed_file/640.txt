@@ -1,0 +1,46 @@
+Chapter
+14
+Graph Algorithms
+Contents
+141 Graphs
+                            
+620
+1411 The Graph ADT                        626
+142 Data Structures for Graphs                  
+627
+1421 Edge List Structure                      628
+1422 Adjacency List Structure
+                  630
+1423 Adjacency Map Structure                   632
+1424 Adjacency Matrix Structure                  633
+1425 Python Implementation                    634
+143 Graph Traversals                        
+638
+1431 DepthFirst Search
+                     639
+1432 DFS Implementation and Extensions             644
+1433 BreadthFirst Search
+                    648
+144 Transitive Closure                       
+651
+145 Directed Acyclic Graphs                    
+655
+1451 Topological Ordering
+                    655
+146 Shortest Paths                         
+659
+1461 Weighted Graphs
+                      659
+1462 Dijkstras Algorithm                      661
+147 Minimum Spanning Trees                   
+670
+1471 PrimJarn
+k Algorithm
+                   672
+1472 Kruskals Algorithm                      676
+1473 Disjoint Partitions and UnionFind Structures        681
+148 Exercises
+                           
+686
+wwwitebooksinfo
+

@@ -1,0 +1,62 @@
+652
+Chapter 14 Graph Algorithms
+Proposition 1418 suggests a simple algorithm for computing the transitive clo
+sure of 
+G that is based on the series of rounds to compute each 
+Gk This algorithm
+is known as the FloydWarshall algorithm and its pseudocode is given in Code
+Fragment 149 We illustrate an example run of the FloydWarshall algorithm in
+Figure 1411
+Algorithm FloydWarshall
+G
+Input A directed graph 
+G with n vertices
+Output The transitive closure 
+Gof 
+G
+let v1v2 vn be an arbitrary numbering of the vertices of 
+G
+
+G0  
+G
+for k  1 to n do
+
+Gk  
+Gk1
+for all i j in 1 n with i  j and i j  k do
+if both edges vivk and vkvj are in 
+Gk1 then
+add edge vivj to 
+Gk if it is not already present
+return 
+Gn
+Code Fragment 149 Pseudocode for the FloydWarshall algorithm This algo
+rithm computes the transitive closure 
+Gof G by incrementally computing a series
+of directed graphs 
+G0 
+G1 
+Gn for k  1 n
+From this pseudocode we can easily analyze the running time of the Floyd
+Warshall algorithm assuming that the data structure representing G supports meth
+ods get edge and insert edge in O1 time The main loop is executed n times and
+the inner loop considers each of On2 pairs of vertices performing a constanttime
+computation for each one Thus the total running time of the FloydWarshall al
+gorithm is On3 From the description and analysis above we may immediately
+derive the following proposition
+Proposition 1419 Let 
+G be a directed graph with n vertices and let 
+G be repre
+sented by a data structure that supports lookup and update of adjacency information
+in O1 time Then the FloydWarshall algorithm computes the transitive closure
+
+Gof 
+G in On3 time
+Performance of the FloydWarshall Algorithm
+Asymptotically the On3 running time of the FloydWarshall algorithm is no bet
+ter than that achieved by repeatedly running DFS once from each vertex to com
+pute the reachability However the FloydWarshall algorithm matches the asymp
+totic bounds of the repeated DFS when a graph is dense or when a graph is sparse
+but represented as an adjacency matrix See Exercise R1412
+wwwitebooksinfo
+

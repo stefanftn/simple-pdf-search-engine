@@ -1,0 +1,57 @@
+132
+Chapter 3 Algorithm Analysis
+A QuadraticTime Algorithm
+Our rst algorithm for computing prex averages named prex average1 is shown
+in Code Fragment 32 It computes every element of A separately using an inner
+loop to compute the partial sum
+1
+def prex average1S
+2
+Return list such that for all j Aj equals average of S0  Sj
+3
+n  lenS
+4
+A  0
+n
+ create new list of n zeros
+5
+for j in rangen
+6
+total  0
+ begin computing S0    Sj
+7
+for i in rangej  1
+8
+total  Si
+9
+Aj  total  j1
+ record the average
+10
+return A
+Code Fragment 32 Algorithm prex average1
+In order to analyze the prex average1 algorithm we consider the various steps
+that are executed
+ The statement n  lenS executes in constant time as described at the
+beginning of Section 333
+ The statement A  0
+n causes the creation and initialization of a Python
+list with length n and with all entries equal to zero This uses a constant
+number of primitive operations per element and thus runs in On time
+ There are two nested for loops which are controlled respectively by coun
+ters j and i The body of the outer loop controlled by counter j is ex
+ecuted n times for j  0n 1 Therefore statements total  0 and
+Aj  total  j1 are executed n times each This implies that these two
+statements plus the management of counter j in the range contribute a num
+ber of primitive operations proportional to n that is On time
+ The body of the inner loop which is controlled by counter i is executed j1
+times depending on the current value of the outer loop counter j Thus state
+ment total  Si in the inner loop is executed 1 2 3   n times
+By recalling Proposition 33 we know that 123n  nn12
+which implies that the statement in the inner loop contributes On2 time
+A similar argument can be done for the primitive operations associated with
+maintaining counter i which also take On2 time
+The running time of implementation prex average1 is given by the sum of three
+terms The rst and the second terms are On and the third term is On2 By a
+simple application of Proposition 39 the running time of prex average1 is On2
+wwwitebooksinfo
+

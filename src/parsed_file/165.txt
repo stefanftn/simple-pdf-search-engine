@@ -1,0 +1,44 @@
+144
+Chapter 3 Algorithm Analysis
+R332 Given an nelement sequence S Algorithm D calls Algorithm E on each
+element Si Algorithm E runs in Oi time when it is called on element
+Si What is the worstcase running time of Algorithm D
+R333 Al and Bob are arguing about their algorithms Al claims his Onlogn
+time method is always faster than Bobs On2time method To settle the
+issue they perform a set of experiments To Als dismay they nd that if
+n  100 the On2time algorithm runs faster and only when n 100 is
+the Onlogntime one better Explain how this is possible
+R334 There is a wellknown city which will go nameless here whose inhabi
+tants have the reputation of enjoying a meal only if that meal is the best
+they have ever experienced in their life Otherwise they hate it Assum
+ing meal quality is distributed uniformly across a persons life describe
+the expected number of times inhabitants of this city are happy with their
+meals
+Creativity
+C335 Assuming it is possible to sort n numbers in Onlogn time show that it
+is possible to solve the threeway set disjointness problem in Onlogn
+time
+C336 Describe an efcient algorithm for nding the ten largest elements in a
+sequence of size n What is the running time of your algorithm
+C337 Give an example of a positive function fn such that fn is neither On
+nor n
+C338 Show that n
+i1 i2 is On3
+C339 Show that n
+i1 i2i  2 Hint Try to bound this sum term by term with
+a geometric progression
+C340 Show that logb fn is log fn if b  1 is a constant
+C341 Describe an algorithm for nding both the minimum and maximum of n
+numbers using fewer than 3n2 comparisons
+Hint First construct a
+group of candidate minimums and a group of candidate maximums
+C342 Bob built a Web site and gave the URL only to his n friends which he
+numbered from 1 to n He told friend number i that heshe can visit the
+Web site at most i times Now Bob has a counter C keeping track of the
+total number of visits to the site but not the identities of who visits What
+is the minimum value for C such that Bob can know that one of his friends
+has visited hisher maximum allowed number of times
+C343 Draw a visual justication of Proposition 33 analogous to that of Fig
+ure 33b for the case when n is odd
+wwwitebooksinfo
+

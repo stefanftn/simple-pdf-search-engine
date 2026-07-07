@@ -1,0 +1,48 @@
+106
+Chapter 2 ObjectOriented Programming
+C227 In Section 235 we note that our version of the Range class has im
+plicit support for iteration due to its explicit support of both
+len
+and
+getitem
+ The class also receives implicit support of the Boolean
+test k in r for Range r This test is evaluated based on a forward itera
+tion through the range as evidenced by the relative quickness of the test
+2 in Range10000000 versus 9999999 in Range10000000 Provide a
+more efcient implementation of the
+contains
+method to determine
+whether a particular value lies within a given range The running time of
+your method should be independent of the length of the range
+C228 The PredatoryCreditCard class of Section 241 provides a process month
+method that models the completion of a monthly cycle Modify the class
+so that once a customer has made ten calls to charge in the current month
+each additional call to that function results in an additional 1 surcharge
+C229 Modify the PredatoryCreditCard class from Section 241 so that a cus
+tomer is assigned a minimum monthly payment as a percentage of the
+balance and so that a late fee is assessed if the customer does not subse
+quently pay that minimum amount before the next monthly cycle
+C230 At the close of Section 241 we suggest a model in which the CreditCard
+class supports a nonpublic method
+set balanceb that could be used
+by subclasses to affect a change to the balance without directly accessing
+the
+balance data member Implement such a model revising both the
+CreditCard and PredatoryCreditCard classes accordingly
+C231 Write a Python class that extends the Progression class so that each value
+in the progression is the absolute value of the difference between the pre
+vious two values You should include a constructor that accepts a pair of
+numbers as the rst two values using 2 and 200 as the defaults
+C232 Write a Python class that extends the Progression class so that each value
+in the progression is the square root of the previous value Note that
+you can no longer represent each value with an integer Your construc
+tor should accept an optional parameter specifying the start value using
+65536 as a default
+Projects
+P233 Write a Python program that inputs a polynomial in standard algebraic
+notation and outputs the rst derivative of that polynomial
+P234 Write a Python program that inputs a document and then outputs a bar
+chart plot of the frequencies of each alphabet character that appears in
+that document
+wwwitebooksinfo
+

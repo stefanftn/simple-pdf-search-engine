@@ -1,0 +1,38 @@
+122 MergeSort
+545
+A mergesort tree T as portrayed in Figures 122 through 124 can guide our
+analysis Consider a recursive call associated with a node v of the mergesort tree T
+The divide step at node v is straightforward this step runs in time proportional to
+the size of the sequence for v based on the use of slicing to create copies of the two
+list halves We have already observed that the merging step also takes time that is
+linear in the size of the merged sequence If we let i denote the depth of node v
+the time spent at node v is On2i since the size of the sequence handled by the
+recursive call associated with v is equal to n2i
+Looking at the tree T more globally as shown in Figure 126 we see that given
+our denition of time spent at a node the running time of mergesort is equal to
+the sum of the times spent at the nodes of T Observe that T has exactly 2i nodes at
+depth i This simple observation has an important consequence for it implies that
+the overall time spent at all the nodes of T at depth i is O2i n2i which is On
+By Proposition 121 the height of T is logn Thus since the time spent at each
+of the logn1 levels of T is On we have the following result
+Proposition 122 Algorithm mergesort sorts a sequence S of size n in Onlogn
+time assuming two elements of S can be compared in O1 time
+Height
+Time per level
+Total time Onlogn
+On
+On
+Ologn
+On
+n
+n2
+n4
+n4
+n4
+n4
+n2
+Figure 126 A visual analysis of the running time of mergesort Each node rep
+resents the time spent in a particular recursive call labeled with the size of its
+subproblem
+wwwitebooksinfo
+

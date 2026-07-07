@@ -1,0 +1,54 @@
+542
+Chapter 12 Sorting and Selection
+24
+17
+31
+96
+50
+85
+63
+45
+17
+31
+50
+96
+85
+63
+45
+24
+m
+n
+63
+85
+96
+50
+17
+24
+31
+45
+45
+31
+24
+17
+50
+63
+85
+96
+o
+p
+Figure 124 Visualization of an execution of mergesort continued from Fig
+ure 123 Several invocations are omitted between m and n Note the merging
+of two halves performed in step p
+Proposition 121 The mergesort tree associated with an execution of merge
+sort on a sequence of size n has height logn
+We leave the justication of Proposition 121 as a simple exercise R121 We
+will use this proposition to analyze the running time of the mergesort algorithm
+Having given an overview of mergesort and an illustration of how it works
+let us consider each of the steps of this divideandconquer algorithm in more de
+tail Dividing a sequence of size n involves separating it at the element with index
+n2 and recursive calls can be started by passing these smaller sequences as pa
+rameters The difcult step is combining the two sorted sequences into a single
+sorted sequence Thus before we present our analysis of mergesort we need to
+say more about how this is done
+wwwitebooksinfo
+

@@ -1,0 +1,81 @@
+470
+Chapter 11 Search Trees
+40
+def rstself
+41
+Return the rst Position in the tree or None if empty
+42
+return self subtree rst positionselfroot if lenself  0 else None
+43
+44
+def lastself
+45
+Return the last Position in the tree or None if empty
+46
+return self subtree last positionselfroot if lenself  0 else None
+47
+48
+def beforeself p
+49
+Return the Position just before p in the natural order
+50
+51
+Return None if p is the rst position
+52
+
+53
+self validatep
+ inherited from LinkedBinaryTree
+54
+if selfleftp
+55
+return self subtree last positionselfleftp
+56
+else
+57
+ walk upward
+58
+walk  p
+59
+above  selfparentwalk
+60
+while above is not None and walk  selfleftabove
+61
+walk  above
+62
+above  selfparentwalk
+63
+return above
+64
+65
+def afterself p
+66
+Return the Position just after p in the natural order
+67
+68
+Return None if p is the last position
+69
+
+70
+ symmetric to beforep
+71
+72
+def nd positionself k
+73
+Return position with key k or else neighbor or None if empty
+74
+if selfis empty
+75
+return None
+76
+else
+77
+p  self subtree searchselfroot k
+78
+self rebalance accessp
+ hook for balanced tree subclasses
+79
+return p
+Code Fragment 115 Navigational methods of the TreeMap class
+wwwitebooksinfo
+

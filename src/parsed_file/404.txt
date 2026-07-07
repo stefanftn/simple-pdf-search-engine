@@ -1,0 +1,63 @@
+93 Heaps
+383
+Asymptotic Analysis of BottomUp Heap Construction
+Bottomup heap construction is asymptotically faster than incrementally inserting
+n keys into an initially empty heap Intuitively we are performing a single down
+heap operation at each position in the tree rather than a single upheap operation
+from each Since more nodes are closer to the bottom of a tree than the top the
+sum of the downward paths is linear as shown in the following proposition
+Proposition 93 Bottomup construction of a heap with n entries takes On
+time assuming two keys can be compared in O1 time
+Justication
+The primary cost of the construction is due to the downheap
+steps performed at each nonleaf position Let v denote the path of T from nonleaf
+node v to its inorder successor leaf that is the path that starts at v goes to the
+right child of v and then goes down leftward until it reaches a leaf Although
+v is not necessarily the path followed by the downheap bubbling step from v
+the length vits number of edges is proportional to the height of the subtree
+rooted at v and thus a bound on the complexity of the downheap operation at v
+We can bound the total running time of the bottomup heap construction algorithm
+based on the sum of the sizes of paths v v For intuition Figure 96 illustrates
+the justication visually marking each edge with the label of the nonleaf node v
+whose path v contains that edge
+We claim that the paths v for all nonleaf v are edgedisjoint and thus the sum
+of the path lengths is bounded by the number of total edges in the tree hence On
+To show this we consider what we term rightleaning and leftleaning edges
+ie those going from a parent to a right respectively left child A particular right
+leaning edge e can only be part of the path v for node v that is the parent in the
+relationship represented by e Leftleaning edges can be partitioned by considering
+the leaf that is reached if continuing down leftward until reaching a leaf Each
+nonleaf node only uses leftleaning edges in the group leading to that nonleaf nodes
+inorder successor Since each nonleaf node must have a different inorder successor
+no two such paths can contain the same leftleaning edge We conclude that the
+bottomup construction of heap T takes On time
+15
+6
+4
+16
+5
+25
+14
+12
+11
+8
+23
+20
+17
+7
+9
+15
+7
+17
+5
+4
+6
+5
+4
+6
+4
+9
+Figure 96 Visual justication of the linear running time of bottomup heap con
+struction Each edge e is labeled with a node v for which v contains e if any
+wwwitebooksinfo
+

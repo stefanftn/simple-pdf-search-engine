@@ -1,0 +1,55 @@
+482
+Chapter 11 Search Trees
+An immediate consequence of the heightbalance property is that a subtree of an
+AVL tree is itself an AVL tree The heightbalance property has also the important
+consequence of keeping the height small as shown in the following proposition
+Proposition 112 The height of an AVL tree storing n entries is Ologn
+Justication
+Instead of trying to nd an upper bound on the height of an AVL
+tree directly it turns out to be easier to work on the inverse problem of nding a
+lower bound on the minimum number of nodes nh of an AVL tree with height h
+We will show that nh grows at least exponentially From this it will be an easy
+step to derive that the height of an AVL tree storing n entries is Ologn
+We begin by noting that n1  1 and n2  2 because an AVL tree of height
+1 must have exactly one node and an AVL tree of height 2 must have at least two
+nodes Now an AVL tree with the minimum number of nodes having height h for
+h 3 is such that both its subtrees are AVL trees with the minimum number of
+nodes one with height h1 and the other with height h2 Taking the root into
+account we obtain the following formula that relates nh to nh1 and nh2
+for h 3
+nh  1nh1nh2
+111
+At this point the reader familiar with the properties of Fibonacci progressions Sec
+tion 18 and Exercise C349 will already see that nh is a function exponential
+in h To formalize that observation we proceed as follows
+Formula 111 implies that nh is a strictly increasing function of h Thus we
+know that nh1  nh2 Replacing nh1 with nh2 in Formula 111
+and dropping the 1 we get for h 3
+nh  2nh2
+112
+Formula 112 indicates that nh at least doubles each time h increases by 2 which
+intuitively means that nh grows exponentially To show this fact in a formal way
+we apply Formula 112 repeatedly yielding the following series of inequalities
+nh
+
+2nh2
+
+4nh4
+
+8nh6
+
+
+
+
+2i nh2i
+113
+That is nh  2inh2i for any integer i such that h2i 1 Since we already
+know the values of n1 and n2 we pick i so that h2i is equal to either 1 or 2
+That is we pick
+i 
+h
+2
+
+1
+wwwitebooksinfo
+

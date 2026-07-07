@@ -1,0 +1,224 @@
+600
+Chapter 13 Text Processing
+then we can move to the larger of L jk1 and L j1k We continue this process until
+reaching some L jk  0 for example if j or k is 0 as a boundary case A Python
+implementation of this strategy is given in Code Fragment 137 This function con
+structs a longest common subsequence in Onm additional time since each pass
+of the while loop decrements either j or k or both An illustration of the algorithm
+for computing the longest common subsequence is given in Figure 138
+1
+def LCS solutionX Y L
+2
+Return the longest common substring of X and Y given LCS table L
+3
+solution   
+4
+jk  lenX lenY
+5
+while Ljk  0
+ common characters remain
+6
+if Xj1  Yk1
+7
+solutionappendXj1
+8
+j  1
+9
+k  1
+10
+elif Lj1k  Ljk1
+11
+j 1
+12
+else
+13
+k  1
+14
+return
+joinreversedsolution
+ return lefttoright version
+Code Fragment 137 Reconstructing the longest common subsequence
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+0
+0
+1
+1
+2
+2
+2
+2
+2
+2
+2
+2
+2
+0
+0
+1
+1
+2
+2
+2
+3
+3
+3
+3
+3
+3
+0
+1
+1
+1
+2
+2
+2
+3
+3
+3
+3
+3
+3
+0
+1
+1
+1
+2
+2
+2
+3
+3
+3
+3
+3
+3
+0
+1
+1
+1
+2
+2
+2
+3
+4
+4
+4
+4
+4
+0
+1
+1
+2
+2
+3
+3
+3
+4
+4
+5
+5
+5
+0
+1
+1
+2
+3
+3
+4
+5
+5
+5
+5
+5
+6
+0
+1
+1
+2
+3
+4
+0
+5
+5
+5
+6
+6
+6
+0
+1
+1
+2
+2
+3
+4
+4
+4
+4
+5
+5
+6
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+4
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10 11 12
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+6 7 8 9 10 11
+G T T C C T A A T A
+C
+A T A A T T G
+G
+A
+G
+A
+Y 
+0 1 2 3 4 5 6 7 8 9
+0
+X 
+1 2 3 4 5
+Figure 138 Illustration of the algorithm for constructing a longest common subse
+quence from the array L A diagonal step on the highlighted path represents the use
+of a common character with that characters respective indices in the sequences
+highlighted in the margins
+wwwitebooksinfo
+

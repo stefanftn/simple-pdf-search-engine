@@ -1,0 +1,42 @@
+532
+Chapter 11 Search Trees
+C1144 If the approach described in the previous problem were implemented as
+part of the TreeMap class what additional modications if any would
+be necessary to a subclass such as AVLTreeMap in order to maintain the
+efciency
+C1145 For a standard binary search tree Table 111 claims Ohtime perfor
+mance for the deletep method Explain why deletep would run in
+O1 time if given a solution to Exercise C1143
+C1146 Describe a modication to the binary search tree data structure that would
+support the following two indexbased operations for a sorted map in Oh
+time where h is the height of the tree
+at indexi Return the position p of the item at index i of a sorted map
+index ofp Return the index i of the item at position p of a sorted map
+C1147 Draw a splay tree T1 together with the sequence of updates that produced
+it and a redblack tree T2 on the same set of ten entries such that a
+preorder traversal of T1 would be the same as a preorder traversal of T2
+C1148 Show that the nodes that become temporarily unbalanced in an AVL tree
+during an insertion may be nonconsecutive on the path from the newly
+inserted node to the root
+C1149 Show that at most one node in an AVL tree becomes temporarily un
+balanced after the immediate deletion of a node as part of the standard
+delitem
+map operation
+C1150 Let T and U be 24 trees storing n and m entries respectively such
+that all the entries in T have keys less than the keys of all the entries in
+U Describe an Olognlogmtime method for joining T and U into a
+single tree that stores all the entries in T and U
+C1151 Repeat the previous problem for redblack trees T and U
+C1152 Justify Proposition 117
+C1153 The Boolean indicator used to mark nodes in a redblack tree as being
+red or black is not strictly needed when we have distinct keys De
+scribe a scheme for implementing a redblack tree without adding any
+extra space to standard binary search tree nodes
+C1154 Let T be a redblack tree storing n entries and let k be the key of an entry
+in T Show how to construct from T in Ologn time two redblack trees
+T  and T  such that T  contains all the keys of T less than k and T 
+contains all the keys of T greater than k This operation destroys T
+C1155 Show that the nodes of any AVL tree T can be colored red and black
+so that T becomes a redblack tree
+wwwitebooksinfo
+

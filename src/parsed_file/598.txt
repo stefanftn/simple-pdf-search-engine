@@ -1,0 +1,44 @@
+128 Exercises
+577
+C1233 Our highlevel description of quicksort describes partitioning the ele
+ments into three sets L E and G having keys less than equal to or
+greater than the pivot respectively However our inplace quicksort im
+plementation of Code Fragment 126 does not gather all elements equal
+to the pivot into a set E An alternative strategy for an inplace three
+way partition is as follows Loop through the elements from left to right
+maintaining indices i j and k and the invariant that all elements of slice
+S0i are strictly less than the pivot all elements of slice Sij are equal
+to the pivot and all elements of slice Sjk are strictly greater than the
+pivot elements of Skn are yet unclassied In each pass of the loop
+classify one additional element performing a constant number of swaps
+as needed Implement an inplace quicksort using this strategy
+C1234 Suppose we are given an nelement sequence S such that each element in S
+represents a different vote for president where each vote is given as an in
+teger representing a particular candidate yet the integers may be arbitrar
+ily large even if the number of candidates is not Design an Onlogn
+time algorithm to see who wins the election S represents assuming the
+candidate with the most votes wins
+C1235 Consider the voting problem from Exercise C1234 but now suppose that
+we know the number k  n of candidates running even though the integer
+IDs for those candidates can be arbitrarily large Describe an Onlogk
+time algorithm for determining who wins the election
+C1236 Consider the voting problem from Exercise C1234 but now suppose the
+integers 1 to k are used to identify k  n candidates Design an Ontime
+algorithm to determine who wins the election
+C1237 Show that any comparisonbased sorting algorithm can be made to be
+stable without affecting its asymptotic running time
+C1238 Suppose we are given two sequences A and B of n elements possibly
+containing duplicates on which a total order relation is dened Describe
+an efcient algorithm for determining if A and B contain the same set of
+elements What is the running time of this method
+C1239 Given an array A of n integers in the range 0n2 1 describe a simple
+method for sorting A in On time
+C1240 Let S1S2Sk be k different sequences whose elements have integer
+keys in the range 0N 1 for some parameter N 2 Describe an algo
+rithm that produces k respective sorted sequences in OnN time were
+n denotes the sum of the sizes of those sequences
+C1241 Given a sequence S of n elements on which a total order relation is de
+ned describe an efcient method for determining whether there are two
+equal elements in S What is the running time of your method
+wwwitebooksinfo
+

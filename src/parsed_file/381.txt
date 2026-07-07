@@ -1,0 +1,110 @@
+360
+Chapter 8 Trees
+A
+B
+C
+D
+E
+F
+D
+E
+F
+B
+C
+A
+a
+b
+Figure 825 a Slicing oor plan b slicing tree associated with the oor plan
+of the basic rectangles Namely this problem requires the assignment of
+values hp and wp to each position p of the slicing tree such that
+wp 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+w
+if p is a leaf whose basic rectangle has
+minimum width w
+maxwwr
+if p is an internal position associated with
+a horizontal cut with left child and right
+child r
+wwr
+if p is an internal position associated with
+a vertical cut with left child and right
+child r
+hp 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h
+if p is a leaf node whose basic rectangle
+has minimum height h
+hhr
+if p is an internal position associated with
+a horizontal cut with left child and right
+child r
+maxhhr
+if p is an internal position associated with
+a vertical cut with left child and right
+child r
+Design a data structure for slicing oor plans that supports the operations
+ Create a oor plan consisting of a single basic rectangle
+ Decompose a basic rectangle by means of a horizontal cut
+ Decompose a basic rectangle by means of a vertical cut
+ Assign minimum height and width to a basic rectangle
+ Draw the slicing tree associated with the oor plan
+ Compact and draw the oor plan
+wwwitebooksinfo
+

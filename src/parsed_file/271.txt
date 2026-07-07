@@ -1,0 +1,43 @@
+250
+Chapter 6 Stacks Queues and Deques
+64
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R61 What values are returned during the following series of stack operations if
+executed upon an initially empty stack push5 push3 pop push2
+push8 pop pop push9 push1 pop push7 push6 pop
+pop push4 pop pop
+R62 Suppose an initially empty stack S has executed a total of 25 push opera
+tions 12 top operations and 10 pop operations 3 of which raised Empty
+errors that were caught and ignored What is the current size of S
+R63 Implement a function with signature transferS T that transfers all ele
+ments from stack S onto stack T so that the element that starts at the top
+of S is the rst to be inserted onto T and the element at the bottom of S
+ends up at the top of T
+R64 Give a recursive method for removing all the elements from a stack
+R65 Implement a function that reverses a list of elements by pushing them onto
+a stack in one order and writing them back to the list in reversed order
+R66 Give a precise and complete denition of the concept of matching for
+grouping symbols in an arithmetic expression Your denition may be
+recursive
+R67 What values are returned during the following sequence of queue opera
+tions if executed on an initially empty queue enqueue5 enqueue3
+dequeue enqueue2 enqueue8 dequeue dequeue enqueue9
+enqueue1 dequeue enqueue7 enqueue6 dequeue dequeue
+enqueue4 dequeue dequeue
+R68 Suppose an initially empty queue Q has executed a total of 32 enqueue
+operations 10 rst operations and 15 dequeue operations 5 of which
+raised Empty errors that were caught and ignored What is the current
+size of Q
+R69 Had the queue of the previous problem been an instance of ArrayQueue
+that used an initial array of capacity 30 and had its size never been greater
+than 30 what would be the nal value of the front instance variable
+R610 Consider what happens if the loop in the ArrayQueue resize method at
+lines 5355 of Code Fragment 67 had been implemented as
+for k in rangeself size
+self datak  oldk
+ rather than oldwalk
+Give a clear explanation of what could go wrong
+wwwitebooksinfo
+

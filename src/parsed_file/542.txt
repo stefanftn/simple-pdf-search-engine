@@ -1,0 +1,48 @@
+116 RedBlack Trees
+521
+Case 2 Node y Is Black and Both Children of y Are Black or None
+Resolving this case corresponds to a fusion operation in the corresponding
+24 tree T  as y must represent a 2node We do a recoloring we color
+y red and if z is red we color it black See Figure 1139 This does not
+introduce any red violation because y does not have a red child
+In the case that z was originally red and thus the parent in the corresponding
+24 tree is a 3node or 4node this recoloring resolves the decit See
+Figure 1139a The path leading to Tlight includes one additional black node
+in the result while the recoloring did not affect the number of black nodes
+on the path to the subtrees of Theavy
+In the case that z was originally black and thus the parent in the correspond
+ing 24 tree is a 2node the recoloring has not increased the number of
+black nodes on the path to Tlight in fact it has reduced the number of black
+nodes on the path to Theavy See Figure 1139b After this step the two chil
+dren of z will have the same black height However the entire tree rooted at
+z has become decient thereby propogating the problem higher in the tree
+we must repeat consideration of all three cases at the parent of z as a remedy
+z
+y
+Theavy
+Tlight
+z
+y
+30
+20
+30
+20
+a
+z
+Tlight
+y
+y
+Theavy
+Tlight
+z
+30
+20
+20
+30
+b
+Figure 1139 Resolving a black decit in Tlight by a recoloring operation a when
+z is originally red reversing the colors of y and z resolves the black decit in Tlight
+ending the process b when z is originally black recoloring y causes the entire
+subtree of z to have a black decit requiring a cascading remedy
+wwwitebooksinfo
+

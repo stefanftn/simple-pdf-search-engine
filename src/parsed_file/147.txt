@@ -1,0 +1,43 @@
+126
+Chapter 3 Algorithm Analysis
+Thus the highestdegree term in a polynomial is the term that determines the
+asymptotic growth rate of that polynomial We consider some additional properties
+of the bigOh notation in the exercises Let us consider some further examples here
+focusing on combinations of the seven fundamental functions used in algorithm
+design We rely on the mathematical fact that logn n for n 1
+Example 310 5n2 3nlogn2n5 is On2
+Justication
+5n2 3nlogn2n5 5325n2  cn2 for c  15 when
+n n0  1
+Example 311 20n3 10nlogn5 is On3
+Justication
+20n3 10nlogn5 35n3 for n 1
+Example 312 3logn2 is Ologn
+Justication
+3logn 2 5logn for n 2 Note that logn is zero for n  1
+That is why we use n n0  2 in this case
+Example 313 2n2 is O2n
+Justication
+2n2  2n 22  42n hence we can take c  4 and n0  1 in this
+case
+Example 314 2n100logn is On
+Justication
+2n100logn 102n for n n0  1 hence we can take c  102
+in this case
+Characterizing Functions in Simplest Terms
+In general we should use the bigOh notation to characterize a function as closely
+as possible While it is true that the function fn  4n3  3n2 is On5 or even
+On4 it is more accurate to say that fn is On3 Consider by way of analogy
+a scenario where a hungry traveler driving along a long country road happens upon
+a local farmer walking home from a market If the traveler asks the farmer how
+much longer he must drive before he can nd some food it may be truthful for the
+farmer to say certainly no longer than 12 hours but it is much more accurate
+and helpful for him to say you can nd a market just a few minutes drive up this
+road Thus even with the bigOh notation we should strive as much as possible
+to tell the whole truth
+It is also considered poor taste to include constant factors and lowerorder terms
+in the bigOh notation For example it is not fashionable to say that the function
+2n2 is O4n2  6nlogn although this is completely correct We should strive
+instead to describe the function in the bigOh in simplest terms
+wwwitebooksinfo
+

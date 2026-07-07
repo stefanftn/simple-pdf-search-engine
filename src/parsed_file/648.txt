@@ -1,0 +1,90 @@
+142 Data Structures for Graphs
+627
+142
+Data Structures for Graphs
+In this section we introduce four data structures for representing a graph In each
+representation we maintain a collection to store the vertices of a graph However
+the four representations differ greatly in the way they organize the edges
+ In an edge list we maintain an unordered list of all edges This minimally
+sufces but there is no efcient way to locate a particular edge uv or the
+set of all edges incident to a vertex v
+ In an adjacency list we maintain for each vertex a separate list containing
+those edges that are incident to the vertex The complete set of edges can
+be determined by taking the union of the smaller sets while the organization
+allows us to more efciently nd all edges incident to a given vertex
+ An adjacency map is very similar to an adjacency list but the secondary
+container of all edges incident to a vertex is organized as a map rather than
+as a list with the adjacent vertex serving as a key This allows for access to
+a specic edge uv in O1 expected time
+ An adjacency matrix provides worstcase O1 access to a specic edge
+uv by maintaining an n  n matrix for a graph with n vertices Each
+entry is dedicated to storing a reference to the edge uv for a particular pair
+of vertices u and v if no such edge exists the entry will be None
+A summary of the performance of these structures is given in Table 141 We
+give further explanation of the structures in the remainder of this section
+Operation
+Edge List
+Adj List
+Adj Map
+Adj Matrix
+vertex count
+O1
+O1
+O1
+O1
+edge count
+O1
+O1
+O1
+O1
+vertices
+On
+On
+On
+On
+edges
+Om
+Om
+Om
+Om
+get edgeuv
+Om
+Omindudv
+O1 exp
+O1
+degreev
+Om
+O1
+O1
+On
+incident edgesv
+Om
+Odv
+Odv
+On
+insert vertexx
+O1
+O1
+O1
+On2
+remove vertexv
+Om
+Odv
+Odv
+On2
+insert edgeuvx
+O1
+O1
+O1 exp
+O1
+remove edgee
+O1
+O1
+O1 exp
+O1
+Table 141 A summary of the running times for the methods of the graph ADT us
+ing the graph representations discussed in this section We let n denote the number
+of vertices m the number of edges and dv the degree of vertex v Note that the
+adjacency matrix uses On2 space while all other structures use Onm space
+wwwitebooksinfo
+

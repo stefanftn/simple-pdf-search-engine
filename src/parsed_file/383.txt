@@ -1,0 +1,60 @@
+Chapter
+9
+Priority Queues
+Contents
+91
+The Priority Queue Abstract Data Type           
+363
+911
+Priorities                            363
+912
+The Priority Queue ADT                   364
+92
+Implementing a Priority Queue                
+365
+921
+The Composition Design Pattern               365
+922
+Implementation with an Unsorted List            366
+923
+Implementation with a Sorted List              368
+93
+Heaps                              
+370
+931
+The Heap Data Structure                   370
+932
+Implementing a Priority Queue with a Heap         372
+933
+ArrayBased Representation of a Complete Binary Tree   376
+934
+Python Heap Implementation                 376
+935
+Analysis of a HeapBased Priority Queue           379
+936
+BottomUp Heap Construction 
+             380
+937
+Pythons heapq Module                    384
+94
+Sorting with a Priority Queue                 
+385
+941
+SelectionSort and InsertionSort               386
+942
+HeapSort                           388
+95
+Adaptable Priority Queues
+                 
+390
+951
+Locators                            390
+952
+Implementing an Adaptable Priority Queue
+        391
+96
+Exercises
+                           
+395
+wwwitebooksinfo
+

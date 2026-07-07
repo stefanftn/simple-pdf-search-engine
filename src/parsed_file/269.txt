@@ -1,0 +1,71 @@
+248
+Chapter 6 Stacks Queues and Deques
+Example 65 The following table shows a series of operations and their effects
+on an initially empty deque D of integers
+Operation
+Return Value
+Deque
+Dadd last5
+
+5
+Dadd rst3
+
+3 5
+Dadd rst7
+
+7 3 5
+Drst
+7
+7 3 5
+Ddelete last
+5
+7 3
+lenD
+2
+7 3
+Ddelete last
+3
+7
+Ddelete last
+7
+ 
+Dadd rst6
+
+6
+Dlast
+6
+6
+Dadd rst8
+
+8 6
+Dis empty
+False
+8 6
+Dlast
+6
+8 6
+632
+Implementing a Deque with a Circular Array
+We can implement the deque ADT in much the same way as the ArrayQueue class
+provided in Code Fragments 66 and 67 of Section 622 so much so that we leave
+the details of an ArrayDeque implementation to Exercise P632 We recommend
+maintaining the same three instance variables
+data size and front Whenever
+we need to know the index of the back of the deque or the rst available slot
+beyond the back of the deque we use modular arithmetic for the computation For
+example our implementation of the last method uses the index
+back  self front  self size 1  lenself data
+Our implementation of the ArrayDequeadd last method is essentially the same
+as that for ArrayQueueenqueue including the reliance on a resize utility Like
+wise the implementation of the ArrayDequedelete rst method is the same as
+ArrayQueuedequeue Implementations of add rst and delete last use similar
+techniques One subtlety is that a call to add rst may need to wrap around the
+beginning of the array so we rely on modular arithmetic to circularly decrement
+the index as
+self front  self front 1  lenself data
+ cyclic shift
+The efciency of an ArrayDeque is similar to that of an ArrayQueue with all
+operations having O1 running time but with that bound being amortized for op
+erations that may change the size of the underlying list
+wwwitebooksinfo
+

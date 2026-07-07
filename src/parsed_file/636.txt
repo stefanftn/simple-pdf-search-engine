@@ -1,0 +1,46 @@
+136 Exercises
+615
+C1326 Modify the simplied BoyerMoore algorithm presented in this chapter
+using ideas from the KMP algorithm so that it runs in Onm time
+C1327 Design an efcient algorithm for the matrix chain multiplication problem
+that outputs a fully parenthesized expression for how to multiply the ma
+trices in the chain using the minimum number of operations
+C1328 A native Australian named Anatjari wishes to cross a desert carrying only
+a single water bottle He has a map that marks all the watering holes along
+the way Assuming he can walk k miles on one bottle of water design an
+efcient algorithm for determining where Anatjari should rell his bottle
+in order to make as few stops as possible Argue why your algorithm is
+correct
+C1329 Describe an efcient greedy algorithm for making change for a specied
+value using a minimum number of coins assuming there are four denomi
+nations of coins called quarters dimes nickels and pennies with values
+25 10 5 and 1 respectively Argue why your algorithm is correct
+C1330 Give an example set of denominations of coins so that a greedy change
+making algorithm will not use the minimum number of coins
+C1331 In the art gallery guarding problem we are given a line L that repre
+sents a long hallway in an art gallery
+We are also given a set X 
+x0x1xn1 of real numbers that specify the positions of paintings
+in this hallway Suppose that a single guard can protect all the paintings
+within distance at most 1 of his or her position on both sides Design
+an algorithm for nding a placement of guards that uses the minimum
+number of guards to guard all the paintings with positions in X
+C1332 Let P be a convex polygon a triangulation of P is an addition of diag
+onals connecting the vertices of P so that each interior face is a triangle
+The weight of a triangulation is the sum of the lengths of the diagonals
+Assuming that we can compute lengths and add and compare them in con
+stant time give an efcient algorithm for computing a minimumweight
+triangulation of P
+C1333 Let T be a text string of length n Describe an Ontime method for
+nding the longest prex of T that is a substring of the reversal of T
+C1334 Describe an efcient algorithm to nd the longest palindrome that is a
+sufx of a string T of length n Recall that a palindrome is a string that is
+equal to its reversal What is the running time of your method
+C1335 Given a sequence S  x0x1xn1 of numbers describe an On2
+time algorithm for nding a longest subsequence T  xi0xi1xik1
+of numbers such that ij  ij1 and xij  xij1 That is T is a longest
+decreasing subsequence of S
+C1336 Give an efcient algorithm for determining if a pattern P is a subsequence
+not substring of a text T What is the running time of your algorithm
+wwwitebooksinfo
+

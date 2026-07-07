@@ -1,0 +1,106 @@
+94 Sorting with a Priority Queue
+387
+Collection C
+Priority Queue P
+Input
+748253
+
+Phase 1
+a
+48253
+7
+b
+8253
+74
+
+
+
+
+
+
+
+
+
+f
+
+748253
+Phase 2
+a
+2
+74853
+b
+23
+7485
+c
+234
+785
+d
+2345
+78
+e
+23457
+8
+f
+234578
+
+Figure 97 Execution of selectionsort on collection C  748253
+InsertionSort
+If we implement the priority queue P using a sorted list then we improve the run
+ning time of Phase 2 to On for each remove min operation on P now takes O1
+time Unfortunately Phase 1 becomes the bottleneck for the running time since
+in the worst case each add operation takes time proportional to the current size of
+P This sorting algorithm is better known as insertionsort see Figure 98 in fact
+our implementation for adding an element to a priority queue is almost identical to
+a step of insertionsort as presented in Section 75
+The worstcase running time of Phase 1 of insertionsort is
+O12n1n  On
+i1 i
+Again by Proposition 33 this implies a worstcase On2 time for Phase 1 and
+thus the entire insertionsort algorithm However unlike selectionsort insertion
+sort has a bestcase running time of On
+Collection C
+Priority Queue P
+Input
+748253
+
+Phase 1
+a
+48253
+7
+b
+8253
+47
+c
+253
+478
+d
+53
+2478
+e
+3
+24578
+f
+
+234578
+Phase 2
+a
+2
+34578
+b
+23
+4578
+
+
+
+
+
+
+
+
+
+f
+234578
+
+Figure 98 Execution of insertionsort on collection C  748253
+wwwitebooksinfo
+

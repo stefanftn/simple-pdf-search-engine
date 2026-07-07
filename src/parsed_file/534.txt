@@ -1,0 +1,53 @@
+116 RedBlack Trees
+513
+11
+5
+14
+13
+17
+3
+15
+12
+4
+8
+6
+7
+10
+Figure 1131 An illustration that the redblack tree of Figure 1130 corresponds to
+the 24 tree of Figure 1124 based on the highlighted grouping of red nodes with
+their black parents
+ If w is a 2node then keep the black children of w as is
+ If w is a 3node then create a new red node y give ws last two black
+children to y and make the rst child of w and y be the two children of w
+ If w is a 4node then create two new red nodes y and z give ws rst two
+black children to y give ws last two black children to z and make y and
+z be the two children of w
+Notice that a red node always has a black parent in this construction
+Proposition 119 The height of a redblack tree storing n entries is Ologn
+15
+
+
+15
+a
+13 14
+
+
+13
+14
+14
+13
+or
+b
+7
+6
+8
+
+
+7
+8
+6
+c
+Figure 1132 Correspondence between nodes of a 24 tree and a redblack tree
+a 2node b 3node c 4node
+wwwitebooksinfo
+

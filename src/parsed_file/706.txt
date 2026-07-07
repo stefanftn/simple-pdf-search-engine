@@ -1,0 +1,91 @@
+147 Minimum Spanning Trees
+685
+1
+class Partition
+2
+Unionnd structure for maintaining disjoint sets
+3
+4
+ nested Position class 
+5
+class Position
+6
+slots
+
+container 
+element 
+size 
+parent
+7
+8
+def
+init
+self container e
+9
+Create a new position that is the leader of its own group
+10
+self container  container
+ reference to Partition instance
+11
+self element  e
+12
+self size  1
+13
+self parent  self
+ convention for a group leader
+14
+15
+def elementself
+16
+Return element stored at this position
+17
+return self element
+18
+19
+ public Partition methods 
+20
+def make groupself e
+21
+Makes a new group containing element e and returns its Position
+22
+return selfPositionself e
+23
+24
+def ndself p
+25
+Finds the group containging p and return the position of its leader
+26
+if p parent  p
+27
+p parent  selfndp parent
+ overwrite p parent after recursion
+28
+return p parent
+29
+30
+def unionself p q
+31
+Merges the groups containg elements p and q if distinct
+32
+a  selfndp
+33
+b  selfndq
+34
+if a is not b
+ only merge if dierent groups
+35
+if a size  b size
+36
+b parent  a
+37
+a size  b size
+38
+else
+39
+a parent  b
+40
+b size  a size
+Code Fragment 1419 Python implementation of a Partition class using unionby
+size and path compression
+wwwitebooksinfo
+

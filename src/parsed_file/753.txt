@@ -1,0 +1,40 @@
+Bibliography
+1 H Abelson G J Sussman and J Sussman Structure and Interpretation of Com
+puter Programs Cambridge MA MIT Press 2nd ed 1996
+2 G M AdelsonVelskii and Y M Landis An algorithm for the organization of
+information Doklady Akademii Nauk SSSR vol 146 pp 263266 1962 English
+translation in Soviet Math Dokl 3 12591262
+3 A Aggarwal and J S Vitter The inputoutput complexity of sorting and related
+problems Commun ACM vol 31 pp 11161127 1988
+4 A V Aho Algorithms for nding patterns in strings in Handbook of Theoreti
+cal Computer Science J van Leeuwen ed vol A Algorithms and Complexity
+pp 255300 Amsterdam Elsevier 1990
+5 A V Aho J E Hopcroft and J D Ullman The Design and Analysis of Computer
+Algorithms Reading MA AddisonWesley 1974
+6 A V Aho J E Hopcroft and J D Ullman Data Structures and Algorithms Read
+ing MA AddisonWesley 1983
+7 R K Ahuja T L Magnanti and J B Orlin Network Flows Theory Algorithms
+and Applications Englewood Cliffs NJ Prentice Hall 1993
+8 R BaezaYates and B RibeiroNeto Modern Information Retrieval Reading MA
+AddisonWesley 1999
+9 O Bar
+uvka O jistem problemu minimalnim Praca Moravske Prirodovedecke
+Spolecnosti vol 3 pp 3758 1926 in Czech
+10 R Bayer Symmetric binary Btrees Data structure and maintenance Acta Infor
+matica vol 1 no 4 pp 290306 1972
+11 R Bayer and McCreight Organization of large ordered indexes Acta Inform
+vol 1 pp 173189 1972
+12 D M Beazley Python Essential Reference AddisonWesley Professional 4th ed
+2009
+13 R E Bellman Dynamic Programming Princeton NJ Princeton University Press
+1957
+14 J L Bentley Programming pearls Writing correct programs Communications of
+the ACM vol 26 pp 10401045 1983
+15 J L Bentley Programming pearls Thanks heaps Communications of the ACM
+vol 28 pp 245250 1985
+16 J L Bentley and M D McIlroy Engineering a sort function SoftwarePractice
+and Experience vol 23 no 11 pp 12491265 1993
+17 G Booch ObjectOriented Analysis and Design with Applications Redwood City
+CA BenjaminCummings 1994
+wwwitebooksinfo
+

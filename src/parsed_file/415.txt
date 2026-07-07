@@ -1,0 +1,81 @@
+394
+Chapter 9 Priority Queues
+25
+def addself key value
+26
+Add a keyvalue pair
+27
+token  selfLocatorkey value lenself data  initiaize locator index
+28
+self dataappendtoken
+29
+self upheaplenself data 1
+30
+return token
+31
+32
+def updateself loc newkey newval
+33
+Update the key and value for the entry identied by Locator loc
+34
+j  loc index
+35
+if not 0  j  lenself and self dataj is loc
+36
+raise ValueError Invalid locator 
+37
+loc key  newkey
+38
+loc value  newval
+39
+self bubblej
+40
+41
+def removeself loc
+42
+Remove and return the kv pair identied by Locator loc
+43
+j  loc index
+44
+if not 0  j  lenself and self dataj is loc
+45
+raise ValueError Invalid locator 
+46
+if j  lenself 1
+ item at last position
+47
+self datapop 
+ just remove it
+48
+else
+49
+self swapj lenself1
+ swap item to the last position
+50
+self datapop 
+ remove it from the list
+51
+self bubblej
+ x item displaced by the swap
+52
+return loc key loc value
+Code Fragment 99 An implementation of an adaptable priority queue continued
+from Code Fragment 98
+Operation
+Running Time
+lenP Pis empty Pmin
+O1
+Paddkv
+Ologn
+Pupdateloc k v
+Ologn
+Premoveloc
+Ologn
+Premove min
+Ologn
+amortized with dynamic array
+Table 94 Running times of the methods of an adaptable priority queue P of size n
+realized by means of our arraybased heap representation The space requirement
+is On
+wwwitebooksinfo
+

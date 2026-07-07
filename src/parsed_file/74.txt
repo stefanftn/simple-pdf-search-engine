@@ -1,0 +1,48 @@
+112 Exercises
+53
+C122 Write a short Python program that takes two arrays a and b of length n
+storing int values and returns the dot product of a and b That is it returns
+an array c of length n such that ci  aibi for i  0n1
+C123 Give an example of a Python code fragment that attempts to write an ele
+ment to a list based on an index that may be out of bounds If that index
+is out of bounds the program should catch the exception that results and
+print the following error message
+Dont try buffer overflow attacks in Python
+C124 Write a short Python function that counts the number of vowels in a given
+character string
+C125 Write a short Python function that takes a string s representing a sentence
+and returns a copy of the string with all punctuation removed For exam
+ple if given the string Let s try Mike this function would return
+Lets try Mike
+C126 Write a short program that takes as input three integers a b and c from
+the console and determines if they can be used in a correct arithmetic
+formula in the given order like ab  c a  bc or ab  c
+C127 In Section 18 we provided three different implementations of a generator
+that computes factors of a given integer The third of those implementa
+tions from page 41 was the most efcient but we noted that it did not
+yield the factors in increasing order Modify the generator so that it reports
+factors in increasing order while maintaining its general performance ad
+vantages
+C128 The pnorm of a vector v  v1v2vn in ndimensional space is de
+ned as
+v p
+
+vp
+1 vp
+2 vp
+n
+For the special case of p  2 this results in the traditional Euclidean
+norm which represents the length of the vector For example the Eu
+clidean norm of a twodimensional vector with coordinates 43 has a
+Euclidean norm of
+
+42 32 
+
+169 
+
+25  5 Give an implemen
+tation of a function named norm such that normv p returns the pnorm
+value of v and normv returns the Euclidean norm of v You may assume
+that v is a list of numbers
+wwwitebooksinfo
+

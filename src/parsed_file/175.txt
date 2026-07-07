@@ -1,0 +1,27 @@
+154
+Chapter 4 Recursion
+Illustrating Ruler Drawing Using a Recursion Trace
+The execution of the recursive draw interval function can be visualized using a re
+cursion trace The trace for draw interval is more complicated than in the factorial
+example however because each instance makes two recursive calls To illustrate
+this we will show the recursion trace in a form that is reminiscent of an outline for
+a document See Figure 43
+previous pattern repeats
+draw interval3
+draw interval2
+draw interval1
+draw interval1
+draw interval0
+draw line1
+draw interval0
+draw interval0
+draw line1
+draw interval0
+draw line3
+draw interval2
+draw line2
+Output
+Figure 43 A partial recursion trace for the call draw interval3 The second
+pattern of calls for draw interval2 is not shown but it is identical to the rst
+wwwitebooksinfo
+

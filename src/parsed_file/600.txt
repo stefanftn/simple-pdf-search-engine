@@ -1,0 +1,51 @@
+128 Exercises
+579
+C1254 Show that randomized quicksort runs in Onlogn time with probability
+at least 11n that is with high probability by answering the following
+a For each input element x dene Cijx to be a 01 random variable
+that is 1 if and only if element x is in j 1 subproblems that belong
+to size group i Argue why we need not dene Cij for j  n
+b Let Xij be a 01 random variable that is 1 with probability 12j
+independent of any other events and let L  log43 n Argue why
+L1
+i0 n
+j0Cijx L1
+i0 n
+j0 Xij
+c Show that the expected value of L1
+i0 n
+j0 Xij is 212nL
+d Show that the probability that L
+i0 n
+j0 Xij  4L is at most 1n2
+using the Chernoff bound that states that if X is the sum of a nite
+number of independent 01 random variables with expected value
+  0 then PrX  2  4e where e  271828128
+e Argue why the previous claim proves randomized quicksort runs in
+Onlogn time with probability at least 11n
+C1255 We can make the quickselect algorithm deterministic by choosing the
+pivot of an nelement sequence as follows
+Partition the set S into n5groups of size 5 each except pos
+sibly for one group Sort each little set and identify the median
+element in this set From this set of n5baby medians ap
+ply the selection algorithm recursively to nd the median of the
+baby medians Use this element as the pivot and proceed as in
+the quickselect algorithm
+Show that this deterministic quickselect algorithm runs in On time by
+answering the following questions please ignore oor and ceiling func
+tions if that simplies the mathematics for the asymptotics are the same
+either way
+a How many baby medians are less than or equal to the chosen pivot
+How many are greater than or equal to the pivot
+b For each baby median less than or equal to the pivot how many
+other elements are less than or equal to the pivot Is the same true
+for those greater than or equal to the pivot
+c Argue why the method for nding the deterministic pivot and using
+it to partition S takes On time
+d Based on these estimates write a recurrence equation to bound the
+worstcase running time tn for this selection algorithm note that in
+the worst case there are two recursive callsone to nd the median
+of the baby medians and one to recur on the larger of L and G
+e Using this recurrence equation show by induction that tn is On
+wwwitebooksinfo
+

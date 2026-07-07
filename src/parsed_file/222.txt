@@ -1,0 +1,69 @@
+53 Dynamic Arrays and Amortization
+201
+533
+Pythons List Class
+The experiments of Code Fragment 51 and 52 at the beginning of Section 53
+provide empirical evidence that Pythons list class is using a form of dynamic arrays
+for its storage Yet a careful examination of the intermediate array capacities see
+Exercises R52 and C513 suggests that Python is not using a pure geometric
+progression nor is it using an arithmetic progression
+With that said it is clear that Pythons implementation of the append method
+exhibits amortized constanttime behavior We can demonstrate this fact experi
+mentally A single append operation typically executes so quickly that it would be
+difcult for us to accurately measure the time elapsed at that granularity although
+we should notice some of the more expensive operations in which a resize is per
+formed We can get a more accurate measure of the amortized cost per operation
+by performing a series of n append operations on an initially empty list and deter
+mining the average cost of each A function to perform that experiment is given in
+Code Fragment 54
+1
+from time import time
+ import time function from time module
+2
+def compute averagen
+3
+Perform n appends to an empty list and return average time elapsed
+4
+data   
+5
+start  time 
+ record the start time in seconds
+6
+for k in rangen
+7
+dataappendNone
+8
+end  time 
+ record the end time in seconds
+9
+return end start  n
+ compute average per operation
+Code Fragment 54 Measuring the amortized cost of append for Pythons list class
+Technically the time elapsed between the start and end includes the time to
+manage the iteration of the for loop in addition to the append calls The empirical
+results of the experiment for increasingly large values of n are shown in Table 52
+We see higher average cost for the smaller data sets perhaps in part due to the over
+head of the loop range There is also natural variance in measuring the amortized
+cost in this way because of the impact of the nal resize event relative to n Taken
+as a whole there seems clear evidence that the amortized time for each append is
+independent of n
+n
+100
+1000
+10000
+100000
+1000000
+10000000
+100000000
+s
+0219
+0158
+0164
+0151
+0147
+0147
+0149
+Table 52 Average running time of append measured in microseconds as observed
+over a sequence of n calls starting with an empty list
+wwwitebooksinfo
+

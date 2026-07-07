@@ -1,0 +1,45 @@
+440
+Chapter 10 Maps Hash Tables and Skip Lists
+Algorithm SkipSearchk
+Input A search key k
+Output Position p in the bottom list S0 with the largest key such that keyp k
+p  start
+begin at start position
+while belowp  None do
+p  belowp
+drop down
+while k keynextp do
+p  nextp
+scan forward
+return p
+Code Fragment 1012 Algorthm to search a skip list S for key k
+As it turns out the expected running time of algorithm SkipSearch on a skip list
+with n entries is Ologn We postpone the justication of this fact however until
+after we discuss the implementation of the update methods for skip lists Navigation
+starting at the position identied by SkipSearchk can be easily used to provide the
+additional forms of searches in the sorted map ADT eg nd gt nd range
+Insertion in a Skip List
+The execution of the map operation Mk  v begins with a call to SkipSearchk
+This gives us the position p of the bottomlevel item with the largest key less than or
+equal to k note that p may hold the special item with key  If keyp  k the
+associated value is overwritten with v Otherwise we need to create a new tower for
+item kv We insert kv immediately after position p within S0 After inserting
+the new item at the bottom level we use randomization to decide the height of the
+tower for the new item We ip a coin and if the ip comes up tails then we stop
+here Else the ip comes up heads we backtrack to the previous next higher
+level and insert kv in this level at the appropriate position We again ip a coin
+if it comes up heads we go to the next higher level and repeat Thus we continue
+to insert the new item kv in lists until we nally get a ip that comes up tails
+We link together all the references to the new item kv created in this process to
+create its tower A coin ip can be simulated with Pythons builtin pseudorandom
+number generator from the random module by calling randrange2 which returns
+0 or 1 each with probability 12
+We give the insertion algorithm for a skip list S in Code Fragment 1013 and
+we illustrate it in Figure 1012 The algorithm uses an insertAfterAbovepqkv
+method that inserts a position storing the item kv after position p on the same
+level as p and above position q returning the new position r and setting internal
+references so that next prev above and below methods will work correctly for p
+q and r The expected running time of the insertion algorithm on a skip list with
+n entries is Ologn which we show in Section 1042
+wwwitebooksinfo
+

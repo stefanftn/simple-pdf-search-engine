@@ -1,0 +1,48 @@
+380
+Chapter 9 Priority Queues
+936
+BottomUp Heap Construction 
+If we start with an initially empty heap n successive calls to the add operation will
+run in Onlogn time in the worst case However if all n keyvalue pairs to be
+stored in the heap are given in advance such as during the rst phase of the heap
+sort algorithm there is an alternative bottomup construction method that runs in
+On time Heapsort however still requires nlogn time because of the second
+phase in which we repeatedly remove the remaining element with smallest key
+In this section we describe the bottomup heap construction and provide an
+implementation that can be used by the constructor of a heapbased priority queue
+For simplicity of exposition we describe this bottomup heap construction as
+suming the number of keys n is an integer such that n  2h1 1
+That is
+the heap is a complete binary tree with every level being full so the heap has
+height h  logn  1 1 Viewed nonrecursively bottomup heap construction
+consists of the following h1  logn1 steps
+1 In the rst step see Figure 95b we construct n 12 elementary heaps
+storing one entry each
+2 In the second step see Figure 95cd we form n14 heaps each storing
+three entries by joining pairs of elementary heaps and adding a new entry
+The new entry is placed at the root and may have to be swapped with the
+entry stored at a child to preserve the heaporder property
+3 In the third step see Figure 95ef we form n 18 heaps each storing
+7 entries by joining pairs of 3entry heaps constructed in the previous step
+and adding a new entry The new entry is placed initially at the root but may
+have to move down with a downheap bubbling to preserve the heaporder
+property
+
+
+
+i In the generic ith step 2 i h we form n12i heaps each storing 2i1
+entries by joining pairs of heaps storing 2i1 1 entries constructed in the
+previous step and adding a new entry The new entry is placed initially at
+the root but may have to move down with a downheap bubbling to preserve
+the heaporder property
+
+
+
+h1 In the last step see Figure 95gh we form the nal heap storing all the
+n entries by joining two heaps storing n12 entries constructed in the
+previous step and adding a new entry The new entry is placed initially at
+the root but may have to move down with a downheap bubbling to preserve
+the heaporder property
+We illustrate bottomup heap construction in Figure 95 for h  3
+wwwitebooksinfo
+

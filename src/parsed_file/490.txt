@@ -1,0 +1,84 @@
+111 Binary Search Trees
+469
+1
+class TreeMapLinkedBinaryTree MapBase
+2
+Sorted map implementation using a binary search tree
+3
+4
+ override Position class 
+5
+class PositionLinkedBinaryTreePosition
+6
+def keyself
+7
+Return key of map s keyvalue pair
+8
+return selfelement key
+9
+10
+def valueself
+11
+Return value of map s keyvalue pair
+12
+return selfelement value
+13
+14
+ nonpublic utilities 
+15
+def subtree searchself p k
+16
+Return Position of p s subtree having key k or last node searched
+17
+if k  pkey
+ found match
+18
+return p
+19
+elif k  pkey
+ search left subtree
+20
+if selfleftp is not None
+21
+return self subtree searchselfleftp k
+22
+else
+ search right subtree
+23
+if selfrightp is not None
+24
+return self subtree searchselfrightp k
+25
+return p
+ unsucessful search
+26
+27
+def subtree rst positionself p
+28
+Return Position of rst item in subtree rooted at p
+29
+walk  p
+30
+while selfleftwalk is not None
+ keep walking left
+31
+walk  selfleftwalk
+32
+return walk
+33
+34
+def subtree last positionself p
+35
+Return Position of last item in subtree rooted at p
+36
+walk  p
+37
+while selfrightwalk is not None
+ keep walking right
+38
+walk  selfrightwalk
+39
+return walk
+Code Fragment 114 Beginning of a TreeMap class based on a binary search tree
+wwwitebooksinfo
+

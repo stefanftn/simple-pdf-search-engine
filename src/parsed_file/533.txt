@@ -1,0 +1,47 @@
+512
+Chapter 11 Search Trees
+116
+RedBlack Trees
+Although AVL trees and 24 trees have a number of nice properties they also
+have some disadvantages For instance AVL trees may require many restructure
+operations rotations to be performed after a deletion and 24 trees may require
+many split or fusing operations to be performed after an insertion or removal The
+data structure we discuss in this section the redblack tree does not have these
+drawbacks it uses O1 structural changes after an update in order to stay balanced
+Formally a redblack tree is a binary search tree see Section 111 with nodes
+colored red and black in a way that satises the following properties
+Root Property The root is black
+Red Property The children of a red node if any are black
+Depth Property All nodes with zero or one children have the same black depth
+dened as the number of black ancestors Recall that a node is its own
+ancestor
+An example of a redblack tree is shown in Figure 1130
+10
+13
+17
+15
+12
+5
+3
+4
+8
+6
+7
+11
+14
+Figure 1130 An example of a redblack tree with red nodes drawn in white The
+common black depth for this tree is 3
+We can make the redblack tree denition more intuitive by noting an interest
+ing correspondence between redblack trees and 24 trees excluding their trivial
+external nodes Namely given a redblack tree we can construct a corresponding
+24 tree by merging every red node w into its parent storing the entry from w at
+its parent and with the children of w becoming ordered children of the parent For
+example the redblack tree in Figure 1130 corresponds to the 24 tree from Fig
+ure 1124 as illustrated in Figure 1131 The depth property of the redblack tree
+corresponds to the depth property of the 24 tree since exactly one black node of
+the redblack tree contributes to each node of the corresponding 24 tree
+Conversely we can transform any 24 tree into a corresponding redblack tree
+by coloring each node w black and then performing the following transformations
+as illustrated in Figure 1132
+wwwitebooksinfo
+

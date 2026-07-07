@@ -1,0 +1,41 @@
+8
+Chapter 1 Python Primer
+The int Class
+The int and oat classes are the primary numeric types in Python The int class is
+designed to represent integer values with arbitrary magnitude Unlike Java and
+C which support different integral types with different precisions eg int
+short long Python automatically chooses the internal representation for an in
+teger based upon the magnitude of its value Typical literals for integers include 0
+137 and 23 In some contexts it is convenient to express an integral value using
+binary octal or hexadecimal That can be done by using a prex of the number 0
+and then a character to describe the base Example of such literals are respectively
+0b1011 0o52 and 0x7f
+The integer constructor int returns value 0 by default But this constructor
+can be used to construct an integer value based upon an existing value of another
+type For example if f represents a oatingpoint value the syntax intf produces
+the truncated value of f For example both int314 and int399 produce the
+value 3 while int39 produces the value 3 The constructor can also be used
+to parse a string that is presumed to represent an integral value such as one en
+tered by a user If s represents a string then ints produces the integral value
+that string represents For example the expression int 137  produces the inte
+ger value 137 If an invalid string is given as a parameter as in int hello  a
+ValueError is raised see Section 17 for discussion of Pythons exceptions By de
+fault the string must use base 10 If conversion from a different base is desired that
+base can be indicated as a second optional parameter For example the expression
+int 7f  16 evaluates to the integer 127
+The oat Class
+The oat class is the sole oatingpoint type in Python using a xedprecision
+representation Its precision is more akin to a double in Java or C rather than
+those languages oat type We have already discussed a typical literal form 986
+We note that the oatingpoint equivalent of an integral number can be expressed
+directly as 20 Technically the trailing zero is optional so some programmers
+might use the expression 2 to designate this oatingpoint literal One other form
+of literal for oatingpoint values uses scientic notation For example the literal
+6022e23 represents the mathematical value 60221023
+The constructor form of oat returns 00 When given a parameter the con
+structor attempts to return the equivalent oatingpoint value For example the call
+oat2 returns the oatingpoint value 20 If the parameter to the constructor is
+a string as with oat 314  it attempts to parse that string as a oatingpoint
+value raising a ValueError as an exception
+wwwitebooksinfo
+

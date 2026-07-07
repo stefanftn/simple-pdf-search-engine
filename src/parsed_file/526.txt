@@ -1,0 +1,43 @@
+115 24 Trees
+505
+1152
+24Tree Operations
+A multiway search tree that keeps the secondary data structures stored at each node
+small and also keeps the primary multiway tree balanced is the 24 tree which is
+sometimes called a 24 tree or 234 tree This data structure achieves these goals
+by maintaining two simple properties see Figure 1124
+Size Property Every internal node has at most four children
+Depth Property All the external nodes have the same depth
+12
+17
+11
+6
+7
+8
+3 4
+5 10
+15
+13 14
+Figure 1124 A 24 tree
+Again we assume that external nodes are empty and for the sake of simplicity
+we describe our search and update methods assuming that external nodes are real
+nodes although this latter requirement is not strictly needed
+Enforcing the size property for 24 trees keeps the nodes in the multiway
+search tree simple It also gives rise to the alternative name 234 tree since it
+implies that each internal node in the tree has 2 3 or 4 children Another implica
+tion of this rule is that we can represent the secondary map stored at each internal
+node using an unordered list or an ordered array and still achieve O1time perfor
+mance for all operations since dmax  4 The depth property on the other hand
+enforces an important bound on the height of a 24 tree
+Proposition 118 The height of a 24 tree storing n items is Ologn
+Justication
+Let h be the height of a 24 tree T storing n items We justify
+the proposition by showing the claim
+1
+2 logn1 h logn1
+119
+To justify this claim note rst that by the size property we can have at most
+4 nodes at depth 1 at most 42 nodes at depth 2 and so on Thus the number of
+external nodes in T is at most 4h Likewise by the depth property and the denition
+wwwitebooksinfo
+

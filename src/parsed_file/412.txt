@@ -1,0 +1,62 @@
+95 Adaptable Priority Queues
+391
+952
+Implementing an Adaptable Priority Queue
+In this section we provide a Python implementation of an adaptable priority queue
+as an extension of our HeapPriorityQueue class from Section 934 To implement a
+Locator class we will extend the existing Item composite to add an additional eld
+designating the current index of the element within the arraybased representation
+of our heap as shown in Figure 910
+0
+1
+2
+3
+4
+5
+6
+7
+token
+15K3
+16X7
+9F4
+5A1
+20B6
+6Z2
+7Q5
+4C0
+Figure 910 Representing a heap using a sequence of locators The third element
+of each locator instance corresponds to the index of the item within the array Iden
+tier token is presumed to be a locator reference in the users scope
+The list is a sequence of references to locator instances each of which stores a
+key value and the current index of the item within the list The user will be given
+a reference to the Locator instance for each inserted element as portrayed by the
+token identier in Figure 910
+When we perform priority queue operations on our heap and items are relo
+cated within our structure we reposition the locator instances within the list and we
+update the third eld of each locator to reect its new index within the list As an ex
+ample Figure 911 shows the state of the above heap after a call to remove min
+The heap operation caused the minimum entry 4C to be removed and the en
+try 16X to be temporarily moved from the last position to the root followed by
+a downheap bubble phase During the downheap element 16X was swapped
+1
+2
+3
+4
+5
+6
+7
+0
+token
+9F1
+16X4
+7Q5
+15K3
+20B6
+6Z2
+5A0
+Figure 911 The result of a call to remove min on the heap originally portrayed
+in Figure 910 Identier token continues to reference the same locator instance
+as in the original conguration but the placement of that locator in the list has
+changed as has the third eld of the locator
+wwwitebooksinfo
+

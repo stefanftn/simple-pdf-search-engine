@@ -1,0 +1,42 @@
+54 Efciency of Pythons Sequence Types
+207
+Extending a List
+Python provides a method named extend that is used to add all elements of one list
+to the end of a second list In effect a call to dataextendother produces the same
+outcome as the code
+for element in other
+dataappendelement
+In either case the running time is proportional to the length of the other list and
+amortized because the underlying array for the rst list may be resized to accom
+modate the additional elements
+In practice the extend method is preferable to repeated calls to append because
+the constant factors hidden in the asymptotic analysis are signicantly smaller The
+greater efciency of extend is threefold First there is always some advantage to
+using an appropriate Python method because those methods are often implemented
+natively in a compiled language rather than as interpreted Python code Second
+there is less overhead to a single function call that accomplishes all the work versus
+many individual function calls Finally increased efciency of extend comes from
+the fact that the resulting size of the updated list can be calculated in advance If the
+second data set is quite large there is some risk that the underlying dynamic array
+might be resized multiple times when using repeated calls to append With a single
+call to extend at most one resize operation will be performed Exercise C522
+explores the relative efciency of these two approaches experimentally
+Constructing New Lists
+There are several syntaxes for constructing new lists In almost all cases the asymp
+totic efciency of the behavior is linear in the length of the list that is created How
+ever as with the case in the preceding discussion of extend there are signicant
+differences in the practical efciency
+Section 192 introduces the topic of list comprehension using an example
+such as squares   k k for k in range1 n1  as a shorthand for
+squares   
+for k in range1 n1
+squaresappendk k
+Experiments should show that the list comprehension syntax is signicantly faster
+than building the list by repeatedly appending see Exercise C523
+Similarly it is a common Python idiom to initialize a list of constant values
+using the multiplication operator as in 0
+n to produce a list of length n with
+all values equal to zero Not only is this succinct for the programmer it is more
+efcient than building such a list incrementally
+wwwitebooksinfo
+

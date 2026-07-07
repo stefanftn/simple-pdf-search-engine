@@ -1,0 +1,57 @@
+84 Tree Traversal Algorithms
+339
+1
+def preorder labelT p d path
+2
+Print labeled representation of subtree of T rooted at p at depth d
+3
+label 
+ joinstrj1 for j in path
+ displayed labels are oneindexed
+4
+print2 d
+ label pelement
+5
+pathappend0
+ path entries are zeroindexed
+6
+for c in Tchildrenp
+7
+preorder labelT c d1 path
+ child depth is d1
+8
+path1  1
+9
+pathpop
+Code Fragment 824 Efcient recursion for printing an indented and labeled pre
+sentation of a preorder traversal
+Parenthetic Representations of a Tree
+It is not possible to reconstruct a general tree given only the preorder sequence
+of elements as in Figure 820a Some additional context is necessary for the
+structure of the tree to be well dened The use of indentation or numbered labels
+provides such context with a very humanfriendly presentation However there
+are more concise string representations of trees that are computerfriendly
+In this section we explore one such representation The parenthetic string
+representation PT of tree T is recursively dened as follows If T consists of a
+single position p then
+PT  strpelement
+Otherwise it is dened recursively as
+PT  strpelement  PT1 
+   
+PTk 
+where p is the root of T and T1T2Tk are the subtrees rooted at the children
+of p which are given in order if T is an ordered tree We are using  here to
+denote string concatenation As an example the parenthetic representation of the
+tree of Figure 82 would appear as follows line breaks are cosmetic
+Electronics RUs RD Sales Domestic International Canada
+S America Overseas Africa Europe Asia Australia
+Purchasing Manufacturing TV CD Tuner
+Although the parenthetic representation is essentially a preorder traversal we
+cannot easily produce the additional punctuation using the formal implementation
+of preorder as given in Code Fragment 817 The opening parenthesis must be
+produced just before the loop over a positions children and the closing parenthesis
+must be produced just after that loop Furthermore the separating commas must
+be produced The Python function parenthesize shown in Code Fragment 825 is
+a custom traversal that prints such a parenthetic string representation of a tree T
+wwwitebooksinfo
+

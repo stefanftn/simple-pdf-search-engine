@@ -1,0 +1,120 @@
+404
+Chapter 10 Maps Hash Tables and Skip Lists
+Mpopitem Remove an arbitrary keyvalue pair from the map and re
+turn a kv tuple representing the removed pair If map is
+empty raise a KeyError
+Mclear Remove all keyvalue pairs from the map
+Mkeys Return a setlike view of all keys of M
+Mvalues Return a setlike view of all values of M
+Mitems Return a setlike view of kv tuples for all entries of M
+MupdateM2 Assign Mk  v for every kv pair in map M2
+M  M2 Return True if maps M and M2 have identical keyvalue
+associations
+M  M2 Return True if maps M and M2 do not have identical key
+value associations
+Example 101 In the following we show the effect of a series of operations on
+an initially empty map storing items with integer keys and singlecharacter values
+We use the literal syntax for Pythons dict class to describe the map contents
+Operation
+Return Value
+Map
+lenM
+0
+ 
+M K   2
+
+ K  2
+M B   4
+
+ K  2
+B  4
+M U   2
+
+ K  2
+B  4
+U  2
+M V   8
+
+ K  2
+B  4
+U  2
+V  8
+M K   9
+
+ K  9
+B  4
+U  2
+V  8
+M B 
+4
+ K  9
+B  4
+U  2
+V  8
+M X 
+KeyError
+ K  9
+B  4
+U  2
+V  8
+Mget F 
+None
+ K  9
+B  4
+U  2
+V  8
+Mget F  5
+5
+ K  9
+B  4
+U  2
+V  8
+Mget K  5
+9
+ K  9
+B  4
+U  2
+V  8
+lenM
+4
+ K  9
+B  4
+U  2
+V  8
+del M V 
+
+ K  9
+B  4
+U  2
+Mpop K 
+9
+ B  4
+U  2
+Mkeys
+B 
+U
+ B  4
+U  2
+Mvalues
+4 2
+ B  4
+U  2
+Mitems
+ B  4  U  2
+ B  4
+U  2
+Msetdefault B  1
+4
+ B  4
+U  2
+Msetdefault A  1
+1
+ A  1
+B  4
+U  2
+Mpopitem
+ B  4
+ A  1
+U  2
+wwwitebooksinfo
+

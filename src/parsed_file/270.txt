@@ -1,0 +1,62 @@
+63 DoubleEnded Queues
+249
+633
+Deques in the Python Collections Module
+An implementation of a deque class is available in Pythons standard collections
+module A summary of the most commonly used behaviors of the collectionsdeque
+class is given in Table 64 It uses more asymmetric nomenclature than our ADT
+Our Deque ADT
+collectionsdeque
+Description
+lenD
+lenD
+number of elements
+Dadd rst
+Dappendleft
+add to beginning
+Dadd last
+Dappend
+add to end
+Ddelete rst
+Dpopleft
+remove from beginning
+Ddelete last
+Dpop
+remove from end
+Drst
+D0
+access rst element
+Dlast
+D1
+access last element
+Dj
+access arbitrary entry by index
+Dj  val
+modify arbitrary entry by index
+Dclear
+clear all contents
+Drotatek
+circularly shift rightward k steps
+Dremovee
+remove rst matching element
+Dcounte
+count number of matches for e
+Table 64 Comparison of our deque ADT and the collectionsdeque class
+The collectionsdeque interface was chosen to be consistent with established
+naming conventions of Pythons list class for which append and pop are presumed
+to act at the end of the list Therefore appendleft and popleft designate an opera
+tion at the beginning of the list The library deque also mimics a list in that it is an
+indexed sequence allowing arbitrary access or modication using the Dj syntax
+The library deque constructor also supports an optional maxlen parameter to
+force a xedlength deque However if a call to append at either end is invoked
+when the deque is full it does not throw an error instead it causes one element to
+be dropped from the opposite side That is calling appendleft when the deque is
+full causes an implicit pop from the right side to make room for the new element
+The current Python distribution implements collectionsdeque with a hybrid ap
+proach that uses aspects of circular arrays but organized into blocks that are them
+selves organized in a doubly linked list a data structure that we will introduce in
+the next chapter The deque class is formally documented to guarantee O1time
+operations at either end but Ontime worstcase operations when using index
+notation near the middle of the deque
+wwwitebooksinfo
+

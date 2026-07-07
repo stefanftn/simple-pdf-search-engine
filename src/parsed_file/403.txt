@@ -1,0 +1,46 @@
+382
+Chapter 9 Priority Queues
+Python Implementation of a BottomUp Heap Construction
+Implementing a bottomup heap construction is quite easy given the existence of
+a downheap utility function The merging of two equally sized heaps that
+are subtrees of a common position p as described in the opening of this section
+can be accomplished simply by downheaping ps entry For example that is what
+happened to the key 14 in going from Figure 95f to g
+With our arraybased representation of a heap if we initially store all n items in
+arbitrary order within the array we can implement the bottomup heap construction
+process with a single loop that makes a call to downheap from each position of
+the tree as long as those calls are ordered starting with the deepest level and ending
+with the root of the tree In fact that loop can start with the deepest nonleaf since
+there is no effect when downheap is called at a leaf position
+In Code Fragment 96 we augment the original HeapPriorityQueue class from
+Section 934 to provide support for the bottomup construction of an initial col
+lection We introduce a nonpublic utility method heapify that calls downheap
+on each nonleaf position beginning with the deepest and concluding with a call at
+the root of the tree We have redesigned the constructor of the class to accept an
+optional parameter that can be any sequence of kv tuples Rather than initializing
+self data to an empty list we use a list comprehension syntax see Section 192
+to create an initial list of item composites based on the given contents We de
+clare an empty sequence as the default parameter value so that the default syntax
+HeapPriorityQueue continues to result in an empty priority queue
+def
+init
+self contents
+Create a new priority queue
+By default queue will be empty If contents is given it should be as an
+iterable sequence of kv tuples specifying the initial contents
+
+self data   self Itemkv for kv in contents 
+ empty by default
+if lenself data  1
+self heapify
+def heapifyself
+start  self parentlenself 1
+ start at PARENT of last leaf
+for j in rangestart 1 1
+ going to and including the root
+self downheapj
+Code Fragment 96 Revision to the HeapPriorityQueue class of Code Frag
+ments 94 and 95 to support a lineartime construction given an initial sequence
+of entries
+wwwitebooksinfo
+

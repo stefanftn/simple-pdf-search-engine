@@ -1,0 +1,41 @@
+Chapter
+10
+Maps Hash Tables and Skip Lists
+Contents
+101 Maps and Dictionaries                     
+402
+1011 The Map ADT
+                       403
+1012 Application Counting Word Frequencies           405
+1013 Pythons MutableMapping Abstract Base Class       406
+1014 Our MapBase Class                      407
+1015 Simple Unsorted Map Implementation            408
+102 Hash Tables
+                         
+410
+1021 Hash Functions                        411
+1022 CollisionHandling Schemes                  417
+1023 Load Factors Rehashing and Eciency           420
+1024 Python Hash Table Implementation
+            422
+103 Sorted Maps                          
+427
+1031 Sorted Search Tables                     428
+1032 Two Applications of Sorted Maps
+             434
+104 Skip Lists                            
+437
+1041 Search and Update Operations in a Skip List
+       439
+1042 Probabilistic Analysis of Skip Lists             443
+105 Sets Multisets and Multimaps
+              
+446
+1051 The Set ADT                         446
+1052 Pythons MutableSet Abstract Base Class          448
+1053 Implementing Sets Multisets and Multimaps        450
+106 Exercises
+                           
+452
+wwwitebooksinfo
+

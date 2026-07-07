@@ -1,0 +1,38 @@
+528
+Chapter 11 Search Trees
+117
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R111 If we insert the entries 1A 2B 3C 4D and 5E in this order
+into an initially empty binary search tree what will it look like
+R112 Insert into an empty binary search tree entries with keys 30 40 24 58
+48 26 11 13 in this order Draw the tree after each insertion
+R113 How many different binary search trees can store the keys 123
+R114 Dr Amongus claims that the order in which a xed set of entries is inserted
+into a binary search tree does not matterthe same tree results every time
+Give a small example that proves he is wrong
+R115 Dr Amongus claims that the order in which a xed set of entries is inserted
+into an AVL tree does not matterthe same AVL tree results every time
+Give a small example that proves he is wrong
+R116 Our implementation of the TreeMap subtree search utility from Code
+Fragment 114 relies on recursion For a large unbalanced tree Pythons
+default limit on recursive depth may be prohibitive Give an alternative
+implementation of that method that does not rely on the use of recursion
+R117 Do the trinode restructurings in Figures 1112 and 1114 result in single
+or double rotations
+R118 Draw the AVL tree resulting from the insertion of an entry with key 52
+into the AVL tree of Figure 1114b
+R119 Draw the AVL tree resulting from the removal of the entry with key 62
+from the AVL tree of Figure 1114b
+R1110 Explain why performing a rotation in an nnode binary tree when using
+the arraybased representation of Section 832 takes n time
+R1111 Give a schematic gure in the style of Figure 1113 showing the heights
+of subtrees during a deletion operation in an AVL tree that triggers a tri
+node restructuring for the case in which the two children of the node de
+noted as y start with equal heights What is the net effect of the height of
+the rebalanced subtree due to the deletion operation
+R1112 Repeat the previous problem considering the case in which ys children
+start with different heights
+wwwitebooksinfo
+

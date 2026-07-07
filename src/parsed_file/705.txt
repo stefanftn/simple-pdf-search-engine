@@ -1,0 +1,61 @@
+684
+Chapter 14 Graph Algorithms
+At rst this implementation may seem to be no better than the sequencebased
+data structure but we add the following two simple heuristics to make it run faster
+UnionbySize With each position p store the number of elements in the subtree
+rooted at p In a union operation make the root of the smaller group become
+a child of the other root and update the size eld of the larger root
+Path Compression In a nd operation for each position q that the nd visits
+reset the parent of q to the root See Figure 1428
+3
+11
+8
+2
+10
+5
+9
+6
+12
+3
+12
+11
+2
+10
+5
+9
+6
+8
+a
+b
+Figure 1428 Pathcompression heuristic a path traversed by operation nd on
+element 12 b restructured tree
+A surprising property of this data structure when implemented using the union
+bysize and pathcompression heuristics is that performing a series of k operations
+involving n elements takes Oklogn time where logn is the logstar function
+which is the inverse of the toweroftwos function Intuitively logn is the number
+of times that one can iteratively take the logarithm base 2 of a number before
+getting a number smaller than 2 Table 144 shows a few sample values
+minimum n
+2
+22  4
+222  16
+2222
+ 65536
+22222
+ 265536
+logn
+1
+2
+3
+4
+5
+Table 144 Some values of logn and critical values for its inverse
+Proposition 1427 When using the treebased partition representation with both
+unionbysize and path compression performing a series of k make group union
+and nd operations on an initially empty partition involving at most n elements
+takes Oklogn time
+Although the analysis for this data structure is rather complex its implemen
+tation is quite straightforward We conclude with complete Python code for the
+structure given in Code Fragment 1419
+wwwitebooksinfo
+

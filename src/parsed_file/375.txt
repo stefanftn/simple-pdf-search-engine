@@ -1,0 +1,49 @@
+354
+Chapter 8 Trees
+R822 In what order are positions visited during a postorder traversal of the tree
+of Figure 88
+R823 Let T be an ordered tree with more than one node Is it possible that the
+preorder traversal of T visits the nodes in the same order as the postorder
+traversal of T If so give an example otherwise explain why this cannot
+occur Likewise is it possible that the preorder traversal of T visits the
+nodes in the reverse order of the postorder traversal of T If so give an
+example otherwise explain why this cannot occur
+R824 Answer the previous question for the case when T is a proper binary tree
+with more than one node
+R825 Consider the example of a breadthrst traversal given in Figure 817
+Using the annotated numbers from that gure describe the contents of
+the queue before each pass of the while loop in Code Fragment 814 To
+get started the queue has contents 1 before the rst pass and contents
+234 before the second pass
+R826 The collectionsdeque class supports an extend method that adds a col
+lection of elements to the end of the queue at once Reimplement the
+breadthrst method of the Tree class to take advantage of this feature
+R827 Give the output of the function parenthesizeT Troot as described
+in Code Fragment 825 when T is the tree of Figure 88
+R828 What is the running time of parenthesizeT Troot as given in Code
+Fragment 825 for a tree T with n nodes
+R829 Describe in pseudocode an algorithm for computing the number of de
+scendants of each node of a binary tree The algorithm should be based
+on the Euler tour traversal
+R830 The build expression tree method of the ExpressionTree class requires
+input that is an iterable of string tokens We used a convenient exam
+ple
+31x4952  in which each character is its own to
+ken so that the string itself sufced as input to build expression tree
+In general a string such as
+35  14  must be explicitly tokenized
+into list   
+35 
+ 
+14 
+  so as to ignore whitespace and to
+recognize multidigit numbers as a single token Write a utility method
+tokenizeraw that returns such a list of tokens for a raw string
+Creativity
+C831 Dene the internal path length IT of a tree T to be the sum of the
+depths of all the internal positions in T Likewise dene the external path
+length ET of a tree T to be the sum of the depths of all the external
+positions in T Show that if T is a proper binary tree with n positions then
+ET  ITn1
+wwwitebooksinfo
+

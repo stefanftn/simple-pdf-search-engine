@@ -1,0 +1,45 @@
+578
+Chapter 12 Sorting and Selection
+C1242 Let S be a sequence of n elements on which a total order relation is de
+ned Recall that an inversion in S is a pair of elements x and y such
+that x appears before y in S but x  y Describe an algorithm running in
+Onlogn time for determining the number of inversions in S
+C1243 Let S be a sequence of n integers Describe a method for printing out all
+the pairs of inversions in S in Onk time where k is the number of such
+inversions
+C1244 Let S be a random permutation of n distinct integers Argue that the ex
+pected running time of insertionsort on S is n2 Hint Note that half
+of the elements ranked in the top half of a sorted version of S are expected
+to be in the rst half of S
+C1245 Let A and B be two sequences of n integers each Given an integer m
+describe an Onlogntime algorithm for determining if there is an integer
+a in A and an integer b in B such that m  ab
+C1246 Given a set of n integers describe and analyze a fast method for nding
+the lognintegers closest to the median
+C1247 Bob has a set A of n nuts and a set B of n bolts such that each nut in A
+has a unique matching bolt in B Unfortunately the nuts in A all look the
+same and the bolts in B all look the same as well The only kind of a
+comparison that Bob can make is to take a nutbolt pair ab such that a
+is in A and b is in B and test it to see if the threads of a are larger smaller
+or a perfect match with the threads of b Describe and analyze an efcient
+algorithm for Bob to match up all of his nuts and bolts
+C1248 Our quickselect implementation can be made more spaceefcient by ini
+tially computing only the counts for sets L E and G creating only the new
+subset that will be needed for recursion Implement such a version
+C1249 Describe an inplace version of the quickselect algorithm in pseudocode
+assuming that you are allowed to modify the order of elements
+C1250 Show how to use a deterministic Ontime selection algorithm to sort a
+sequence of n elements in Onlogn worstcase time
+C1251 Given an unsorted sequence S of n comparable elements and an integer k
+give an Onlogk expectedtime algorithm for nding the Ok elements
+that have rank nk 2nk 3nk and so on
+C1252 Space aliens have given us a function alien split that can take a sequence
+S of n integers and partition S in On time into sequences S1S2Sk of
+size at most nkeach such that the elements in Si are less than or equal
+to every element in Si1 for i  12k 1 for a xed number k  n
+Show how to use alien split to sort S in Onlognlogk time
+C1253 Read documenation of the reverse keyword parameter of Pythons sorting
+functions and describe how the decoratesortundecorate paradigm could
+be used to implement it without assuming anything about the key type
+wwwitebooksinfo
+

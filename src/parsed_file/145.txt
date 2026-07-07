@@ -1,0 +1,34 @@
+124
+Chapter 3 Algorithm Analysis
+Input Size
+Running Time
+cgn
+fn
+n0
+Figure 35 Illustrating the bigOh notation The function fn is Ogn since
+fn cgn when n n0
+Example 36 The function 8n5 is On
+Justication
+By the bigOh denition we need to nd a real constant c  0 and
+an integer constant n0 1 such that 8n5 cn for every integer n n0 It is easy
+to see that a possible choice is c  9 and n0  5 Indeed this is one of innitely
+many choices available because there is a tradeoff between c and n0 For example
+we could rely on constants c  13 and n0  1
+The bigOh notation allows us to say that a function fn is less than or equal
+to another function gn up to a constant factor and in the asymptotic sense as n
+grows toward innity This ability comes from the fact that the denition uses 
+to compare fn to a gn times a constant c for the asymptotic cases when n n0
+However it is considered poor taste to say fn Ogn since the bigOh
+already denotes the lessthanorequalto concept Likewise although common
+it is not fully correct to say fn  Ogn with the usual understanding of the
+ relation because there is no way to make sense of the symmetric statement
+Ogn  fn It is best to say
+ fn is Ogn
+Alternatively we can say fn is order of gn For the more mathematically
+inclined it is also correct to say fn Ogn for the bigOh notation techni
+cally speaking denotes a whole collection of functions In this book we will stick
+to presenting bigOh statements as fn is Ogn Even with this interpretation
+there is considerable freedom in how we can use arithmetic operations with the big
+Oh notation and with this freedom comes a certain amount of responsibility
+wwwitebooksinfo
+

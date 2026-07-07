@@ -1,0 +1,82 @@
+111 Binary Search Trees
+473
+153
+def deleteself p
+154
+Remove the item at given Position
+155
+self validatep
+ inherited from LinkedBinaryTree
+156
+if selfleftp and selfrightp
+ p has two children
+157
+replacement  self subtree last positionselfleftp
+158
+self replacep replacementelement
+ from LinkedBinaryTree
+159
+p  replacement
+160
+ now p has at most one child
+161
+parent  selfparentp
+162
+self deletep
+ inherited from LinkedBinaryTree
+163
+self rebalance deleteparent
+ if root deleted parent is None
+164
+165
+def
+delitem
+self k
+166
+Remove item associated with key k raise KeyError if not found
+167
+if not selfis empty
+168
+p  self subtree searchselfroot k
+169
+if k  pkey
+170
+selfdeletep
+ rely on positional version
+171
+return
+ successful deletion complete
+172
+self rebalance accessp
+ hook for balanced tree subclasses
+173
+raise KeyError Key Error
+ reprk
+Code Fragment 118 Support for deleting an item from a TreeMap located either
+by position or by key
+1115
+Performance of a Binary Search Tree
+An analysis of the operations of our TreeMap class is given in Table 111 Almost
+all operations have a worstcase running time that depends on h where h is the
+height of the current tree This is because most operations rely on a constant amount
+of work for each node along a particular path of the tree and the maximum path
+length within a tree is proportional to the height of the tree Most notably our
+implementations of map operations
+getitem
+
+setitem
+ and
+delitem
+each begin with a call to the subtree search utility which traces a path downward
+from the root of the tree using O1 time at each node to determine how to con
+tinue the search Similar paths are traced when looking for a replacement during a
+deletion or when computing a positions inorder predecessor or successor We note
+that although a single call to the after method has worstcase running time of Oh
+the n successive calls made during a call to
+iter
+require a total of On time
+since each edge is traced at most twice in a sense those calls have O1 amortized
+time bounds A similar argument can be used to prove the Os  h worstcase
+bound for a call to nd range that reports s results see Exercise C1134
+wwwitebooksinfo
+

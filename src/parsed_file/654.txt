@@ -1,0 +1,67 @@
+142 Data Structures for Graphs
+633
+1424
+Adjacency Matrix Structure
+The adjacency matrix structure for a graph G augments the edge list structure with
+a matrix A that is a twodimensional array as in Section 56 which allows us to
+locate an edge between a given pair of vertices in worstcase constant time In the
+adjacency matrix representation we think of the vertices as being the integers in
+the set 01n1 and the edges as being pairs of such integers This allows
+us to store references to edges in the cells of a twodimensional n  n array A
+Specically the cell Ai j holds a reference to the edge uv if it exists where u
+is the vertex with index i and v is the vertex with index j If there is no such edge
+then Ai j  None We note that array A is symmetric if graph G is undirected as
+Ai j  A ji for all pairs i and j See Figure 147
+The most signicant advantage of an adjacency matrix is that any edge uv
+can be accessed in worstcase O1 time recall that the adjacency map supports
+that operation in O1 expected time However several operation are less efcient
+with an adjacency matrix For example to nd the edges incident to vertex v we
+must presumably examine all n entries in the row associated with v recall that an
+adjacency list or map can locate those edges in optimal Odegv time Adding or
+removing vertices from a graph is problematic as the matrix must be resized
+Furthermore the On2 space usage of an adjacency matrix is typically far
+worse than the On  m space required of the other representations Although
+in the worst case the number of edges in a dense graph will be proportional to
+n2 most realworld graphs are sparse In such cases use of an adjacency matrix
+is inefcient However if a graph is dense the constants of proportionality of an
+adjacency matrix can be smaller than that of an adjacency list or map In fact if
+edges do not have auxiliary data a Boolean adjacency matrix can use one bit per
+edge slot such that Ai j  True if and only if associated uv is an edge
+h
+e
+g
+v
+u
+w
+z
+f
+h
+0
+1
+2
+3
+0
+1
+2
+3
+u
+v
+w
+z
+e
+e
+g
+g
+f
+f
+h
+a
+b
+Figure 147 a An undirected graph G b a schematic representation of the aux
+iliary adjacency matrix structure for G in which n vertices are mapped to indices 0
+to n1 Although not diagrammed as such we presume that there is a unique Edge
+instance for each edge and that it maintains references to its endpoint vertices We
+also assume that there is a secondary edge list not pictured to allow the edges
+method to run in Om time for a graph with m edges
+wwwitebooksinfo
+

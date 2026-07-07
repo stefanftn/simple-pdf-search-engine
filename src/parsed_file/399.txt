@@ -1,0 +1,78 @@
+378
+Chapter 9 Priority Queues
+40
+ public behaviors 
+41
+def
+init
+self
+42
+Create a new empty Priority Queue
+43
+self data   
+44
+45
+def
+len
+self
+46
+Return the number of items in the priority queue
+47
+return lenself data
+48
+49
+def addself key value
+50
+Add a keyvalue pair to the priority queue
+51
+self dataappendself Itemkey value
+52
+self upheaplenself data 1
+ upheap newly added position
+53
+54
+def minself
+55
+Return but do not remove kv tuple with minimum key
+56
+57
+Raise Empty exception if empty
+58
+
+59
+if selfis empty
+60
+raise Empty Priority queue is empty 
+61
+item  self data0
+62
+return item key item value
+63
+64
+def remove minself
+65
+Remove and return kv tuple with minimum key
+66
+67
+Raise Empty exception if empty
+68
+
+69
+if selfis empty
+70
+raise Empty Priority queue is empty 
+71
+self swap0 lenself data 1
+ put minimum item at the end
+72
+item  self datapop 
+ and remove it from the list
+73
+self downheap0
+ then x new root
+74
+return item key item value
+Code Fragment 95 An implementation of a priority queue using an arraybased
+heap continued from Code Fragment 94
+wwwitebooksinfo
+

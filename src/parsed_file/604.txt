@@ -1,0 +1,45 @@
+131 Abundance of Digitized Text
+583
+1311
+Notations for Strings and the Python str Class
+We use character strings as a model for text when discuss algorithms for text pro
+cessing Character strings can come from a wide variety of sources including
+scientic linguistic and Internet applications Indeed the following are examples
+of such strings
+S
+
+CGTAAACTGCTTTAATCAAACGC
+T
+
+httpwwwwileycom
+The rst string S comes from DNA applications and the second string T is the
+Internet address URL for the publisher of this book We refer to Appendix A for
+an overview of the operations supported by Pythons str class
+To allow fairly general notions of a string in our algorithm descriptions we
+only assume that characters of a string come from a known alphabet which we
+denote as  For example in the context of DNA there are four symbols in the
+standard alphabet   ACGT This alphabet  can of course be a subset of
+the ASCII or Unicode character sets but it could also be something more general
+Although we assume that an alphabet has a xed nite size denoted as  that
+size can be nontrivial as with Pythons treatment of the Unicode alphabet which
+allows for more than a million distinct characters We therefore consider the impact
+of  in our asymptotic analysis of textprocessing algorithms
+Several stringprocessing operations involve breaking large strings into smaller
+strings In order to be able to speak about the pieces that result from such oper
+ations we will rely on Pythons indexing and slicing notations For the sake of
+notation we let S denote a string of length n In that case we let Sj refer to the
+character at index j for 0 j n1 We let notation Sjk for 0 j k n denote
+the slice or substring of S consisting of characters Sj up to and including Sk1
+but not Sk By this denition note that substring Sj  j  m has length m and
+that substring Sjj is trivially the null string having length 0 In accordance with
+Python conventions the substring Sjk is also the null string when k  j
+In order to distinguish some special kinds of substrings let us refer to any
+substring of the form S0k for 0 k n as a prex of S such a prex results in
+Python when the rst index is omitted from slice notation as in Sk Similarly
+any substring of the form Sjn for 0 j n is a sufx of S such a sufx results
+in Python when the second index is omitted from slice notation as in Sj For
+example if we again take S to be the string of DNA given above then CGTAA is
+a prex of S CGC is a sufx of S and C is both a prex and sufx of S Note
+that the null string is a prex and a sufx of any string
+wwwitebooksinfo
+

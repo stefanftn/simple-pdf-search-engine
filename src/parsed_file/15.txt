@@ -1,0 +1,101 @@
+xiv
+Contents
+62
+Queues
+                              239
+621
+The Queue Abstract Data Type
+             240
+622
+ArrayBased Queue Implementation
+           241
+63
+DoubleEnded Queues                       247
+631
+The Deque Abstract Data Type
+             247
+632
+Implementing a Deque with a Circular Array        248
+633
+Deques in the Python Collections Module         249
+64
+Exercises
+                             250
+7
+Linked Lists
+255
+71
+Singly Linked Lists                         256
+711
+Implementing a Stack with a Singly Linked List      261
+712
+Implementing a Queue with a Singly Linked List      264
+72
+Circularly Linked Lists                       266
+721
+RoundRobin Schedulers
+                 267
+722
+Implementing a Queue with a Circularly Linked List    268
+73
+Doubly Linked Lists                        270
+731
+Basic Implementation of a Doubly Linked List       273
+732
+Implementing a Deque with a Doubly Linked List     275
+74
+The Positional List ADT                     277
+741
+The Positional List Abstract Data Type
+         279
+742
+Doubly Linked List Implementation             281
+75
+Sorting a Positional List
+                    285
+76
+Case Study Maintaining Access Frequencies
+        286
+761
+Using a Sorted List                     286
+762
+Using a List with the MovetoFront Heuristic       289
+77
+LinkBased vs ArrayBased Sequences             292
+78
+Exercises
+                             294
+8
+Trees
+299
+81
+General Trees                            300
+811
+Tree Denitions and Properties               301
+812
+The Tree Abstract Data Type
+              305
+813
+Computing Depth and Height                308
+82
+Binary Trees
+                           311
+821
+The Binary Tree Abstract Data Type            313
+822
+Properties of Binary Trees
+                315
+83
+Implementing Trees                        317
+831
+Linked Structure for Binary Trees              317
+832
+ArrayBased Representation of a Binary Tree
+      325
+833
+Linked Structure for General Trees             327
+84
+Tree Traversal Algorithms
+                   328
+wwwitebooksinfo
+

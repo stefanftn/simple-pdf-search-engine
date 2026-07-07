@@ -1,0 +1,39 @@
+125 Comparing Sorting Algorithms
+567
+125
+Comparing Sorting Algorithms
+At this point it might be useful for us to take a moment and consider all the algo
+rithms we have studied in this book to sort an nelement sequence
+Considering Running Time and Other Factors
+We have studied several methods such as insertionsort and selectionsort that
+have On2time behavior in the average and worst case We have also studied sev
+eral methods with Onlogntime behavior including heapsort mergesort and
+quicksort Finally the bucketsort and radixsort methods run in linear time for
+certain types of keys Certainly the selectionsort algorithm is a poor choice in any
+application since it runs in On2 time even in the best case But of the remaining
+sorting algorithms which is the best
+As with many things in life there is no clear best sorting algorithm from
+the remaining candidates There are tradeoffs involving efciency memory usage
+and stability The sorting algorithm best suited for a particular application depends
+on the properties of that application In fact the default sorting algorithm used
+by computing languages and systems has evolved greatly over time We can offer
+some guidance and observations therefore based on the known properties of the
+good sorting algorithms
+InsertionSort
+If implemented well the running time of insertionsort is On  m where m is
+the number of inversions that is the number of pairs of elements out of order
+Thus insertionsort is an excellent algorithm for sorting small sequences say less
+than 50 elements because insertionsort is simple to program and small sequences
+necessarily have few inversions Also insertionsort is quite effective for sorting
+sequences that are already almost sorted By almost we mean that the number
+of inversions is small But the On2time performance of insertionsort makes it a
+poor choice outside of these special contexts
+HeapSort
+Heapsort on the other hand runs in Onlogn time in the worst case which is
+optimal for comparisonbased sorting methods Heapsort can easily be made to ex
+ecute inplace and is a natural choice on small and mediumsized sequences when
+input data can t into main memory However heapsort tends to be outperformed
+by both quicksort and mergesort on larger sequences A standard heapsort does
+not provide a stable sort because of the swapping of elements
+wwwitebooksinfo
+

@@ -1,0 +1,40 @@
+Chapter Notes
+719
+C1520 Consider the page caching strategy based on the least frequently used
+LFU rule where the page in the cache that has been accessed the least
+often is the one that is evicted when a new page is requested If there are
+ties LFU evicts the least frequently used page that has been in the cache
+the longest Show that there is a sequence P of n requests that causes LFU
+to miss n times for a cache of m pages whereas the optimal algorithm
+will miss only Om times
+C1521 Suppose that instead of having the nodesearch function fd  1 in an
+orderd Btree T we have fd  logd What does the asymptotic run
+ning time of performing a search in T now become
+Projects
+P1522 Write a Python class that simulates the bestt worstt rstt and next
+t algorithms for memory management Determine experimentally which
+method is the best under various sequences of memory requests
+P1523 Write a Python class that implements all the methods of the ordered map
+ADT by means of an ab tree where a and b are integer constants passed
+as parameters to a constructor
+P1524 Implement the Btree data structure assuming a block size of 1024 and
+integer keys Test the number of disk transfers needed to process a
+sequence of map operations
+Chapter Notes
+The reader interested in the study of the architecture of hierarchical memory systems is
+referred to the book chapter by Burger et al 21 or the book by Hennessy and Patter
+son 50 The marksweep garbage collection method we describe is one of many different
+algorithms for performing garbage collection We encourage the reader interested in fur
+ther study of garbage collection to examine the book by Jones and Lins 56 Knuth 62
+has very nice discussions about externalmemory sorting and searching and Ullman 97
+discusses external memory structures for database systems The handbook by Gonnet and
+BaezaYates 44 compares the performance of a number of different sorting algorithms
+many of which are externalmemory algorithms Btrees were invented by Bayer and Mc
+Creight 11 and Comer 28 provides a very nice overview of this data structure The
+books by Mehlhorn 76 and Samet 87 also have nice discussions about Btrees and their
+variants Aggarwal and Vitter 3 study the IO complexity of sorting and related problems
+establishing upper and lower bounds Goodrich et al 46 study the IO complexity of
+several computational geometry problems The reader interested in further study of IO
+efcient algorithms is encouraged to examine the survey paper of Vitter 99
+wwwitebooksinfo
+

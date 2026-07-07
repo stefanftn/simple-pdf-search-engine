@@ -1,0 +1,51 @@
+736
+Bibliography
+85 R C Prim Shortest connection networks and some generalizations Bell Syst
+Tech J vol 36 pp 13891401 1957
+86 W Pugh Skip lists a probabilistic alternative to balanced trees Commun ACM
+vol 33 no 6 pp 668676 1990
+87 H Samet The Design and Analysis of Spatial Data Structures
+Reading MA
+AddisonWesley 1990
+88 R Schaffer and R Sedgewick The analysis of heapsort Journal of Algorithms
+vol 15 no 1 pp 76100 1993
+89 D D Sleator and R E Tarjan Selfadjusting binary search trees J ACM vol 32
+no 3 pp 652686 1985
+90 G A Stephen String Searching Algorithms World Scientic Press 1994
+91 M Summereld Programming in Python 3 A Complete Introduction to the Python
+Language AddisonWesley Professional 2nd ed 2009
+92 R Tamassia and G Liotta Graph drawing in Handbook of Discrete and Compu
+tational Geometry J E Goodman and J ORourke eds ch 52 pp 11631186
+CRC Press LLC 2nd ed 2004
+93 R Tarjan and U Vishkin An efcient parallel biconnectivity algorithm SIAM J
+Comput vol 14 pp 862874 1985
+94 R E Tarjan Depth rst search and linear graph algorithms SIAM J Comput
+vol 1 no 2 pp 146160 1972
+95 R E Tarjan Data Structures and Network Algorithms vol 44 of CBMSNSF Re
+gional Conference Series in Applied Mathematics Philadelphia PA Society for
+Industrial and Applied Mathematics 1983
+96 A B Tucker Jr The Computer Science and Engineering Handbook CRC Press
+1997
+97 J D Ullman Principles of Database Systems Potomac MD Computer Science
+Press 1983
+98 J van Leeuwen Graph algorithms in Handbook of Theoretical Computer Science
+J van Leeuwen ed vol A Algorithms and Complexity pp 525632 Amster
+dam Elsevier 1990
+99 J S Vitter Efcient memory access in largescale computation in Proc 8th Sym
+pos Theoret Aspects Comput Sci Lecture Notes Comput Sci SpringerVerlag
+1991
+100 J S Vitter and W C Chen Design and Analysis of Coalesced Hashing New York
+Oxford University Press 1987
+101 J S Vitter and P Flajolet Averagecase analysis of algorithms and data structures
+in Algorithms and Complexity J van Leeuwen ed vol A of Handbook of Theo
+retical Computer Science pp 431524 Amsterdam Elsevier 1990
+102 S Warshall A theorem on boolean matrices Journal of the ACM vol 9 no 1
+pp 1112 1962
+103 J W J Williams Algorithm 232 Heapsort Communications of the ACM vol 7
+no 6 pp 347348 1964
+104 D Wood Data Structures Algorithms and Performance Reading MA Addison
+Wesley 1993
+105 J Zelle Python Programming An Introduciton to Computer Science Franklin
+Beedle  Associates Inc 2nd ed 2010
+wwwitebooksinfo
+

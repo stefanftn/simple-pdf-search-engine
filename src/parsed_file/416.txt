@@ -1,0 +1,39 @@
+96 Exercises
+395
+96
+Exercises
+For help with exercises please visit the site wwwwileycomcollegegoodrich
+Reinforcement
+R91 How long would it take to remove the lognsmallest elements from a
+heap that contains n entries using the remove min operation
+R92 Suppose you label each position p of a binary tree T with a key equal to
+its preorder rank Under what circumstances is T a heap
+R93 What does each remove min call return within the following sequence of
+priority queue ADT methods add5A add4B add7F add1D
+remove min add3J add6L remove min remove min
+add8G remove min add2H remove min remove min
+R94 An airport is developing a computer simulation of airtrafc control that
+handles events such as landings and takeoffs Each event has a time stamp
+that denotes the time when the event will occur The simulation program
+needs to efciently perform the following two fundamental operations
+ Insert an event with a given time stamp that is add a future event
+ Extract the event with smallest time stamp that is determine the
+next event to process
+Which data structure should be used for the above operations Why
+R95 The min method for the UnsortedPriorityQueue class executes in On
+time as analyzed in Table 92 Give a simple modication to the class so
+that min runs in O1 time Explain any necessary modications to other
+methods of the class
+R96 Can you adapt your solution to the previous problem to make remove min
+run in O1 time for the UnsortedPriorityQueue class Explain your an
+swer
+R97 Illustrate the execution of the selectionsort algorithm on the following
+input sequence 221536441039132925
+R98 Illustrate the execution of the insertionsort algorithm on the input se
+quence of the previous problem
+R99 Give an example of a worstcase sequence with n elements for insertion
+sort and show that insertionsort runs in n2 time on such a sequence
+R910 At which positions of a heap might the third smallest key be stored
+R911 At which positions of a heap might the largest key be stored
+wwwitebooksinfo
+

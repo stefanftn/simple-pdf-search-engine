@@ -1,0 +1,43 @@
+32 The Seven Functions Used in This Book
+121
+Proposition 34 Exponent Rules Given positive integers a b and c we have
+1 bac  bac
+2 babc  bac
+3 babc  bac
+For example we have the following
+ 256  162  242  242  28  256 Exponent Rule 1
+ 243  35  323  3233  927  243 Exponent Rule 2
+ 16  102464  21026  2106  24  16 Exponent Rule 3
+We can extend the exponential function to exponents that are fractions or real
+numbers and to negative exponents as follows Given a positive integer k we de
+ne b1k to be kth root of b that is the number r such that rk  b For example
+2512  5 since 52  25 Likewise 2713  3 and 1614  2 This approach al
+lows us to dene any power whose exponent can be expressed as a fraction for
+bac  ba1c by Exponent Rule 1 For example 932  9312  72912  27
+Thus bac is really just the cth root of the integral exponent ba
+We can further extend the exponential function to dene bx for any real number
+x by computing a series of numbers of the form bac for fractions ac that get pro
+gressively closer and closer to x Any real number x can be approximated arbitrarily
+closely by a fraction ac hence we can use the fraction ac as the exponent of b
+to get arbitrarily close to bx For example the number 2 is well dened Finally
+given a negative exponent d we dene bd  1bd which corresponds to applying
+Exponent Rule 3 with a  0 and c  d For example 23  123  18
+Geometric Sums
+Suppose we have a loop for which each iteration takes a multiplicative factor longer
+than the previous one This loop can be analyzed using the following proposition
+Proposition 35 For any integer n 0 and any real number a such that a  0 and
+a  1 consider the summation
+n
+
+i0
+ai  1aa2 an
+remembering that a0  1 if a  0 This summation is equal to
+an1 1
+a1 
+Summations as shown in Proposition 35 are called geometric summations be
+cause each term is geometrically larger than the previous one if a  1 For example
+everyone working in computing should know that
+12482n1  2n 1
+for this is the largest integer that can be represented in binary notation using n bits
+wwwitebooksinfo
+

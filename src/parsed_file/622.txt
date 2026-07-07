@@ -1,0 +1,46 @@
+134 Text Compression and the Greedy Method
+601
+134
+Text Compression and the Greedy Method
+In this section we consider an important textprocessing task text compression
+In this problem we are given a string X dened over some alphabet such as the
+ASCII or Unicode character sets and we want to efciently encode X into a small
+binary string Y using only the characters 0 and 1 Text compression is useful in
+any situation where we wish to reduce bandwidth for digital communications so
+as to minimize the time needed to transmit our text Likewise text compression is
+useful for storing large documents more efciently so as to allow a xedcapacity
+storage device to contain as many documents as possible
+The method for text compression explored in this section is the Huffman code
+Standard encoding schemes such as ASCII use xedlength binary strings to en
+code characters with 7 or 8 bits in the traditional or extended ASCII systems
+respectively
+The Unicode system was originally proposed as a 16bit xed
+length representation although common encodings reduce the space usage by al
+lowing common groups of characters such as those from the ASCII system with
+fewer bits The Huffman code saves space over a xedlength encoding by using
+short codeword strings to encode highfrequency characters and long codeword
+strings to encode lowfrequency characters Furthermore the Huffman code uses
+a variablelength encoding specically optimized for a given string X over any al
+phabet The optimization is based on the use of character frequencies where we
+have for each character c a count fc of the number of times c appears in the
+string X
+To encode the string X we convert each character in X to a variablelength
+codeword and we concatenate all these codewords in order to produce the en
+coding Y for X In order to avoid ambiguities we insist that no codeword in our
+encoding be a prex of another codeword in our encoding Such a code is called
+a prex code and it simplies the decoding of Y to retrieve X See Figure 139
+Even with this restriction the savings produced by a variablelength prex code
+can be signicant particularly if there is a wide variance in character frequencies
+as is the case for natural language text in almost every written language
+Huffmans algorithm for producing an optimal variablelength prex code for
+X is based on the construction of a binary tree T that represents the code Each
+edge in T represents a bit in a codeword with an edge to a left child representing
+a 0 and an edge to a right child representing a 1 Each leaf v is associated
+with a specic character and the codeword for that character is dened by the
+sequence of bits associated with the edges in the path from the root of T to v See
+Figure 139 Each leaf v has a frequency fv which is simply the frequency in
+X of the character associated with v In addition we give each internal node v in T
+a frequency fv that is the sum of the frequencies of all the leaves in the subtree
+rooted at v
+wwwitebooksinfo
+

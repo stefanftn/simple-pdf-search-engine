@@ -1,0 +1,41 @@
+103 Sorted Maps
+435
+Maxima Sets
+Life is full of tradeoffs We often have to trade off a desired performance measure
+against a corresponding cost Suppose for the sake of an example we are interested
+in maintaining a database rating automobiles by their maximum speeds and their
+cost We would like to allow someone with a certain amount of money to query our
+database to nd the fastest car they can possibly afford
+We can model such a tradeoff problem as this by using a keyvalue pair to
+model the two parameters that we are trading off which in this case would be the
+pair costspeed for each car Notice that some cars are strictly better than other
+cars using this measure For example a car with costspeed pair 20000100 is
+strictly better than a car with costspeed pair 3000090 At the same time there
+are some cars that are not strictly dominated by another car For example a car with
+costspeed pair 20000100 may be better or worse than a car with costspeed pair
+30000120 depending on how much money we have to spend See Figure 109
+Figure 109 Illustrating the costperformance tradeoff with pairs represented by
+points in the plane Notice that point p is strictly better than points c d and e but
+may be better or worse than points a b f g and h depending on the price we are
+willing to pay Thus if we were to add p to our set we could remove the points c
+d and e but not the others
+Formally we say a costperformance pair ab dominates pair cd  ab
+if a c and b d that is if the rst pair has no greater cost and at least as good
+performance A pair ab is called a maximum pair if it is not dominated by any
+other pair We are interested in maintaining the set of maxima of a collection of
+costperformance pairs That is we would like to add new pairs to this collection
+for example when a new car is introduced and to query this collection for a given
+dollar amount d to nd the fastest car that costs no more than d dollars
+Performance
+Cost
+d
+f
+h
+a
+p
+g
+b
+e
+c
+wwwitebooksinfo
+

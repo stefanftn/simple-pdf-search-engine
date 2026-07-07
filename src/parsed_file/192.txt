@@ -1,0 +1,85 @@
+44 Further Examples of Recursion
+171
+Reversing a Sequence with Recursion
+Next let us consider the problem of reversing the n elements of a sequence S so
+that the rst element becomes the last the second element becomes second to the
+last and so on We can solve this problem using linear recursion by observing that
+the reversal of a sequence can be achieved by swapping the rst and last elements
+and then recursively reversing the remaining elements We present an implemen
+tation of this algorithm in Code Fragment 410 using the convention that the rst
+time we call this algorithm we do so as reverseS 0 lenS
+1
+def reverseS start stop
+2
+Reverse elements in implicit slice Sstartstop
+3
+if start  stop 1
+ if at least 2 elements
+4
+Sstart Sstop1  Sstop1 Sstart
+ swap rst and last
+5
+reverseS start1 stop1
+ recur on rest
+Code Fragment 410 Reversing the elements of a sequence using linear recursion
+Note that there are two implicit base case scenarios When start  stop the
+implicit range is empty and when start  stop1 the implicit range has only
+one element In either of these cases there is no need for action as a sequence
+with zero elements or one element is trivially equal to its reversal When otherwise
+invoking recursion we are guaranteed to make progress towards a base case as
+the difference stopstart decreases by two with each call see Figure 411 If n
+is even we will eventually reach the start  stop case and if n is odd we will
+eventually reach the start  stop 1 case
+The above argument implies that the recursive algorithm of Code Fragment 410
+is guaranteed to terminate after a total of 1
+ n
+2
+
+recursive calls Since each call
+involves a constant amount of work the entire process runs in On time
+6
+3
+6
+2
+8
+9
+5
+5
+9
+8
+2
+6
+3
+4
+5
+3
+6
+2
+8
+9
+4
+5
+9
+8
+2
+6
+3
+4
+5
+9
+6
+2
+8
+3
+4
+5
+0
+1
+2
+3
+4
+4
+Figure 411 A trace of the recursion for reversing a sequence The shaded portion
+has yet to be reversed
+wwwitebooksinfo
+

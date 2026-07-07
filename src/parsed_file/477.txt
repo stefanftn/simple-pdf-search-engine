@@ -1,0 +1,50 @@
+456
+Chapter 10 Maps Hash Tables and Skip Lists
+C1039 Although keys in a map are distinct the binary search algorithm can be
+applied in a more general setting in which an array stores possibly duplica
+tive elements in nondecreasing order Consider the goal of identifying the
+index of the leftmost element with key greater than or equal to given k
+Does the nd index method as given in Code Fragment 108 guarantee
+such a result Does the nd index method as given in Exercise R1021
+guarantee such a result Justify your answers
+C1040 Suppose we are given two sorted search tables S and T each with n entries
+with S and T being implemented with arrays Describe an Olog2 n
+time algorithm for nding the kth smallest key in the union of the keys
+from S and T assuming no duplicates
+C1041 Give an Ologntime solution for the previous problem
+C1042 Suppose that each row of an nn array A consists of 1s and 0s such that
+in any row of A all the 1s come before any 0s in that row Assuming A
+is already in memory describe a method running in Onlogn time not
+On2 time for counting the number of 1s in A
+C1043 Given a collection C of n costperformance pairs c p describe an algo
+rithm for nding the maxima pairs of C in Onlogn time
+C1044 Show that the methods abovep and prevp are not actually needed to
+efciently implement a map using a skip list That is we can imple
+ment insertions and deletions in a skip list using a strictly topdown scan
+forward approach without ever using the above or prev methods
+Hint
+In the insertion algorithm rst repeatedly ip the coin to determine the
+level where you should start inserting the new entry
+C1045 Describe how to modify a skiplist representation so that indexbased
+operations such as retrieving the item at index j can be performed in
+Ologn expected time
+C1046 For sets S and T the syntax S  T returns a new set that is the symmet
+ric difference that is a set of elements that are in precisely one of S or
+T This syntax is supported by the special
+xor
+method Provide an
+implementation of that method in the context of the MutableSet abstract
+base class relying only on the ve primary abstract methods of that class
+C1047 In the context of the MutableSet abstract base class describe a concrete
+implementation of the
+and
+method which supports the syntax S  T
+for computing the intersection of two existing sets
+C1048 An inverted le is a critical data structure for implementing a search en
+gine or the index of a book Given a document D which can be viewed
+as an unordered numbered list of words an inverted le is an ordered list
+of words L such that for each word w in L we store the indices of the
+places in D where w appears Design an efcient algorithm for construct
+ing L from D
+wwwitebooksinfo
+

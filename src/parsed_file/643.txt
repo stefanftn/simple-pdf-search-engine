@@ -1,0 +1,51 @@
+622
+Chapter 14 Graph Algorithms
+Example 145 We can study air transportation by constructing a graph G called
+a ight network whose vertices are associated with airports and whose edges
+are associated with ights See Figure 142 In graph G the edges are directed
+because a given ight has a specic travel direction The endpoints of an edge e in
+G correspond respectively to the origin and destination of the ight corresponding
+to e Two airports are adjacent in G if there is a ight that ies between them
+and an edge e is incident to a vertex v in G if the ight for e ies to or from the
+airport for v The outgoing edges of a vertex v correspond to the outbound ights
+from vs airport and the incoming edges correspond to the inbound ights to vs
+airport Finally the indegree of a vertex v of G corresponds to the number of
+inbound ights to vs airport and the outdegree of a vertex v in G corresponds to
+the number of outbound ights
+ORD
+MIA
+NW 35
+AA 903
+DL 247
+DL 335
+AA 49
+AA 411
+AA 523
+UA 120
+UA 877
+SW 45
+AA 1387
+DFW
+LAX
+SFO
+BOS
+JFK
+Figure 142 Example of a directed graph representing a ight network The end
+points of edge UA 120 are LAX and ORD hence LAX and ORD are adjacent
+The indegree of DFW is 3 and the outdegree of DFW is 2
+The denition of a graph refers to the group of edges as a collection not a
+set thus allowing two undirected edges to have the same end vertices and for two
+directed edges to have the same origin and the same destination Such edges are
+called parallel edges or multiple edges A ight network can contain parallel edges
+Example 145 such that multiple edges between the same pair of vertices could
+indicate different ights operating on the same route at different times of the day
+Another special type of edge is one that connects a vertex to itself Namely we say
+that an edge undirected or directed is a selfloop if its two endpoints coincide A
+selfloop may occur in a graph associated with a city map Example 143 where
+it would correspond to a circle a curving street that returns to its starting point
+With few exceptions graphs do not have parallel edges or selfloops Such
+graphs are said to be simple Thus we can usually say that the edges of a simple
+graph are a set of vertex pairs and not just a collection Throughout this chapter
+we assume that a graph is simple unless otherwise specied
+wwwitebooksinfo
+

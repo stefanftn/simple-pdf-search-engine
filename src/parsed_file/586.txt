@@ -1,0 +1,40 @@
+124 Studying Sorting through an Algorithmic Lens
+565
+It is easy to see that bucketsort runs in On  N time and uses On  N
+space Hence bucketsort is efcient when the range N of values for the keys is
+small compared to the sequence size n say N  On or N  Onlogn Still its
+performance deteriorates as N grows compared to n
+An important property of the bucketsort algorithm is that it works correctly
+even if there are many different elements with the same key Indeed we described
+it in a way that anticipates such occurrences
+Stable Sorting
+When sorting keyvalue pairs an important issue is how equal keys are handled Let
+S  k0v0kn1vn1 be a sequence of such entries We say that a sorting
+algorithm is stable if for any two entries kivi and kjvj of S such that ki  kj
+and kivi precedes kjvj in S before sorting that is i  j entry kivi also
+precedes entry kjvj after sorting Stability is important for a sorting algorithm
+because applications may want to preserve the initial order of elements with the
+same key
+Our informal description of bucketsort in Code Fragment 127 guarantees sta
+bility as long as we ensure that all sequences act as queues with elements processed
+and removed from the front of a sequence and inserted at the back That is when
+initially placing elements of S into buckets we should process S from front to back
+and add each element to the end of its bucket Subsequently when transferring el
+ements from the buckets back to S we should process each Bi from front to back
+with those elements added to the end of S
+RadixSort
+One of the reasons that stable sorting is so important is that it allows the bucketsort
+approach to be applied to more general contexts than to sort integers Suppose for
+example that we want to sort entries with keys that are pairs kl where k and l
+are integers in the range 0N 1 for some integer N 2 In a context such as this
+it is common to dene an order on these keys using the lexicographic dictionary
+convention where k1l1  k2l2 if k1  k2 or if k1  k2 and l1  l2 see page 15
+This is a pairwise version of the lexicographic comparison function which can be
+applied to equallength character strings or to tuples of length d
+The radixsort algorithm sorts a sequence S of entries with keys that are pairs
+by applying a stable bucketsort on the sequence twice rst using one component
+of the pair as the key when ordering and then using the second component But
+which order is correct Should we rst sort on the ks the rst component and
+then on the ls the second component or should it be the other way around
+wwwitebooksinfo
+

@@ -1,0 +1,51 @@
+434
+Chapter 10 Maps Hash Tables and Skip Lists
+1032
+Two Applications of Sorted Maps
+In this section we explore applications in which there is particular advantage to
+using a sorted map rather than a traditional unsorted map To apply a sorted
+map keys must come from a domain that is totally ordered Furthermore to take
+advantage of the inexact or range searches afforded by a sorted map there should
+be some reason why nearby keys have relevance to a search
+Flight Databases
+There are several Web sites on the Internet that allow users to perform queries on
+ight databases to nd ights between various cities typically with the intent to
+buy a ticket To make a query a user species origin and destination cities a depar
+ture date and a departure time To support such queries we can model the ight
+database as a map where keys are Flight objects that contain elds corresponding
+to these four parameters That is a key is a tuple
+k  origindestinationdatetime
+Additional information about a ight such as the ight number the number of seats
+still available in rst F and coach Y class the ight duration and the fare can
+be stored in the value object
+Finding a requested ight is not simply a matter of nding an exact match
+for a requested query Although a user typically wants to exactly match the ori
+gin and destination cities he or she may have exibility for the departure date
+and certainly will have some exibility for the departure time on a specic day
+We can handle such a query by ordering our keys lexicographically Then an ef
+cient implementation for a sorted map would be a good way to satisfy users
+queries For instance given a user query key k we could call nd gek to return
+the rst ight between the desired cities having a departure date and time match
+ing the desired query or later Better yet with wellconstructed keys we could
+use nd rangek1 k2 to nd all ights within a given range of times For exam
+ple if k1  ORD PVD 05May 0930 and k2  ORD PVD 05May 2000
+a respective call to nd rangek1 k2 might result in the following sequence of
+keyvalue pairs
+ORD PVD 05May 0953
+
+AA 1840 F5 Y15 0205
+251
+ORD PVD 05May 1329
+
+AA 600 F2 Y0 0216
+713
+ORD PVD 05May 1739
+
+AA 416 F3 Y9 0209
+365
+ORD PVD 05May 1950
+
+AA 1828 F9 Y25 0213
+186
+wwwitebooksinfo
+

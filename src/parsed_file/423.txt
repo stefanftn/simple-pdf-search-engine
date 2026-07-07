@@ -1,0 +1,50 @@
+402
+Chapter 10 Maps Hash Tables and Skip Lists
+101
+Maps and Dictionaries
+Pythons dict class is arguably the most signicant data structure in the language It
+represents an abstraction known as a dictionary in which unique keys are mapped
+to associated values Because of the relationship they express between keys and
+values dictionaries are commonly known as associative arrays or maps In this
+book we use the term dictionary when specically discussing Pythons dict class
+and the term map when discussing the more general notion of the abstract data type
+As a simple example Figure 101 illustrates a map from the names of countries
+to their associated units of currency
+Rupee
+Turkey
+Spain
+China
+United States
+India
+Greece
+Lira
+Euro
+Yuan
+Dollar
+Figure 101 A map from countries the keys to their units of currency the values
+We note that the keys the country names are assumed to be unique but the values
+the currency units are not necessarily unique For example we note that Spain
+and Greece both use the euro for currency Maps use an arraylike syntax for in
+dexing such as currency Greece  to access a value associated with a given key
+or currency Greece  
+Drachma
+to remap it to a new value Unlike a stan
+dard array indices for a map need not be consecutive nor even numeric Common
+applications of maps include the following
+ A universitys information system relies on some form of a student ID as a
+key that is mapped to that students associated record such as the students
+name address and course grades serving as the value
+ The domainname system DNS maps a host name such as wwwwileycom
+to an InternetProtocol IP address such as 208215179146
+ A social media site typically relies on a nonnumeric username as a key that
+can be efciently mapped to a particular users associated information
+ A computer graphics system may map a color name such as turquoise 
+to the triple of numbers that describes the colors RGB redgreenblue rep
+resentation such as 64224208
+ Python uses a dictionary to represent each namespace mapping an identifying
+string such as pi  to an associated object such as 314159
+In this chapter and the next we demonstrate that a map may be implemented so
+that a search for a key and its associated value can be performed very efciently
+thereby supporting fast lookup in such applications
+wwwitebooksinfo
+

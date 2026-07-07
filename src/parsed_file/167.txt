@@ -1,0 +1,43 @@
+146
+Chapter 3 Algorithm Analysis
+C348 Consider the following justication that the Fibonacci function Fn
+see Proposition 320 is On
+Base case n 2 F1  1 and F2  2
+Induction step n  2 Assume claim true for n  n Consider n Fn 
+Fn2Fn1 By induction Fn2 is On2 and Fn1 is
+On1 Then Fn is On2n1 by the identity presented in
+Exercise R311 Therefore Fn is On
+What is wrong with this justication
+C349 Consider the Fibonacci function Fn see Proposition 320 Show by
+induction that Fn is 32n
+C350 Let px be a polynomial of degree n that is px  n
+i0 aixi
+a Describe a simple On2time algorithm for computing px
+b Describe an Onlogntime algorithm for computing px based upon
+a more efcient calculation of xi
+c Now consider a rewriting of px as
+px  a0 xa1 xa2 xa3 xan1 xan
+which is known as Horners method Using the bigOh notation charac
+terize the number of arithmetic operations this method executes
+C351 Show that the summation n
+i1 logi is Onlogn
+C352 Show that the summation n
+i1 logi is nlogn
+C353 An evil king has n bottles of wine and a spy has just poisoned one of
+them Unfortunately they do not know which one it is The poison is very
+deadly just one drop diluted even a billion to one will still kill Even so
+it takes a full month for the poison to take effect Design a scheme for
+determining exactly which one of the wine bottles was poisoned in just
+one months time while expending Ologn taste testers
+C354 A sequence S contains n integers taken from the interval 04n with repe
+titions allowed Describe an efcient algorithm for determining an integer
+value k that occurs the most often in S What is the running time of your
+algorithm
+Projects
+P355 Perform an experimental analysis of the three algorithms prex average1
+prex average2 and prex average3 from Section 333 Visualize their
+running times as a function of the input size with a loglog chart
+P356 Perform an experimental analysis that compares the relative running times
+of the functions shown in Code Fragment 310
+wwwitebooksinfo
+

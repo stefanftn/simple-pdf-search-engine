@@ -1,0 +1,44 @@
+718
+Chapter 15 Memory Management and BTrees
+C1511 Describe an externalmemory data structure to implement the queue ADT
+so that the total number of disk transfers needed to process a sequence of
+k enqueue and dequeue operations is OkB
+C1512 Describe an externalmemory version of the PositionalList ADT Sec
+tion 74 with block size B such that an iteration of a list of length n is
+completed using OnB transfers in the worst case and all other methods
+of the ADT require only O1 transfers
+C1513 Change the rules that dene redblack trees so that each redblack tree T
+has a corresponding 48 tree and vice versa
+C1514 Describe a modied version of the Btree insertion algorithm so that each
+time we create an overow because of a split of a node w we redistribute
+keys among all of ws siblings so that each sibling holds roughly the same
+number of keys possibly cascading the split up to the parent of w What
+is the minimum fraction of each block that will always be lled using this
+scheme
+C1515 Another possible externalmemory map implementation is to use a skip
+list but to collect consecutive groups of OB nodes in individual blocks
+on any level in the skip list In particular we dene an orderd Bskip
+list to be such a representation of a skip list structure where each block
+contains at least d2list nodes and at most d list nodes Let us also
+choose d in this case to be the maximum number of list nodes from a level
+of a skip list that can t into one block Describe how we should modify
+the skiplist insertion and removal algorithms for a Bskip list so that the
+expected height of the structure is OlognlogB
+C1516 Describe how to use a Btree to implement the partition unionnd ADT
+from Section 1473 so that the union and nd operations each use at
+most OlognlogB disk transfers
+C1517 Suppose we are given a sequence S of n elements with integer keys such
+that some elements in S are colored blue and some elements in S are
+colored red In addition say that a red element e pairs with a blue
+element f if they have the same key value Describe an efcient external
+memory algorithm for nding all the redblue pairs in S How many disk
+transfers does your algorithm perform
+C1518 Consider the page caching problem where the memory cache can hold m
+pages and we are given a sequence P of n requests taken from a pool
+of m  1 possible pages Describe the optimal strategy for the ofine
+algorithm and show that it causes at most m  nm page misses in total
+starting from an empty cache
+C1519 Describe an efcient externalmemory algorithm that determines whether
+an array of n integers contains a value occurring more than n2 times
+wwwitebooksinfo
+

@@ -1,0 +1,57 @@
+358
+Chapter 8 Trees
+Europe
+Asia
+Africa
+Australia
+Canada
+Overseas
+S America
+Domestic
+International
+Sales
+Sales 
+Domestic
+International 
+Canada
+S America
+Overseas 
+Africa
+Europe
+Asia
+Australia
+
+
+
+a
+b
+Figure 824 a Tree T b indented parenthetic representation of T
+C856 The indented parenthetic representation of a tree T is a variation of the
+parenthetic representation of T see Code Fragment 825 that uses inden
+tation and line breaks as illustrated in Figure 824 Give an algorithm that
+prints this representation of a tree
+C857 Let T be a binary tree with n positions Dene a Roman position to be
+a position p in T such that the number of descendants in ps left subtree
+differ from the number of descendants in ps right subtree by at most 5
+Describe a lineartime method for nding each position p of T such that
+p is not a Roman position but all of ps descendants are Roman
+C858 Let T be a tree with n positions Dene the lowest common ancestor
+LCA between two positions p and q as the lowest position in T that has
+both p and q as descendants where we allow a position to be a descendant
+of itself Given two positions p and q describe an efcient algorithm for
+nding the LCA of p and q What is the running time of your algorithm
+C859 Let T be a binary tree with n positions and for any position p in T let dp
+denote the depth of p in T The distance between two positions p and q
+in T is dp dq 2da where a is the lowest common ancestor LCA of p
+and q The diameter of T is the maximum distance between two positions
+in T Describe an efcient algorithm for nding the diameter of T What
+is the running time of your algorithm
+C860 Suppose each position p of a binary tree T is labeled with its value fp in
+a level numbering of T Design a fast method for determining fa for the
+lowest common ancestor LCA a of two positions p and q in T given
+fp and fq You do not need to nd position a just value fa
+C861 Give an alternative implementation of the build expression tree method
+of the ExpressionTree class that relies on recursion to perform an implicit
+Euler tour of the tree that is being built
+wwwitebooksinfo
+

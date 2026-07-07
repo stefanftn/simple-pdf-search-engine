@@ -1,0 +1,41 @@
+712
+Chapter 15 Memory Management and BTrees
+1531
+ab Trees
+To reduce the number of externalmemory accesses when searching we can repre
+sent our map using a multiway search tree Section 1151 This approach gives
+rise to a generalization of the 24 tree data structure known as the ab tree
+An ab tree is a multiway search tree such that each node has between a and
+b children and stores between a1 and b1 entries The algorithms for searching
+inserting and removing entries in an ab tree are straightforward generalizations
+of the corresponding ones for 24 trees The advantage of generalizing 24 trees
+to ab trees is that a generalized class of trees provides a exible search structure
+where the size of the nodes and the running time of the various map operations
+depends on the parameters a and b By setting the parameters a and b appropriately
+with respect to the size of disk blocks we can derive a data structure that achieves
+good externalmemory performance
+Denition of an ab Tree
+An ab tree where parameters a and b are integers such that 2 a b 12
+is a multiway search tree T with the following additional restrictions
+Size Property Each internal node has at least a children unless it is the root and
+has at most b children
+Depth Property All the external nodes have the same depth
+Proposition 151 The height of an ab tree storing n entries is lognlogb
+and Olognloga
+Justication
+Let T be an ab tree storing n entries and let h be the height of
+T We justify the proposition by establishing the following bounds on h
+1
+logb logn1 h 
+1
+loga log n1
+2
+1
+By the size and depth properties the number n of external nodes of T is at least
+2ah1 and at most bh By Proposition 117 n  n1 Thus
+2ah1 n1 bh
+Taking the logarithm in base 2 of each term we get
+h1loga1 logn1 hlogb
+An algebraic manipulation of these inequalities completes the justication
+wwwitebooksinfo
+

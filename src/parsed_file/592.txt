@@ -1,0 +1,39 @@
+127 Selection
+571
+127
+Selection
+As important as it is sorting is not the only interesting problem dealing with a total
+order relation on a set of elements There are a number of applications in which
+we are interested in identifying a single element in terms of its rank relative to
+the sorted order of the entire set Examples include identifying the minimum and
+maximum elements but we may also be interested in say identifying the median
+element that is the element such that half of the other elements are smaller and the
+remaining half are larger In general queries that ask for an element with a given
+rank are called order statistics
+Dening the Selection Problem
+In this section we discuss the general orderstatistic problem of selecting the kth
+smallest element from an unsorted collection of n comparable elements This is
+known as the selection problem Of course we can solve this problem by sorting
+the collection and then indexing into the sorted sequence at index k 1 Using
+the best comparisonbased sorting algorithms this approach would take Onlogn
+time which is obviously an overkill for the cases where k  1 or k  n or even
+k  2 k  3 k  n 1 or k  n 5 because we can easily solve the selection
+problem for these values of k in On time Thus a natural question to ask is
+whether we can achieve an On running time for all values of k including the
+interesting case of nding the median where k  n2
+1271
+PruneandSearch
+We can indeed solve the selection problem in On time for any value of k More
+over the technique we use to achieve this result involves an interesting algorithmic
+design pattern This design pattern is known as pruneandsearch or decrease
+andconquer In applying this design pattern we solve a given problem that is
+dened on a collection of n objects by pruning away a fraction of the n objects
+and recursively solving the smaller problem When we have nally reduced the
+problem to one dened on a constantsized collection of objects we then solve
+the problem using some bruteforce method Returning back from all the recursive
+calls completes the construction In some cases we can avoid using recursion in
+which case we simply iterate the pruneandsearch reduction step until we can ap
+ply a bruteforce method and stop Incidentally the binary search method described
+in Section 413 is an example of the pruneandsearch design pattern
+wwwitebooksinfo
+

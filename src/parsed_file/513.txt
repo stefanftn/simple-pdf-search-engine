@@ -1,0 +1,49 @@
+492
+Chapter 11 Search Trees
+14
+11
+12
+5
+7
+13
+17
+16
+8
+4
+6
+3
+10
+a
+16
+6
+5
+17
+8
+3
+10
+4
+12
+7
+14
+13
+11
+b
+17
+11
+4
+12
+6
+5
+7
+13
+16
+14
+8
+3
+10
+c
+Figure 1119 Example of splaying a node a splaying the node storing 14 starts
+with a zigzag b after the zigzag c the next step will be a zigzig Continues
+in Figure 1120
+wwwitebooksinfo
+

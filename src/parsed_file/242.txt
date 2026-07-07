@@ -1,0 +1,73 @@
+56 Multidimensional Data Sets
+221
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+1
+2
+2
+3
+4
+5
+1
+2
+4
+5
+1
+2
+data
+3
+4
+5
+1
+Figure 524 A valid representation of a 36 data set as a list of lists For simplic
+ity we overlook the fact that the values in the secondary lists are referential
+To properly initialize a twodimensional list we must ensure that each cell of
+the primary list refers to an independent instance of a secondary list This can be
+accomplished through the use of Pythons list comprehension syntax
+data   0
+c for j in ranger 
+This command produces a valid conguration similar to the one shown in Fig
+ure 524 By using list comprehension the expression 0
+c is reevaluated for
+each pass of the embedded for loop Therefore we get r distinct secondary lists as
+desired We note that the variable j in that command is irrelevant we simply need
+a for loop that iterates r times
+TwoDimensional Arrays and Positional Games
+Many computer games be they strategy games simulation games or rstperson
+conict games involve objects that reside in a twodimensional space Software for
+such positional games need a way of representing such a twodimensional board
+and in Python the list of lists is a natural choice
+TicTacToe
+As most school children know TicTacToe is a game played in a threebythree
+board Two playersX and Oalternate in placing their respective marks in the
+cells of this board starting with player X If either player succeeds in getting three
+of his or her marks in a row column or diagonal then that player wins
+This is admittedly not a sophisticated positional game and its not even that
+much fun to play since a good player O can always force a tie TicTacToes saving
+grace is that it is a nice simple example showing how twodimensional arrays can
+be used for positional games Software for more sophisticated positional games
+such as checkers chess or the popular simulation games are all based on the same
+approach we illustrate here for using a twodimensional array for TicTacToe
+wwwitebooksinfo
+

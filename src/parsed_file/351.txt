@@ -1,0 +1,77 @@
+330
+Chapter 8 Trees
+842
+BreadthFirst Tree Traversal
+Although the preorder and postorder traversals are common ways of visiting the
+positions of a tree another common approach is to traverse a tree so that we visit
+all the positions at depth d before we visit the positions at depth d  1 Such an
+algorithm is known as a breadthrst traversal
+A breadthrst traversal is a common approach used in software for playing
+games A game tree represents the possible choices of moves that might be made
+by a player or computer during a game with the root of the tree being the initial
+conguration for the game For example Figure 817 displays a partial game tree
+for TicTacToe
+X
+X
+X
+O
+X
+X O
+X
+O
+X
+O
+X
+O
+X
+O
+O X
+X
+O
+X
+O
+X
+O
+O
+X
+X
+O
+16
+3
+2
+4
+1
+5
+6
+8
+7
+9
+10
+11
+12
+13
+14
+15
+Figure 817 Partial game tree for TicTacToe with annotations displaying the or
+der in which positions are visited in a breadthrst traversal
+A breadthrst traversal of such a game tree is often performed because a computer
+may be unable to explore a complete game tree in a limited amount of time So the
+computer will consider all moves then responses to those moves going as deep as
+computational time allows
+Pseudocode for a breadthrst traversal is given in Code Fragment 814 The
+process is not recursive since we are not traversing entire subtrees at once We use
+a queue to produce a FIFO ie rstin rstout semantics for the order in which
+we visit nodes The overall running time is On due to the n calls to enqueue and
+n calls to dequeue
+Algorithm breadthrstT
+Initialize queue Q to contain Troot
+while Q not empty do
+p  Qdequeue
+p is the oldest entry in the queue
+perform the visit action for position p
+for each child c in Tchildrenp do
+Qenqueuec
+add ps children to the end of the queue for later visits
+Code Fragment 814 Algorithm for performing a breadthrst traversal of a tree
+wwwitebooksinfo
+

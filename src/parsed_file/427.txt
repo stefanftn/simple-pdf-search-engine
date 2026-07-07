@@ -1,0 +1,68 @@
+406
+Chapter 10 Maps Hash Tables and Skip Lists
+1013
+Pythons MutableMapping Abstract Base Class
+Section 243 provides an introduction to the concept of an abstract base class
+and the role of such classes in Pythons collections module Methods that are de
+clared to be abstract in such a base class must be implemented by concrete sub
+classes However an abstract base class may provide concrete implementation of
+other methods that depend upon use of the presumed abstract methods This is an
+example of the template method design pattern
+The collections module provides two abstract base classes that are relevant to
+our current discussion the Mapping and MutableMapping classes The Mapping
+class includes all nonmutating methods supported by Pythons dict class while the
+MutableMapping class extends that to include the mutating methods What we
+dene as the map ADT in Section 1011 is akin to the MutableMapping abstract
+base class in Pythons collections module
+The signicance of these abstract base classes is that they provide a framework
+to assist in creating a userdened map class In particular the MutableMapping
+class provides concrete implementations for all behaviors other than the rst ve
+outlined in Section 1011
+getitem
+
+setitem
+
+delitem
+
+len
+ and
+iter
+ As we implement the map abstraction with various data structures as
+long as we provide the ve core behaviors we can inherit all other derived behav
+iors by simply declaring MutableMapping as a parent class
+To better understand the MutableMapping class we provide a few examples of
+how concrete behaviors can be derived from the ve core abstractions For example
+the
+contains
+method supporting the syntax k in M could be implemented by
+making a guarded attempt to retrieve selfk to determine if the key exists
+def
+contains
+self k
+try
+selfk
+ access via
+getitem
+ignore result
+return True
+except KeyError
+return False
+ attempt failed
+A similar approach might be used to provide the logic of the setdefault method
+def setdefaultself k d
+try
+return selfk
+ if
+getitem
+succeeds return value
+except KeyError
+ otherwise
+selfk  d
+ set default value with
+setitem
+return d
+ and return that newly assigned value
+We leave as exercises the implementations of the remaining concrete methods of
+the MutableMapping class
+wwwitebooksinfo
+

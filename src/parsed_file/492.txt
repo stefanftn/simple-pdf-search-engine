@@ -1,0 +1,79 @@
+111 Binary Search Trees
+471
+80
+def nd minself
+81
+Return keyvalue pair with minimum key or None if empty
+82
+if selfis empty
+83
+return None
+84
+else
+85
+p  selfrst
+86
+return pkey pvalue
+87
+88
+def nd geself k
+89
+Return keyvalue pair with least key greater than or equal to k
+90
+91
+Return None if there does not exist such a key
+92
+
+93
+if selfis empty
+94
+return None
+95
+else
+96
+p  selfnd positionk
+ may not nd exact match
+97
+if pkey   k
+ ps key is too small
+98
+p  selfafterp
+99
+return pkey pvalue if p is not None else None
+100
+101
+def nd rangeself start stop
+102
+Iterate all keyvalue pairs such that start  key  stop
+103
+104
+If start is None iteration begins with minimum key of map
+105
+If stop is None iteration continues through the maximum key of map
+106
+
+107
+if not selfis empty
+108
+if start is None
+109
+p  selfrst
+110
+else
+111
+ we initialize p with logic similar to nd ge
+112
+p  selfnd positionstart
+113
+if pkey   start
+114
+p  selfafterp
+115
+while p is not None and stop is None or pkey   stop
+116
+yield pkey pvalue
+117
+p  selfafterp
+Code Fragment 116 Some of the sorted map operations for the TreeMap class
+wwwitebooksinfo
+

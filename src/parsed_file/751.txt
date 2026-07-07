@@ -1,0 +1,46 @@
+730
+Appendix B Useful Mathematical Facts
+Proposition B19 The Linearity of Expectation Let X and Y be two ran
+dom variables and let c be a number Then
+EX Y  EXEY
+and
+EcX  cEX
+Example B20 Let X be a random variable that assigns the outcome of the roll
+of two fair dice to the sum of the number of dots showing Then EX  7
+Justication
+To justify this claim let X1 and X2 be random variables corre
+sponding to the number of dots on each die Thus X1  X2 ie they are two
+instances of the same function and EX  EX1  X2  EX1  EX2 Each
+outcome of the roll of a fair die occurs with probability 16 Thus
+EXi  1
+6  2
+6  3
+6  4
+6  5
+6  6
+6  7
+2
+for i  12 Therefore EX  7
+Two random variables X and Y are independent if
+PrX  xY  y  PrX  x
+for all real numbers x and y
+Proposition B21 If two random variables X and Y are independent then
+EXY  EXEY
+Example B22 Let X be a random variable that assigns the outcome of a roll of
+two fair dice to the product of the number of dots showing Then EX  494
+Justication
+Let X1 and X2 be random variables denoting the number of dots
+on each die The variables X1 and X2 are clearly independent hence
+EX  EX1X2  EX1EX2  722  494
+The following bound and corollaries that follow from it are known as Chernoff
+bounds
+Proposition B23 Let X be the sum of a nite number of independent 01 ran
+dom variables and let   0 be the expected value of X Then for   0
+PrX  1 
+
+e
+11
+
+
+wwwitebooksinfo
+

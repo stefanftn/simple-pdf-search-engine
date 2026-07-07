@@ -1,0 +1,46 @@
+446
+Chapter 10 Maps Hash Tables and Skip Lists
+105
+Sets Multisets and Multimaps
+We conclude this chapter by examining several additional abstractions that are
+closely related to the map ADT and that can be implemented using data structures
+similar to those for a map
+ A set is an unordered collection of elements without duplicates that typi
+cally supports efcient membership tests In essence elements of a set are
+like keys of a map but without any auxiliary values
+ A multiset also known as a bag is a setlike container that allows duplicates
+ A multimap is similar to a traditional map in that it associates values with
+keys however in a multimap the same key can be mapped to multiple val
+ues For example the index of this book maps a given term to one or more
+locations at which the term occurs elsewhere in the book
+1051
+The Set ADT
+Python provides support for representing the mathematical notion of a set through
+the builtin classes frozenset and set as originally discussed in Chapter 1 with
+frozenset being an immutable form Both of those classes are implemented using
+hash tables in Python
+Pythons collections module denes abstract base classes that essentially mirror
+these builtin classes Although the choice of names is counterintuitive the abstract
+base class collectionsSet matches the concrete frozenset class while the abstract
+base class collectionsMutableSet is akin to the concrete set class
+In our own discussion we equate the set ADT with the behavior of the built
+in set class and thus the collectionsMutableSet base class We begin by listing
+what we consider to be the ve most fundamental behaviors for a set S
+Sadde Add element e to the set This has no effect if the set
+already contains e
+Sdiscarde Remove element e from the set if present This has no
+effect if the set does not contain e
+e in S Return True if the set contains element e In Python this
+is implemented with the special
+contains
+method
+lenS Return the number of elements in set S In Python this
+is implemented with the special method
+len
+
+iterS Generate an iteration of all elements of the set In Python
+this is implemented with the special method
+iter
+
+wwwitebooksinfo
+

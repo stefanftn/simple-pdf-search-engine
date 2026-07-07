@@ -1,0 +1,107 @@
+128
+Chapter 3 Algorithm Analysis
+332
+Comparative Analysis
+Suppose two algorithms solving the same problem are available an algorithm A
+which has a running time of On and an algorithm B which has a running time
+of On2 Which algorithm is better We know that n is On2 which implies that
+algorithm A is asymptotically better than algorithm B although for a small value
+of n B may have a lower running time than A
+We can use the bigOh notation to order classes of functions by asymptotic
+growth rate Our seven functions are ordered by increasing growth rate in the fol
+lowing sequence that is if a function fn precedes a function gn in the sequence
+then fn is Ogn
+1
+logn
+n
+nlogn
+n2
+n3
+2n
+We illustrate the growth rates of the seven functions in Table 32 See also
+Figure 34 from Section 321
+n
+logn
+n
+nlogn
+n2
+n3
+2n
+8
+3
+8
+24
+64
+512
+256
+16
+4
+16
+64
+256
+4096
+65536
+32
+5
+32
+160
+1024
+32768
+4294967296
+64
+6
+64
+384
+4096
+262144
+184 1019
+128
+7
+128
+896
+16384
+2097152
+340 1038
+256
+8
+256
+2048
+65536
+16777216
+115 1077
+512
+9
+512
+4608
+262144
+134217728
+134 10154
+Table 32 Selected values of fundamental functions in algorithm analysis
+We further illustrate the importance of the asymptotic viewpoint in Table 33
+This table explores the maximum size allowed for an input instance that is pro
+cessed by an algorithm in 1 second 1 minute and 1 hour It shows the importance
+of good algorithm design because an asymptotically slow algorithm is beaten in
+the long run by an asymptotically faster algorithm even if the constant factor for
+the asymptotically faster algorithm is worse
+Running
+Maximum Problem Size n
+Time s
+1 second
+1 minute
+1 hour
+400n
+2500
+150000
+9000000
+2n2
+707
+5477
+42426
+2n
+19
+25
+31
+Table 33 Maximum size of a problem that can be solved in 1 second 1 minute
+and 1 hour for various running times measured in microseconds
+wwwitebooksinfo
+

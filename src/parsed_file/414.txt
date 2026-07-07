@@ -1,0 +1,74 @@
+95 Adaptable Priority Queues
+393
+ride the remove min method because the only change in behavior for the adaptable
+priority queue is again provided by the overridden swap method
+The update and remove methods provide the core new functionality for the
+adaptable priority queue We perform robust checking of the validity of a locator
+that is sent by a caller although in the interest of space our displayed code does
+not do preliminary typechecking to ensure that the parameter is indeed a Locator
+instance To ensure that a locator is associated with a current element of the given
+priority queue we examine the index that is encapsulated within the locator object
+and then verify that the entry of the list at that index is the very same locator
+In conclusion the adaptable priority queue provides the same asymptotic ef
+ciency and space usage as the nonadaptive version and provides logarithmic per
+formance for the new locatorbased update and remove methods A summary of
+the performance is given in Table 94
+1
+class AdaptableHeapPriorityQueueHeapPriorityQueue
+2
+A locatorbased priority queue implemented with a binary heap
+3
+4
+ nested Locator class 
+5
+class LocatorHeapPriorityQueue Item
+6
+Token for locating an entry of the priority queue
+7
+slots
+
+index
+ add index as additional eld
+8
+9
+def
+init
+self k v j
+10
+super
+init
+kv
+11
+self index  j
+12
+13
+ nonpublic behaviors 
+14
+ override swap to record new indices
+15
+def swapself i j
+16
+super swapij
+ perform the swap
+17
+self datai index  i
+ reset locator index postswap
+18
+self dataj index  j
+ reset locator index postswap
+19
+20
+def bubbleself j
+21
+if j  0 and self dataj  self dataself parentj
+22
+self upheapj
+23
+else
+24
+self downheapj
+Code Fragment 98 An implementation of an adaptable priority queue continued
+in Code Fragment 99 This extends the HeapPriorityQueue class of Code Frag
+ments 94 and 95
+wwwitebooksinfo
+

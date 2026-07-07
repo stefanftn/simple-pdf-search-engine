@@ -1,0 +1,41 @@
+Chapter Notes
+361
+P868 Write a program that can play TicTacToe effectively See Section 56
+To do this you will need to create a game tree T which is a tree where
+each position corresponds to a game conguration which in this case
+is a representation of the TicTacToe board See Section 842 The
+root corresponds to the initial conguration For each internal position p
+in T the children of p correspond to the game states we can reach from
+ps game state in a single legal move for the appropriate player A the
+rst player or B the second player Positions at even depths correspond
+to moves for A and positions at odd depths correspond to moves for B
+Leaves are either nal game states or are at a depth beyond which we do
+not want to explore We score each leaf with a value that indicates how
+good this state is for player A In large games like chess we have to use a
+heuristic scoring function but for small games like TicTacToe we can
+construct the entire game tree and score leaves as 1 0 1 indicating
+whether player A has a win draw or lose in that conguration A good
+algorithm for choosing moves is minimax In this algorithm we assign a
+score to each internal position p in T such that if p represents As turn we
+compute ps score as the maximum of the scores of ps children which
+corresponds to As optimal play from p If an internal node p represents
+Bs turn then we compute ps score as the minimum of the scores of ps
+children which corresponds to Bs optimal play from p
+P869 Implement the tree ADT using the binary tree representation described in
+Exercise C843 You may adapt the LinkedBinaryTree implementation
+P870 Write a program that takes as input a general tree T and a position p of T
+and converts T to another tree with the same set of position adjacencies
+but now with p as its root
+Chapter Notes
+Discussions of the classic preorder inorder and postorder tree traversal methods can be
+found in Knuths Fundamental Algorithms book 64 The Euler tour traversal technique
+comes from the parallel algorithms community it is introduced by Tarjan and Vishkin 93
+and is discussed by J
+aJ
+a 54 and by Karp and Ramachandran 58 The algorithm for
+drawing a tree is generally considered to be a part of the folklore of graphdrawing al
+gorithms The reader interested in graph drawing is referred to the book by Di Battista
+Eades Tamassia and Tollis 34 and the survey by Tamassia and Liotta 92 The puzzle
+in Exercise R812 was communicated by Micha Sharir
+wwwitebooksinfo
+

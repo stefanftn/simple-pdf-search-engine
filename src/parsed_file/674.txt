@@ -1,0 +1,113 @@
+144 Transitive Closure
+653
+v7
+v2
+v6
+v4
+v1
+v5
+v3
+DFW
+MIA
+SFO
+ORD
+JFK
+BOS
+LAX
+v7
+v2
+v6
+v4
+v1
+v5
+v3
+MIA
+SFO
+ORD
+JFK
+LAX
+BOS
+DFW
+a
+b
+v7
+v2
+v6
+v4
+v1
+v5
+v3
+LAX
+MIA
+SFO
+ORD
+JFK
+BOS
+DFW
+v7
+v2
+v6
+v4
+v5
+v3
+v1
+JFK
+LAX
+DFW
+BOS
+SFO
+ORD
+MIA
+c
+d
+v4
+v1
+v5
+v7
+v3
+v2
+v6
+SFO
+ORD
+MIA
+LAX
+BOS
+JFK
+DFW
+v4
+v1
+v5
+v7
+v3
+v2
+v6
+LAX
+BOS
+JFK
+DFW
+SFO
+ORD
+MIA
+e
+f
+Figure 1411 Sequence of directed graphs computed by the FloydWarshall algo
+rithm a initial directed graph 
+G  
+G0 and numbering of the vertices b directed
+graph 
+G1 c 
+G2 d 
+G3 e 
+G4 f 
+G5 Note that 
+G5  
+G6  
+G7 If directed
+graph 
+Gk1 has the edges vivk and vkvj but not the edge vivj in the draw
+ing of directed graph 
+Gk we show edges vivk and vkvj with dashed lines and
+edge vivj with a thick line For example in b existing edges MIALAX and
+LAXORD result in new edge MIAORD
+wwwitebooksinfo
+

@@ -1,0 +1,13 @@
+Chapter Notes
+55
+Chapter Notes
+The ofcial Python Web site httpwwwpythonorg has a wealth of information in
+cluding a tutorial and full documentation of the builtin functions classes and standard
+modules The Python interpreter is itself a useful reference as the interactive command
+helpfoo provides documentation for any function class or module that foo identies
+Books providing an introduction to programming in Python include titles authored by
+Campbell et al 22 Cedar 25 Dawson 32 Goldwasser and Letscher 43 Lutz 72
+Perkovic 82 and Zelle 105 More complete reference books on Python include titles by
+Beazley 12 and Summereld 91
+wwwitebooksinfo
+

@@ -1,0 +1,66 @@
+572
+Chapter 12 Sorting and Selection
+1272
+Randomized QuickSelect
+In applying the pruneandsearch pattern to nding the kth smallest element in an
+unordered sequence of n elements we describe a simple and practical algorithm
+known as randomized quickselect This algorithm runs in On expected time
+taken over all possible random choices made by the algorithm this expectation
+does not depend whatsoever on any randomness assumptions about the input dis
+tribution We note though that randomized quickselect runs in On2 time in the
+worst case the justication of which is left as an exercise R1224 We also
+provide an exercise C1255 for modifying randomized quickselect to dene a
+deterministic selection algorithm that runs in On worstcase time The existence
+of this deterministic algorithm is mostly of theoretical interest however since the
+constant factor hidden by the bigOh notation is relatively large in that case
+Suppose we are given an unsorted sequence S of n comparable elements to
+gether with an integer k 1n At a high level the quickselect algorithm for
+nding the kth smallest element in S is similar to the randomized quicksort algo
+rithm described in Section 1231 We pick a pivot element from S at random and
+use this to subdivide S into three subsequences L E and G storing the elements of
+S less than equal to and greater than the pivot respectively In the prune step we
+determine which of these subsets contains the desired element based on the value
+of k and the sizes of those subsets We then recur on the appropriate subset noting
+that the desired elements rank in the subset may differ from its rank in the full set
+An implementation of randomized quickselect is shown in Code Fragment 129
+1
+def quick selectS k
+2
+Return the kth smallest element of list S for k from 1 to lenS
+3
+if lenS  1
+4
+return S0
+5
+pivot  randomchoiceS
+ pick random pivot element from S
+6
+L  x for x in S if x  pivot
+ elements less than pivot
+7
+E  x for x in S if x  pivot
+ elements equal to pivot
+8
+G  x for x in S if pivot  x
+ elements greater than pivot
+9
+if k  lenL
+10
+return quick selectL k
+ kth smallest lies in L
+11
+elif k  lenL  lenE
+12
+return pivot
+ kth smallest equal to pivot
+13
+else
+14
+j  k lenL lenE
+ new selection parameter
+15
+return quick selectG j
+ kth smallest is jth in G
+Code Fragment 129 Randomized quickselect algorithm
+wwwitebooksinfo
+

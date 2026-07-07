@@ -1,0 +1,75 @@
+222
+Chapter 5 ArrayBased Sequences
+Our representation of a 3  3 board will be a list of lists of characters with
+X
+or
+O
+designating a players move or
+designating an empty space For
+example the board conguration
+X
+O
+O
+O
+X
+X
+will be stored internally as
+  O 
+X 
+O  
+
+X 
+ 
+
+O 
+X  
+We develop a complete Python class for maintaining a TicTacToe board for
+two players That class will keep track of the moves and report a winner but it
+does not perform any strategy or allow someone to play TicTacToe against the
+computer The details of such a program are beyond the scope of this chapter but
+it might nonetheless make a good course project see Exercise P868
+Before presenting the implementation of the class we demonstrate its public
+interface with a simple test in Code Fragment 512
+1
+game  TicTacToe
+2
+ X moves
+ O moves
+3
+gamemark1 1
+gamemark0 2
+4
+gamemark2 2
+gamemark0 0
+5
+gamemark0 1
+gamemark2 1
+6
+gamemark1 2
+gamemark1 0
+7
+gamemark2 0
+8
+9
+printgame
+10
+winner  gamewinner
+11
+if winner is None
+12
+print Tie 
+13
+else
+14
+printwinner
+wins 
+Code Fragment 512 A simple test for our TicTacToe class
+The basic operations are that a new game instance represents an empty board
+that the markij method adds a mark at the given position for the current player
+with the software managing the alternating of turns and that the game board can
+be printed and the winner determined The complete source code for the TicTacToe
+class is given in Code Fragment 513 Our mark method performs error checking
+to make sure that valid indices are sent that the position is not already occupied
+and that no further moves are made after someone wins the game
+wwwitebooksinfo
+

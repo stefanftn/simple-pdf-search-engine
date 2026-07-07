@@ -1,0 +1,72 @@
+102 Hash Tables
+425
+Linear Probing
+Our implementation of a ProbeHashMap class using open addressing with linear
+probing is given in Code Fragments 106 and 107 In order to support deletions
+we use a technique described in Section 1022 in which we place a special marker
+in a table location at which an item has been deleted so that we can distinguish
+between it and a location that has always been empty In our implementation we
+declare a classlevel attribute
+AVAIL as a sentinel We use an instance of the
+builtin object class because we do not care about any behaviors of the sentinel
+just our ability to differentiate it from other objects
+The most challenging aspect of open addressing is to properly trace the series
+of probes when collisions occur during an insertion or search for an item To this
+end we dene a nonpublic utility nd slot that searches for an item with key k
+in bucket j that is where j is the index returned by the hash function for key k
+1
+class ProbeHashMapHashMapBase
+2
+Hash map implemented with linear probing for collision resolution
+3
+AVAIL  object 
+ sentinal marks locations of previous deletions
+4
+5
+def is availableself j
+6
+Return True if index j is available in table
+7
+return self tablej is None or self tablej is ProbeHashMap AVAIL
+8
+9
+def nd slotself j k
+10
+Search for key k in bucket at index j
+11
+12
+Return success index tuple described as follows
+13
+If match was found success is True and index denotes its location
+14
+If no match found success is False and index denotes rst available slot
+15
+
+16
+rstAvail  None
+17
+while True
+18
+if self is availablej
+19
+if rstAvail is None
+20
+rstAvail  j
+ mark this as rst avail
+21
+if self tablej is None
+22
+return False rstAvail
+ search has failed
+23
+elif k  self tablej key
+24
+return True j
+ found a match
+25
+j  j  1  lenself table
+ keep looking cyclically
+Code Fragment 106 Concrete ProbeHashMap class that uses linear probing for
+collision resolution continued in Code Fragment 107
+wwwitebooksinfo
+
